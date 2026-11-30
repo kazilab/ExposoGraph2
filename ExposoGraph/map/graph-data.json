@@ -3485,16 +3485,20 @@
       "id": "ADH1B",
       "label": "ADH1B",
       "type": "Enzyme",
-      "detail": "Alcohol dehydrogenase 1B; oxidizes ethanol to acetaldehyde. ADH1B*2 (rs1229984) fast allele; ESCC OR 2.50 in alcohol consumers.",
+      "detail": "Alcohol dehydrogenase 1B; oxidizes ethanol to acetaldehyde. rs1229984 *2 (His48) is the fast allele; the slow *1 allele (Arg48) carries the elevated ESCC risk (additive-model OR 2.50; PMID:37795758).",
       "phase": "I",
       "role": "Activation",
       "tissue": "liver, stomach",
-      "variant": "rs1229984 (His47Arg)",
+      "variant": "rs1229984 (Arg48His; *2 is His48)",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "tissue": "liver, stomach"
+          "source_db": "PubMed",
+          "record_id": "37795758",
+          "pmid": "37795758",
+          "evidence": "In an additive model, ADH1B rs1229984 was associated with ESCC (OR 2.50). The slow CC genotype, not the fast His48 allele, was the risk genotype.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37795758/"
         }
       ]
     },
@@ -10120,12 +10124,16 @@
       "type": "PRODUCES",
       "carcinogen": "Acetaldehyde",
       "substrate_node_id": "Ethanol",
-      "evidence": "ADH1B oxidizes ethanol to acetaldehyde; *2 (rs1229984) fast allele ESCC OR 2.50 (PMC4122263)",
+      "evidence": "ADH1B oxidizes ethanol to acetaldehyde. The fast allele is rs1229984 *2 (His48); the slow Arg48 allele carries the elevated ESCC risk (additive-model OR 2.50; PMID:37795758).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "ADH1B oxidizes ethanol to acetaldehyde; *2 (rs1229984) fast allele ESCC OR 2.50 (PMC4122263)"
+          "source_db": "PubMed",
+          "record_id": "37795758",
+          "pmid": "37795758",
+          "evidence": "ADH1B oxidizes ethanol to acetaldehyde. The fast allele is rs1229984 *2 (His48); the slow Arg48 allele carries the elevated ESCC risk (additive-model OR 2.50; PMID:37795758).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37795758/"
         }
       ]
     },
