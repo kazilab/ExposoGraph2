@@ -894,10 +894,10 @@
         },
         {
           "source_db": "ClinPGx",
-          "record_id": "CYP17A1",
+          "record_id": "PA27090",
           "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
           "citation": "ClinPGx gene resource for CYP17A1",
-          "url": "https://www.clinpgx.org/gene/CYP17A1"
+          "url": "https://www.clinpgx.org/gene/PA27090"
         }
       ]
     },
@@ -935,10 +935,10 @@
         },
         {
           "source_db": "ClinPGx",
-          "record_id": "SRD5A2",
+          "record_id": "PA36113",
           "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
           "citation": "ClinPGx gene resource for SRD5A2",
-          "url": "https://www.clinpgx.org/gene/SRD5A2"
+          "url": "https://www.clinpgx.org/gene/PA36113"
         }
       ]
     },
@@ -976,10 +976,10 @@
         },
         {
           "source_db": "ClinPGx",
-          "record_id": "SRD5A1",
+          "record_id": "PA36112",
           "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
           "citation": "ClinPGx gene resource for SRD5A1",
-          "url": "https://www.clinpgx.org/gene/SRD5A1"
+          "url": "https://www.clinpgx.org/gene/PA36112"
         }
       ]
     },
@@ -1017,10 +1017,10 @@
         },
         {
           "source_db": "ClinPGx",
-          "record_id": "CYP19A1",
+          "record_id": "PA27091",
           "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
           "citation": "ClinPGx gene resource for CYP19A1",
-          "url": "https://www.clinpgx.org/gene/CYP19A1"
+          "url": "https://www.clinpgx.org/gene/PA27091"
         }
       ]
     },
@@ -1069,10 +1069,10 @@
         },
         {
           "source_db": "ClinPGx",
-          "record_id": "AKR1C3",
+          "record_id": "PA24679",
           "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
           "citation": "ClinPGx gene resource for AKR1C3",
-          "url": "https://www.clinpgx.org/gene/AKR1C3"
+          "url": "https://www.clinpgx.org/gene/PA24679"
         }
       ]
     },
@@ -1525,10 +1525,10 @@
         },
         {
           "source_db": "ClinPGx",
-          "record_id": "UGT2B17",
+          "record_id": "PA37189",
           "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
           "citation": "ClinPGx gene resource for UGT2B17",
-          "url": "https://www.clinpgx.org/gene/UGT2B17"
+          "url": "https://www.clinpgx.org/gene/PA37189"
         }
       ]
     },
