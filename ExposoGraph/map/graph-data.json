@@ -3709,7 +3709,7 @@
       "id": "AhR_ARNT_complex",
       "label": "AhR-ARNT complex",
       "type": "Metabolite",
-      "detail": "Active transcription factor heterodimer; binds XRE/DRE elements to induce CYP1A1/CYP1B1. Not a metabolite per se but modeled as an intermediate complex.",
+      "detail": "Ligand-bound AhR heterodimerizes with ARNT. The complex binds xenobiotic response elements and induces CYP1A1 and CYP1B1.",
       "reactivity": "Low",
       "origin": "imported",
       "match_status": "unmatched",
