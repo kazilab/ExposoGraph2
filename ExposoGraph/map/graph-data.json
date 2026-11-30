@@ -6585,21 +6585,6 @@
     },
     {
       "source": "MercuryInorganicCompounds",
-      "target": "GSH",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
-      "carcinogen": "MercuryInorganicCompounds",
-      "evidence": "High affinity thiol binding",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSFORMS_SPONTANEOUSLY",
-      "provenance": [
-        {
-          "evidence": "High affinity thiol binding"
-        }
-      ]
-    },
-    {
-      "source": "MercuryInorganicCompounds",
       "target": "GPx",
       "type": "INHIBITS",
       "carcinogen": "MercuryInorganicCompounds",
@@ -6610,21 +6595,6 @@
       "provenance": [
         {
           "evidence": "Selenol group binding"
-        }
-      ]
-    },
-    {
-      "source": "MercuryInorganicCompounds",
-      "target": "SEPP1",
-      "type": "TRANSPORTED_BY",
-      "carcinogen": "MercuryInorganicCompounds",
-      "evidence": "Selenium antagonism",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSPORTED_BY",
-      "provenance": [
-        {
-          "evidence": "Selenium antagonism"
         }
       ]
     },
