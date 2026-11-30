@@ -5512,11 +5512,27 @@
     {
       "id": "1_nitropyrene",
       "label": "1-Nitropyrene",
-      "type": "Substrate",
-      "detail": "Nitro-substituted polycyclic aromatic hydrocarbon found in diesel exhaust and combustion particulate matter.",
+      "type": "Carcinogen",
+      "detail": "Nitro-substituted polycyclic aromatic hydrocarbon found in diesel exhaust and combustion particulate matter. IARC Group 2A. Group membership does not copy BaP diol-epoxide flux terms.",
+      "group": "PAHs",
+      "carcinogen_group_id": "group_pahs",
+      "iarc": "Group 2A",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2A; Suppl. 7, Vol. 46, Vol. 105; CAS 5522-43-0.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "5522-43-0",
+      "canonical_label": "1-Nitropyrene",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "5522-43-0",
+          "evidence": "IARC Group 2A; Suppl. 7, Vol. 46, Vol. 105; CAS 5522-43-0.",
+          "citation": "IARC Monographs Suppl. 7, Vol. 46, Vol. 105",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "3_methylindole",
@@ -5548,11 +5564,27 @@
     {
       "id": "AalphaC",
       "label": "AαC",
-      "type": "Substrate",
-      "detail": "Heterocyclic amine (2-amino-9H-pyrido[2,3-b]indole) formed during high-temperature cooking of protein-rich foods.",
+      "type": "Carcinogen",
+      "detail": "Heterocyclic amine (2-amino-9H-pyrido[2,3-b]indole) formed during high-temperature cooking of protein-rich foods. IARC Group 2B.",
+      "group": "HCAs",
+      "carcinogen_group_id": "group_hcas",
+      "iarc": "Group 2B",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2B; Vol. 40, Suppl. 7; CAS 26148-68-5.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "26148-68-5",
+      "canonical_label": "AαC",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "26148-68-5",
+          "evidence": "IARC Group 2B; Vol. 40, Suppl. 7; CAS 26148-68-5.",
+          "citation": "IARC Monographs Vol. 40, Suppl. 7",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "CDNB",
@@ -5566,11 +5598,27 @@
     {
       "id": "IQ",
       "label": "IQ",
-      "type": "Substrate",
-      "detail": "Heterocyclic amine (2-amino-3-methylimidazo[4,5-f]quinoline) formed in cooked meat and fish.",
+      "type": "Carcinogen",
+      "detail": "Heterocyclic amine (2-amino-3-methylimidazo[4,5-f]quinoline) formed in cooked meat and fish. IARC Group 2A.",
+      "group": "HCAs",
+      "carcinogen_group_id": "group_hcas",
+      "iarc": "Group 2A",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2A; Suppl. 7, Vol. 56; CAS 76180-96-6.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "76180-96-6",
+      "canonical_label": "IQ",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "76180-96-6",
+          "evidence": "IARC Group 2A; Suppl. 7, Vol. 56; CAS 76180-96-6.",
+          "citation": "IARC Monographs Suppl. 7, Vol. 56",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "NNAL",
@@ -5647,11 +5695,27 @@
     {
       "id": "chloroform",
       "label": "Chloroform",
-      "type": "Substrate",
-      "detail": "Halogenated solvent and water-disinfection byproduct; oxidatively dehalogenated to reactive intermediates.",
+      "type": "Carcinogen",
+      "detail": "Halogenated solvent and water-disinfection byproduct; oxidatively dehalogenated to reactive intermediates. IARC Group 2B.",
+      "group": "Chlorinated Solvents",
+      "carcinogen_group_id": "group_chlorinated_solvents",
+      "iarc": "Group 2B",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2B; Suppl. 7, Vol. 73; CAS 67-66-3.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "67-66-3",
+      "canonical_label": "Chloroform",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "67-66-3",
+          "evidence": "IARC Group 2B; Suppl. 7, Vol. 73; CAS 67-66-3.",
+          "citation": "IARC Monographs Suppl. 7, Vol. 73",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
         {
       "id": "cotinine",
@@ -5764,11 +5828,27 @@
     {
       "id": "methylene_chloride",
       "label": "Methylene chloride",
-      "type": "Substrate",
-      "detail": "Chlorinated solvent (dichloromethane) bioactivated via glutathione conjugation to a genotoxic intermediate.",
+      "type": "Carcinogen",
+      "detail": "Chlorinated solvent (dichloromethane) bioactivated via glutathione conjugation to a genotoxic intermediate. IARC Group 2A.",
+      "group": "Chlorinated Solvents",
+      "carcinogen_group_id": "group_chlorinated_solvents",
+      "iarc": "Group 2A",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2A; Suppl. 7, Vol. 71, Vol. 110; CAS 75-09-2.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "75-09-2",
+      "canonical_label": "Methylene chloride",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "75-09-2",
+          "evidence": "IARC Group 2A; Suppl. 7, Vol. 71, Vol. 110; CAS 75-09-2.",
+          "citation": "IARC Monographs Suppl. 7, Vol. 71, Vol. 110",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "midazolam",
@@ -5845,11 +5925,27 @@
     {
       "id": "sterigmatocystin",
       "label": "Sterigmatocystin",
-      "type": "Substrate",
-      "detail": "Mycotoxin structurally related to aflatoxin B1 and a precursor in its biosynthesis.",
+      "type": "Carcinogen",
+      "detail": "Mycotoxin structurally related to aflatoxin B1 and a precursor in its biosynthesis. IARC Group 2B. Group membership does not copy AFB1 kinetic parameters.",
+      "group": "Mycotoxins",
+      "carcinogen_group_id": "group_mycotoxins",
+      "iarc": "Group 2B",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2B; Vol. 10, Suppl. 7; CAS 10048-13-2.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "10048-13-2",
+      "canonical_label": "Sterigmatocystin",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "10048-13-2",
+          "evidence": "IARC Group 2B; Vol. 10, Suppl. 7; CAS 10048-13-2.",
+          "citation": "IARC Monographs Vol. 10, Suppl. 7",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "styrene",
@@ -14752,6 +14848,20 @@
       "evidence": "Carcinogen group membership derived from the member node's group value."
     },
     {
+      "source": "group_chlorinated_solvents",
+      "target": "chloroform",
+      "type": "INCLUDES",
+      "label": "Group membership: Chlorinated Solvents",
+      "evidence": "IARC Group 2B (Suppl. 7, Vol. 73); CAS 67-66-3."
+    },
+    {
+      "source": "group_chlorinated_solvents",
+      "target": "methylene_chloride",
+      "type": "INCLUDES",
+      "label": "Group membership: Chlorinated Solvents",
+      "evidence": "IARC Group 2A (Suppl. 7, Vol. 71, Vol. 110); CAS 75-09-2."
+    },
+    {
       "source": "group_dioxins",
       "target": "PeCDF_23478",
       "type": "INCLUDES",
@@ -14785,6 +14895,20 @@
       "type": "INCLUDES",
       "label": "Group membership: HCAs",
       "evidence": "Carcinogen group membership derived from the member node's group value."
+    },
+    {
+      "source": "group_hcas",
+      "target": "IQ",
+      "type": "INCLUDES",
+      "label": "Group membership: HCAs",
+      "evidence": "IARC Group 2A (Suppl. 7, Vol. 56); CAS 76180-96-6."
+    },
+    {
+      "source": "group_hcas",
+      "target": "AalphaC",
+      "type": "INCLUDES",
+      "label": "Group membership: HCAs",
+      "evidence": "IARC Group 2B (Vol. 40, Suppl. 7); CAS 26148-68-5."
     },
     {
       "source": "group_heavy_metals",
@@ -14906,6 +15030,13 @@
       "evidence": "Carcinogen group membership derived from the member node's group value."
     },
     {
+      "source": "group_mycotoxins",
+      "target": "sterigmatocystin",
+      "type": "INCLUDES",
+      "label": "Group membership: Mycotoxins",
+      "evidence": "IARC Group 2B (Vol. 10, Suppl. 7); CAS 10048-13-2. Existing mycotoxin group; AFB1 kinetic terms are not copied."
+    },
+    {
       "source": "group_nitrosamines",
       "target": "NDEA",
       "type": "INCLUDES",
@@ -15016,6 +15147,13 @@
       "type": "INCLUDES",
       "label": "Group membership: PAHs",
       "evidence": "Carcinogen group membership derived from the member node's group value."
+    },
+    {
+      "source": "group_pahs",
+      "target": "1_nitropyrene",
+      "type": "INCLUDES",
+      "label": "Group membership: PAHs",
+      "evidence": "IARC Group 2A (Suppl. 7, Vol. 46, Vol. 105); CAS 5522-43-0. BaP diol-epoxide flux terms are not copied."
     },
     {
       "source": "group_pcbs",
