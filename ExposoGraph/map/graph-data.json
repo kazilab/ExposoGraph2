@@ -209,7 +209,7 @@
           "source_db": "Curated showcase",
           "record_id": "E2",
           "evidence": "Endogenous estrogen represented in the hormone-metabolism reference layer.",
-          "citation": "Curated carcinogen entry for 17beta-Estradiol"
+          "citation": "Endogenous 17β-estradiol; Group 1 applies to estrogen-progestogen therapy, not this hormone."
         }
       ]
     },
@@ -230,7 +230,7 @@
           "source_db": "Curated showcase",
           "record_id": "Testosterone",
           "evidence": "Androgen precursor node used to anchor the steroid-hormone metabolism branch.",
-          "citation": "Curated carcinogen entry for Testosterone"
+          "citation": "Endogenous testosterone; Group 2A applies to androgenic anabolic steroids, not this hormone."
         }
       ]
     },
@@ -251,7 +251,7 @@
           "source_db": "Curated showcase",
           "record_id": "DHT",
           "evidence": "Dihydrotestosterone node.",
-          "citation": "Curated carcinogen entry for 5a-DHT"
+          "citation": "5α-Dihydrotestosterone formed by 5α-reductase reduction of testosterone."
         }
       ]
     },
@@ -549,7 +549,7 @@
       "id": "CYP2A13",
       "label": "CYP2A13",
       "type": "Enzyme",
-      "detail": "Primary lung NNK-metabolizing CYP; tobacco-smoke carcinogen activation",
+      "detail": "Primary NNK-metabolizing CYP in bronchial epithelium and nasal mucosa. Bulk lung transcript abundance under-represents that site.",
       "phase": "I",
       "role": "Activation",
       "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
@@ -780,9 +780,9 @@
       "id": "CYP3A4",
       "label": "CYP3A4",
       "type": "Enzyme",
-      "detail": "Aflatoxin B1 8,9-epoxidation; broad substrate range",
+      "detail": "Aflatoxin B1 8,9-epoxidation and 3-hydroxylation to aflatoxin Q1; broad substrate range",
       "phase": "I",
-      "role": "Activation",
+      "role": "Mixed",
       "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
       "evidence": "Canonical human gene identifier and nomenclature.",
       "tissue": "liver, intestine",
@@ -822,8 +822,8 @@
       "id": "EPHX1",
       "label": "EPHX1",
       "type": "Enzyme",
-      "detail": "Microsomal epoxide hydrolysis; both activation and detoxification roles",
-      "phase": "II",
+      "detail": "Microsomal epoxide hydrolase; hydrolyzes arene oxides and aliphatic epoxides, on both activation and detoxification paths",
+      "phase": "I",
       "role": "Mixed",
       "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
       "evidence": "Canonical human gene identifier and nomenclature.",
@@ -1122,9 +1122,9 @@
       "id": "GSTT1",
       "label": "GSTT1",
       "type": "Enzyme",
-      "detail": "GSH conjugation of small electrophiles; null polymorphism common",
+      "detail": "GSH conjugation of small electrophiles. Conjugation detoxifies ethylene oxide and benzene oxide and activates dichloromethane and trichloroethylene. Null polymorphism is common.",
       "phase": "II",
-      "role": "Detoxification",
+      "role": "Mixed",
       "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
       "evidence": "Canonical human gene identifier and nomenclature.",
       "tissue": "liver, kidney, blood cells",
@@ -1288,9 +1288,9 @@
       "id": "SULT1A1",
       "label": "SULT1A1",
       "type": "Enzyme",
-      "detail": "Sulfation of phenolic compounds, HCA intermediates, PAH metabolites",
+      "detail": "Sulfates phenols and N-hydroxy intermediates. O-sulfonation activates N-hydroxy-PhIP and 5-hydroxymethylfurfural and conjugates catechol estrogens.",
       "phase": "II",
-      "role": "Detoxification",
+      "role": "Mixed",
       "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
       "evidence": "Canonical human gene identifier and nomenclature.",
       "tissue": "liver, GI tract, platelets, brain",
@@ -1495,7 +1495,7 @@
       "id": "UGT2B17",
       "label": "UGT2B17",
       "type": "Enzyme",
-      "detail": "Glucuronidation of testosterone, DHT, and related androgen metabolites",
+      "detail": "Glucuronidation of testosterone, DHT, and related androgen metabolites. Prostate is a functional site; bulk prostate transcript abundance can be undetectable.",
       "phase": "II",
       "role": "Detoxification",
       "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
@@ -1547,9 +1547,10 @@
       "id": "HSD3B2",
       "label": "HSD3B2",
       "type": "Enzyme",
-      "detail": "3β-Hydroxysteroid dehydrogenase type 2; DHEA→androstenedione conversion",
+      "detail": "3β-Hydroxysteroid dehydrogenase type 2; converts DHEA to androstenedione in adrenal cortex and gonad.",
       "phase": "I",
       "role": "Activation",
+      "tissue": "adrenal, gonad",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -1558,9 +1559,9 @@
       "id": "AKR1C2",
       "label": "AKR1C2",
       "type": "Enzyme",
-      "detail": "3α-Hydroxysteroid dehydrogenase; DHT→3α-androstanediol inactivation",
-      "phase": "II",
-      "role": "Detoxification",
+      "detail": "3α-Hydroxysteroid dehydrogenase; inactivates DHT to 3α-androstanediol and reduces the NNK carbonyl to NNAL",
+      "phase": "I",
+      "role": "Mixed",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -2545,7 +2546,7 @@
       "id": "3aAdiol",
       "label": "3α-Androstanediol",
       "type": "Metabolite",
-      "detail": "AKR1C2-catalyzed DHT metabolite; weak ERβ agonist",
+      "detail": "5α-Androstane-3α,17β-diol formed by AKR1C2 reduction of DHT; an inactive androgen (PMID:12810547)",
       "reactivity": "Low",
       "origin": "imported",
       "match_status": "unmatched",
@@ -2801,7 +2802,7 @@
     },
     {
       "id": "hsa00982",
-      "label": "Drug Metabolism\nCYP450 (KEGG:00982)",
+      "label": "Drug metabolism - cytochrome P450 (KEGG:00982)",
       "type": "Pathway",
       "detail": "Drug metabolism — cytochrome P450",
       "origin": "imported",
@@ -2810,7 +2811,9 @@
     },
     {
       "id": "KEGG980G",
-      "label": "Glutathione\nMetabolism (KEGG:00480)",
+      "label": "Glutathione metabolism (KEGG:00480)",
+      "canonical_id": "hsa00480",
+      "canonical_namespace": "KEGG",
       "type": "Pathway",
       "detail": "Glutathione metabolism pathway",
       "origin": "imported",
@@ -3083,7 +3086,6 @@
       "role": "Repair",
       "source_db": "PMC3606021",
       "tissue": "Ubiquitous",
-      "variant": "Functional inhibition by arsenic rather than genetic polymorphism",
       "activity_score": 1.0,
       "tier": 3,
       "origin": "imported",
@@ -3604,12 +3606,17 @@
       "detail": "AhR nuclear translocator (HIF-1beta); obligate co-factor for AhR. Forms AhR-ARNT heterodimer that binds XRE/DRE elements.",
       "role": "Transcription Factor",
       "tissue": "ubiquitous",
-      "variant": "rs2228099 (Ile471Val)",
+      "variant": "rs2228099 (Val89Val)",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
           "tissue": "ubiquitous"
+        },
+        {
+          "source_db": "PMC3432652",
+          "evidence": "rs2228099 is a synonymous ARNT coding variant, Val89Val.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3432652/"
         }
       ]
     },
@@ -3634,7 +3641,7 @@
       "type": "Enzyme",
       "detail": "Cysteine conjugate beta-lyase 1; renal proximal tubule enzyme that bioactivates DCVC to reactive DCVT thiol, causing DNA adducts and VHL mutations. rs2293968/rs2280841/rs2259043/rs941960 tagging SNPs.",
       "phase": "II",
-      "role": "Bioactivation",
+      "role": "Activation",
       "tissue": "kidney (proximal tubule)",
       "origin": "imported",
       "match_status": "unmatched",
@@ -4588,8 +4595,6 @@
       "type": "Enzyme",
       "detail": "Delta-aminolevulinic acid dehydratase. Primary lead target. Inhibition causes delta-ALA accumulation and ROS.",
       "group": "Heme_Synthesis",
-      "phase": "II",
-      "role": "Detoxification",
       "tissue": "blood, liver, kidney",
       "origin": "imported",
       "match_status": "canonical",
@@ -5327,17 +5332,17 @@
       "id": "BaA_diol_epoxide",
       "label": "Benz[a]anthracene diol-epoxide",
       "type": "Metabolite",
-      "detail": "Ultimate carcinogenic diol-epoxide metabolite; activation via 8,9,10,11-ring non-bay-region pathway. PMID:22282977",
+      "detail": "Bay-region diol-epoxide formed by epoxidation of benz[a]anthracene 3,4-dihydrodiol. The 3,4-diol-1,2-epoxides are the highly mutagenic bay-region derivatives (PMID:331315).",
       "reactivity": "High",
       "source_db": "PubMed",
-      "evidence": "Non-bay-region diol-epoxide; Carcinogenesis 1987",
+      "evidence": "The 1,2-epoxides of benz[a]anthracene trans-3,4-dihydrodiol are the highly mutagenic bay-region derivatives (PMID:331315).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
           "source_db": "PubMed",
-          "record_id": "22282977",
-          "evidence": "Non-bay-region diol-epoxide; Carcinogenesis 1987"
+          "record_id": "331315",
+          "evidence": "The 1,2-epoxides of benz[a]anthracene trans-3,4-dihydrodiol are the highly mutagenic bay-region derivatives (PMID:331315)."
         }
       ]
     },
@@ -5449,7 +5454,7 @@
       "id": "BbF_diol_epoxide",
       "label": "Benzo[b]fluoranthene diol-epoxide",
       "type": "Metabolite",
-      "detail": "Ultimate carcinogenic diol-epoxide metabolite; 9,10-diol-11,12-epoxide pathway. Polycyclic Aromatic Compounds 1994.",
+      "detail": "11,12-Epoxy-9,10,11,12-tetrahydro-5,9,10-trihydroxybenzo[b]fluoranthene (Polycyclic Aromatic Compounds, Vol 6, 1994).",
       "reactivity": "High",
       "source_db": "Polycyclic Aromatic Compounds",
       "evidence": "11,12-Epoxy-9,10,11,12-tetrahydro-5,9,10-trihydroxybenzo[b]fluoranthene; Vol 6, 1994",
@@ -6330,7 +6335,7 @@
       "id": "group_nitrosamines",
       "label": "Nitrosamines",
       "type": "CarcinogenGroup",
-      "detail": "Tobacco-specific nitrosamine. α-hydroxylation by CYP2A13 generates reactive methylating and pyridyloxobutylating species.",
+      "detail": "N-Nitrosamines activated by cytochrome P450 α-hydroxylation. NDMA and NDEA yield alkyl diazonium ions; NNK also yields a pyridyloxobutylating species.",
       "group": "Nitrosamines",
       "kinetics_model": "michaelis_menten + semi_quantitative_proxy",
       "provenance": [
