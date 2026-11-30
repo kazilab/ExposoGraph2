@@ -7238,28 +7238,6 @@
     },
     {
       "source": "CYP1A2",
-      "target": "NOH_Benzidine",
-      "type": "PRODUCES",
-      "label": "Benzidine N-hydroxylation",
-      "carcinogen": "Benzidine",
-      "substrate_node_id": "Benzidine",
-      "source_db": "Curated showcase",
-      "evidence": "Benzidine N-hydroxylation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A2->NOH_Benzidine",
-          "evidence": "Benzidine N-hydroxylation",
-          "citation": "Benzidine N-hydroxylation"
-        }
-      ]
-    },
-    {
-      "source": "CYP1A2",
       "target": "AFB1_epoxide",
       "type": "PRODUCES",
       "label": "Secondary epoxidation",
@@ -13880,16 +13858,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
         }
       ]
-    },
-    {
-      "source": "Benzidine",
-      "target": "CYP1A2",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benzidine",
-      "evidence": "Benzidine is a metabolic substrate of CYP1A2, which converts it to NOH_Benzidine (see that edge for citation: Benzidine N-hydroxylation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "NDMA",
