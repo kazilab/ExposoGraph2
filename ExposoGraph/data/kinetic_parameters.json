@@ -283,7 +283,7 @@
             "Vmax_pmol_min_pmolP450_estimated": 0.05,
             "CLint_relative": 1.0,
             "confidence": "low",
-            "notes": "GSTA1 is the main AFB1-epoxide conjugating enzyme in human liver; exact human Km is not well-established — estimate from rat/human comparison. GSTA1 has no GTEx expression row, so the tissue weight is the missing-gene stand-in of 0.5. Revisit when a GSTA1 expression row is added.",
+            "notes": "GSTA1 is the main AFB1-epoxide conjugating enzyme in human liver; exact human Km is not well-established — estimate from rat/human comparison",
             "sources": ["Literature estimates"],
             "tissue_expression": ["liver"]
           }
