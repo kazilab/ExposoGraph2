@@ -7574,12 +7574,16 @@
       "type": "PRODUCES",
       "carcinogen": "Acrylamide",
       "substrate_node_id": "Acrylamide",
-      "evidence": "Primary P450 for acrylamide epoxidation (PMID:16141435)",
+      "evidence": "In mice, CYP2E1 is the primary enzyme for epoxidation of acrylamide to glycidamide (PMID:16141435).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Primary P450 for acrylamide epoxidation (PMID:16141435)"
+          "source_db": "PubMed",
+          "record_id": "16141435",
+          "pmid": "16141435",
+          "evidence": "In mice, CYP2E1 is the primary enzyme for epoxidation of acrylamide to glycidamide (PMID:16141435).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16141435/"
         }
       ]
     },
@@ -13988,10 +13992,18 @@
       "target": "CYP2E1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Acrylamide",
-      "evidence": "Acrylamide is a metabolic substrate of CYP2E1, which converts it to Glycidamide (see that edge for citation: Primary P450 for acrylamide epoxidation (PMID:16141435)).",
+      "evidence": "In mice, CYP2E1 is the primary enzyme for epoxidation of acrylamide to glycidamide (PMID:16141435).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16141435",
+          "pmid": "16141435",
+          "evidence": "In mice, CYP2E1 is the primary enzyme for epoxidation of acrylamide to glycidamide (PMID:16141435).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16141435/"
+        }
+      ]
     },
     {
       "source": "Cyclophosphamide",
