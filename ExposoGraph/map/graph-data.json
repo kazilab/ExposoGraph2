@@ -3847,14 +3847,23 @@
       "id": "Ethanol",
       "label": "Ethanol in alcoholic beverages",
       "type": "Carcinogen",
-      "detail": "Upstream alcohol substrate represented to connect ADH-mediated oxidation to intracellular acetaldehyde formation. Included as a package bridge so the aldehyde pathway resolves in standalone and merged graphs.",
+      "detail": "Ethanol in alcoholic beverages. Alcohol dehydrogenases oxidize ethanol to acetaldehyde.",
       "group": "Alcohols",
       "carcinogen_group_id": "group_alcohols",
       "iarc": "Group 1 (alcoholic beverages)",
+      "canonical_id": "64-17-5",
       "exposure": "alcoholic beverages",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "64-17-5",
+          "evidence": "Ethanol in alcoholic beverages is carcinogenic to humans (Group 1), Volumes 96 and 100E.",
+          "citation": "IARC Monographs, Agents Classified by the IARC Monographs, Volumes 1-123",
+          "url": "https://monographs.iarc.who.int/wp-content/uploads/2018/09/ClassificationsAlphaOrder.pdf"
+        }
+      ]
     },
     {
       "id": "EthenoG",
