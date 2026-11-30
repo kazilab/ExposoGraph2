@@ -13502,9 +13502,18 @@
       "type": "DETOXIFIED_BY",
       "label": "GSTT1 glutathione conjugation of Methyl chloride",
       "carcinogen": "methyl_chloride",
+      "evidence": "Human GST T1 conjugates methyl chloride in vitro (PMID:11511186).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11511186",
+          "pmid": "11511186",
+          "evidence": "Human GST T1 conjugates methyl chloride in vitro (PMID:11511186).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11511186/"
+        }
+      ]
     },
     {
       "source": "ethacrynic_acid",
