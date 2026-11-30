@@ -34,7 +34,7 @@ NCBI_GENE_IDS: dict[str, str] = {
     "MLH1": "4292",
     "MGMT": "4255",
     "MSH2": "4436",
-    "NAT1": "6530",
+    "NAT1": "9",
     "NAT2": "10",
     "NQO1": "1728",
     "OGG1": "4968",

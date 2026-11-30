@@ -1262,10 +1262,10 @@
       "provenance": [
         {
           "source_db": "NCBI Gene",
-          "record_id": "6530",
-          "evidence": "Canonical human gene identifier and nomenclature.",
+          "record_id": "9",
+          "evidence": "Human arylamine N-acetyltransferase 1. Gene ID 6530 is SLC6A2, whose alias NAT1 is the norepinephrine transporter, not this enzyme.",
           "citation": "NCBI Gene record for NAT1 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/6530"
+          "url": "https://www.ncbi.nlm.nih.gov/gene/9"
         },
         {
           "source_db": "GTEx via HPA",
