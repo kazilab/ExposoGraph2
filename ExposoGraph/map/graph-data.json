@@ -2382,47 +2382,19 @@
       "provenance": []
     },
     {
-      "id": "NDEA_hydroxyl",
-      "label": "NDEA alpha-hydroxylated intermediate",
-      "type": "Metabolite",
-      "detail": "Unstable alpha-hydroxy-NDEA. Decomposes to ethyldiazonium, which ethylates DNA at O6-guanine (PMID:35060643).",
-      "reactivity": "Intermediate",
-      "source_db": "PubMed",
-      "evidence": "CYP2E1 and CYP2A6 alpha-hydroxylate NDEA; the intermediate yields ethyldiazonium and O6-ethylguanine (PMID:35060643).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "35060643",
-          "evidence": "NDEA alpha-hydroxylation by CYP2E1 and CYP2A6 forms ethyldiazonium, which produces O6-ethylguanine.",
-          "pmid": "35060643",
-          "citation": "Li and Hecht, Metabolic activation and DNA interactions of carcinogenic N-nitrosamines.",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
-        }
-      ]
-    },
-    {
       "id": "NDMA_hydroxyl",
       "label": "NDMA alpha-hydroxylated intermediate",
       "type": "Metabolite",
       "detail": "α-Hydroxymethyl metabolite of NDMA. Decomposes spontaneously to methyldiazonium and formaldehyde.",
       "reactivity": "High",
-      "source_db": "PubMed",
-      "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine in HepG2 cells (PMID:40390554). The α-hydroxy metabolite decomposes to methyldiazonium and formaldehyde.",
+      "source_db": "Curated showcase",
+      "evidence": "The alpha-hydroxy metabolite decomposes to methyldiazonium and formaldehyde.",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_id": "NDMA_hydroxyl",
       "canonical_label": "NDMA alpha-hydroxylated intermediate",
       "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "40390554",
-          "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine and strand breaks in HepG2 cells.",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/40390554/"
-        }
-      ]
+      "provenance": []
     },
     {
       "id": "NOH_MeIQx",
@@ -7294,28 +7266,6 @@
       "provenance": []
     },
     {
-      "source": "CYP2A6",
-      "target": "NNK_hydroxyl",
-      "type": "PRODUCES",
-      "label": "Alpha-hydroxylation",
-      "carcinogen": "NNK",
-      "substrate_node_id": "NNK",
-      "source_db": "Curated showcase",
-      "evidence": "Alpha-hydroxylation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "CYP2A6->NNK_hydroxyl",
-          "evidence": "Alpha-hydroxylation",
-          "citation": "Alpha-hydroxylation"
-        }
-      ]
-    },
-    {
       "source": "NDMA",
       "target": "CYP2A6",
       "type": "SUBSTRATE_OF",
@@ -7337,18 +7287,20 @@
       "label": "Pulmonary alpha-hydroxylation",
       "carcinogen": "NNK",
       "substrate_node_id": "NNK",
-      "source_db": "Curated showcase",
-      "evidence": "Pulmonary alpha-hydroxylation",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP2A13 catalyzes NNK 4-hydroxylation, Km 3.6 uM and Vmax 13.8 pmol/min/pmol P450 (PMID:12975327).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP2A13->NNK_hydroxyl",
-          "evidence": "Pulmonary alpha-hydroxylation",
-          "citation": "Pulmonary alpha-hydroxylation"
+          "source_db": "PubMed",
+          "record_id": "12975327",
+          "pmid": "12975327",
+          "evidence": "Recombinant human CYP2A13 catalyzes NNK 4-hydroxylation, Km 3.6 uM and Vmax 13.8 pmol/min/pmol P450 (PMID:12975327).",
+          "citation": "Jalas et al., Chem Res Toxicol 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/"
         }
       ]
     },
@@ -7414,87 +7366,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "CYP2E1",
-      "target": "NDEA_hydroxyl",
-      "type": "PRODUCES",
-      "label": "Alpha-hydroxylation",
-      "carcinogen": "NDEA",
-      "substrate_node_id": "NDEA",
-      "evidence": "CYP2E1 alpha-hydroxylates NDEA to the intermediate that yields ethyldiazonium (PMID:35060643).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "35060643",
-          "evidence": "NDEA metabolic activation is principally catalyzed by CYP2E1 and CYP2A6.",
-          "pmid": "35060643",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
-        }
-      ]
-    },
-    {
-      "source": "CYP2A6",
-      "target": "NDEA_hydroxyl",
-      "type": "PRODUCES",
-      "label": "Alpha-hydroxylation",
-      "carcinogen": "NDEA",
-      "substrate_node_id": "NDEA",
-      "evidence": "CYP2A6 alpha-hydroxylates NDEA alongside CYP2E1 (PMID:35060643).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "35060643",
-          "evidence": "NDEA metabolic activation is principally catalyzed by CYP2E1 and CYP2A6.",
-          "pmid": "35060643",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
-        }
-      ]
-    },
-    {
-      "source": "NDEA_hydroxyl",
-      "target": "O6_ethyl_dG",
-      "type": "FORMS_ADDUCT",
-      "label": "ethylation",
-      "carcinogen": "NDEA",
-      "evidence": "The alpha-hydroxy intermediate decomposes to ethyldiazonium, which forms O6-ethylguanine (PMID:35060643).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "35060643",
-          "evidence": "Ethyldiazonium from NDEA alpha-hydroxylation produces O6-ethylguanine.",
-          "pmid": "35060643",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
-        }
-      ]
-    },
-    {
-      "source": "CYP2E1",
-      "target": "NDMA_hydroxyl",
-      "type": "PRODUCES",
-      "label": "Alpha-hydroxylation",
-      "carcinogen": "NDMA",
-      "substrate_node_id": "NDMA",
-      "source_db": "PubMed",
-      "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine in HepG2 cells (PMID:40390554).",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "40390554",
-          "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine and strand breaks in HepG2 cells.",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/40390554/"
-        }
-      ]
     },
     {
       "source": "CYP2E1",
@@ -13285,8 +13156,23 @@
       "carcinogen": "NDEA",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NDEA is a metabolic substrate of CYP2A6."
+      "evidence": "Human CYP2A6 activates NDEA to an alkyl diazohydroxide and acetaldehyde (PMID:20061389). Anti-CYP2A6 inhibited about half of NDEA activation in human liver microsomes (PMID:1423839).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "20061389",
+          "pmid": "20061389",
+          "evidence": "Human CYP2A6 activates N-nitrosodiethylamine to an alkyl diazohydroxide and acetaldehyde (PMID:20061389).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20061389/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "1423839",
+          "pmid": "1423839",
+          "evidence": "Antibodies against CYP2A6 inhibited NDEA activation in human liver microsomes by about 50 percent (PMID:1423839).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423839/"
+        }
+      ]
     },
     {
       "source": "Benzene",
@@ -13297,16 +13183,6 @@
       "match_status": "unmatched",
       "provenance": [],
       "evidence": "Benzene is a metabolic substrate of CYP2A13."
-    },
-    {
-      "source": "NDEA",
-      "target": "CYP2A13",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NDEA",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NDEA is a metabolic substrate of CYP2A13."
     },
     {
       "source": "NNAL",
@@ -13892,10 +13768,18 @@
       "target": "CYP2E1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "NDMA",
-      "evidence": "NDMA is a metabolic substrate of CYP2E1, which converts it to NDMA_hydroxyl (see that edge for citation: Alpha-hydroxylation).",
+      "evidence": "Human liver CYP2E1 oxidizes NDMA to genotoxic products and is the stronger catalyst of that activation (PMID:1423839).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "1423839",
+          "pmid": "1423839",
+          "evidence": "Purified human CYP2E1 had the highest activity for NDMA activation to genotoxic products, and microsomal activity correlated with NDMA N-demethylation (PMID:1423839).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423839/"
+        }
+      ]
     },
     {
       "source": "E2",
@@ -13944,16 +13828,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
         }
       ]
-    },
-    {
-      "source": "NDEA",
-      "target": "CYP2E1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NDEA",
-      "evidence": "NDEA is a metabolic substrate of CYP2E1 (see corresponding CYP2E1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "TCE",
@@ -14261,20 +14135,36 @@
       "target": "CYP2A6",
       "type": "SUBSTRATE_OF",
       "carcinogen": "NNK",
-      "evidence": "NNK is a metabolic substrate of CYP2A6, which converts it to NNK_hydroxyl (see that edge for citation: Alpha-hydroxylation).",
+      "evidence": "Anti-CYP2A6 inhibited about half of NNK activation to genotoxic products in human liver microsomes (PMID:1423839).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "1423839",
+          "pmid": "1423839",
+          "evidence": "Antibodies against CYP2A6 inhibited NNK activation in human liver microsomes by about 50 percent (PMID:1423839).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423839/"
+        }
+      ]
     },
     {
       "source": "NNK",
       "target": "CYP2A13",
       "type": "SUBSTRATE_OF",
       "carcinogen": "NNK",
-      "evidence": "NNK is a metabolic substrate of CYP2A13, which converts it to NNK_hydroxyl (see that edge for citation: Pulmonary alpha-hydroxylation).",
+      "evidence": "Recombinant human CYP2A13 catalyzes NNK 4-hydroxylation, Km 3.6 uM and Vmax 13.8 pmol/min/pmol P450 (PMID:12975327).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12975327",
+          "pmid": "12975327",
+          "evidence": "Recombinant human CYP2A13 catalyzes NNK 4-hydroxylation, Km 3.6 uM and Vmax 13.8 pmol/min/pmol P450 (PMID:12975327).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/"
+        }
+      ]
     },
     {
       "source": "BaP",
