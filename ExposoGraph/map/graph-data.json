@@ -7195,18 +7195,20 @@
       "label": "N-hydroxylation",
       "carcinogen": "PhIP",
       "substrate_node_id": "PhIP",
-      "source_db": "Curated showcase",
-      "evidence": "N-hydroxylation",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP1A2 forms N2-hydroxy-PhIP (PMID:9855011).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A2->NOH_PhIP",
-          "evidence": "N-hydroxylation",
-          "citation": "N-hydroxylation"
+          "source_db": "PubMed",
+          "record_id": "9855011",
+          "pmid": "9855011",
+          "evidence": "Recombinant human CYP1A2 forms N2-hydroxy-PhIP (PMID:9855011).",
+          "citation": "Crofts et al., Carcinogenesis 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9855011/"
         }
       ]
     },
@@ -7217,18 +7219,20 @@
       "label": "N-hydroxylation",
       "carcinogen": "4ABP",
       "substrate_node_id": "4ABP",
-      "source_db": "Curated showcase",
-      "evidence": "N-hydroxylation",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP1A2 N-hydroxylates 4-aminobiphenyl (PMID:9111224).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A2->NOH_4ABP",
-          "evidence": "N-hydroxylation",
-          "citation": "N-hydroxylation"
+          "source_db": "PubMed",
+          "record_id": "9111224",
+          "pmid": "9111224",
+          "evidence": "Recombinant human CYP1A2 N-hydroxylates 4-aminobiphenyl (PMID:9111224).",
+          "citation": "Hammons et al., Carcinogenesis 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
         }
       ]
     },
@@ -7283,18 +7287,20 @@
       "label": "N-hydroxylation",
       "carcinogen": "MeIQx",
       "substrate_node_id": "MeIQx",
-      "source_db": "Curated showcase",
-      "evidence": "N-hydroxylation",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP1A2 N-hydroxylates MeIQx (PMID:9111224).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A2->NOH_MeIQx",
-          "evidence": "N-hydroxylation",
-          "citation": "N-hydroxylation"
+          "source_db": "PubMed",
+          "record_id": "9111224",
+          "pmid": "9111224",
+          "evidence": "Recombinant human CYP1A2 N-hydroxylates MeIQx (PMID:9111224).",
+          "citation": "Hammons et al., Carcinogenesis 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
         }
       ]
     },
@@ -13862,10 +13868,18 @@
       "target": "CYP1A2",
       "type": "SUBSTRATE_OF",
       "carcinogen": "MeIQx",
-      "evidence": "MeIQx is a metabolic substrate of CYP1A2, which converts it to NOH_MeIQx (see that edge for citation: N-hydroxylation).",
+      "evidence": "Recombinant human CYP1A2 N-hydroxylates MeIQx (PMID:9111224).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9111224",
+          "pmid": "9111224",
+          "evidence": "Recombinant human CYP1A2 N-hydroxylates MeIQx (PMID:9111224).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
+        }
+      ]
     },
     {
       "source": "Benzidine",
@@ -14142,17 +14156,25 @@
       "target": "CYP1A2",
       "type": "SUBSTRATE_OF",
       "carcinogen": "4ABP",
-      "evidence": "4ABP is a metabolic substrate of CYP1A2, which converts it to NOH_4ABP (see that edge for citation: N-hydroxylation).",
+      "evidence": "Recombinant human CYP1A2 N-hydroxylates 4-aminobiphenyl (PMID:9111224).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9111224",
+          "pmid": "9111224",
+          "evidence": "Recombinant human CYP1A2 N-hydroxylates 4-aminobiphenyl (PMID:9111224).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
+        }
+      ]
     },
     {
       "source": "PhIP",
       "target": "CYP1A2",
       "type": "SUBSTRATE_OF",
       "carcinogen": "PhIP",
-      "evidence": "PhIP is a metabolic substrate of CYP1A2, which converts it to NOH_PhIP (see that edge for citation: N-hydroxylation).",
+      "evidence": "Recombinant human CYP1A2 forms N2-hydroxy-PhIP (PMID:9855011).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
