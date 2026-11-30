@@ -2982,15 +2982,25 @@
       "role": "Reduction",
       "source_db": "PMID:34959192; PMID:21798077",
       "tissue": "Liver, Kidney",
-      "variant": "Ala140Asp (rs4925) — homozygous variant + high As: OR 4.79 for urothelial carcinoma",
+      "variant": "Ala140Asp (rs4925); high-arsenic urothelial carcinoma risk tracks the AGG/AGG diplotype with GSTO2 rs2297235 and rs156697 (HR 4.91; PMID:21798077)",
       "activity_score": 1.0,
       "tier": 3,
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PMID:34959192; PMID:21798077",
-          "tissue": "Liver, Kidney"
+          "source_db": "PubMed",
+          "record_id": "34959192",
+          "pmid": "34959192",
+          "evidence": "Human GSTO1-1 has monomethylarsonate reductase activity.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34959192/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "21798077",
+          "pmid": "21798077",
+          "evidence": "In high arsenic exposure, the GSTO1 rs4925 / GSTO2 rs2297235 / GSTO2 rs156697 AGG/AGG diplotype was associated with urothelial carcinoma (HR 4.91).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21798077/"
         }
       ]
     },
@@ -2998,20 +3008,23 @@
       "id": "GSTO2",
       "label": "GSTO2",
       "type": "Enzyme",
-      "detail": "Glutathione S-transferase Omega 2; assists arsenic reduction; Asn142Asp variant associated with altered methylation capacity",
+      "detail": "Glutathione S-transferase Omega 2; reduces monomethylarsonate (PMID:15970797).",
       "phase": "II",
       "role": "Reduction",
-      "source_db": "PMID:19680750; PMID:32650499",
+      "source_db": "PubMed",
       "tissue": "Liver",
-      "variant": "Asn142Asp (rs156697) — associated with increased urinary iAs%",
+      "variant": "Asn142Asp (rs156697)",
       "activity_score": 1.0,
       "tier": 3,
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PMID:19680750; PMID:32650499",
-          "tissue": "Liver"
+          "source_db": "PubMed",
+          "record_id": "15970797",
+          "pmid": "15970797",
+          "evidence": "GSTO2-2 has monomethylarsonate reductase activity with the same substrates as GSTO1-1.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15970797/"
         }
       ]
     },
@@ -9701,12 +9714,16 @@
       "type": "PRODUCES",
       "carcinogen": "ArsenicInorganic",
       "substrate_node_id": "MMA_V",
-      "evidence": "PMID:34959192",
+      "evidence": "GSTO1-1 reduces monomethylarsonate to monomethylarsonous acid (PMID:34959192).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "PMID:34959192"
+          "source_db": "PubMed",
+          "record_id": "34959192",
+          "pmid": "34959192",
+          "evidence": "GSTO1-1 reduces monomethylarsonate to monomethylarsonous acid (PMID:34959192).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34959192/"
         }
       ]
     },
@@ -9716,12 +9733,16 @@
       "type": "PRODUCES",
       "carcinogen": "ArsenicInorganic",
       "substrate_node_id": "MMA_V",
-      "evidence": "PMID:32650499",
+      "evidence": "GSTO2-2 reduces monomethylarsonate, as GSTO1-1 does (PMID:15970797).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "PMID:32650499"
+          "source_db": "PubMed",
+          "record_id": "15970797",
+          "pmid": "15970797",
+          "evidence": "GSTO2-2 reduces monomethylarsonate, as GSTO1-1 does (PMID:15970797).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15970797/"
         }
       ]
     },
