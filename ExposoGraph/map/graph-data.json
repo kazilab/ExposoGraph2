@@ -14228,20 +14228,36 @@
       "target": "GSTO1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "MMA_V",
-      "evidence": "MMA_V is a metabolic substrate of GSTO1 (see corresponding GSTO1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
+      "evidence": "GSTO1-1 reduces monomethylarsonate to monomethylarsonous acid (PMID:34959192).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "34959192",
+          "pmid": "34959192",
+          "evidence": "GSTO1-1 reduces monomethylarsonate to monomethylarsonous acid (PMID:34959192).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34959192/"
+        }
+      ]
     },
     {
       "source": "MMA_V",
       "target": "GSTO2",
       "type": "SUBSTRATE_OF",
       "carcinogen": "MMA_V",
-      "evidence": "MMA_V is a metabolic substrate of GSTO2 (see corresponding GSTO2 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
+      "evidence": "GSTO2-2 reduces monomethylarsonate, as GSTO1-1 does (PMID:15970797).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "15970797",
+          "pmid": "15970797",
+          "evidence": "GSTO2-2 reduces monomethylarsonate, as GSTO1-1 does (PMID:15970797).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15970797/"
+        }
+      ]
     },
     {
       "source": "Dibenz_ah_anthracene",
