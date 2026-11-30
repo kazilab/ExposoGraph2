@@ -12431,32 +12431,21 @@
       "provenance": []
     },
     {
-      "source": "CYP2E1",
-      "target": "Naphthalene_1_2_oxide",
-      "type": "PRODUCES",
-      "carcinogen": "Naphthalene",
-      "substrate_node_id": "Naphthalene",
-      "evidence": "CYP2E1 catalyzes naphthalene epoxidation; PMC4030291",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP2E1 catalyzes naphthalene epoxidation; PMC4030291"
-        }
-      ]
-    },
-    {
       "source": "CYP2F1",
       "target": "Naphthalene_1_2_oxide",
       "type": "PRODUCES",
       "carcinogen": "Naphthalene",
       "substrate_node_id": "Naphthalene",
-      "evidence": "CYP2F1 catalyzes naphthalene bioactivation in lung; PMC4030291",
+      "evidence": "Recombinant human CYP2F1 epoxidizes naphthalene (PMID:10383923).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "CYP2F1 catalyzes naphthalene bioactivation in lung; PMC4030291"
+          "source_db": "PubMed",
+          "record_id": "10383923",
+          "pmid": "10383923",
+          "evidence": "Recombinant human CYP2F1 epoxidizes naphthalene (PMID:10383923).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10383923/"
         }
       ]
     },
@@ -13863,23 +13852,21 @@
     },
     {
       "source": "Naphthalene",
-      "target": "CYP2E1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Naphthalene",
-      "evidence": "Naphthalene is a metabolic substrate of CYP2E1, which converts it to Naphthalene_1_2_oxide (see that edge for citation: CYP2E1 catalyzes naphthalene epoxidation; PMC4030291).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Naphthalene",
       "target": "CYP2F1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Naphthalene",
-      "evidence": "Naphthalene is a metabolic substrate of CYP2F1, which converts it to Naphthalene_1_2_oxide (see that edge for citation: CYP2F1 catalyzes naphthalene bioactivation in lung; PMC4030291).",
+      "evidence": "Recombinant human CYP2F1 epoxidizes naphthalene (PMID:10383923).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10383923",
+          "pmid": "10383923",
+          "evidence": "Recombinant human CYP2F1 epoxidizes naphthalene (PMID:10383923).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10383923/"
+        }
+      ]
     },
     {
       "source": "AHR",
