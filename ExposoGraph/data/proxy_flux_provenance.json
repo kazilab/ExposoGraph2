@@ -240,7 +240,7 @@
               "example_graphs.py:EthenoG",
               "reference_data.py:ERCC2"
             ],
-            "parameter_basis": "NER share of etheno-adduct repair attenuation.",
+            "parameter_basis": "1,N6-Etheno-deoxyadenosine formed from chloroethylene oxide is excised by human alkyladenine DNA glycosylase in base-excision repair (PMID:10626225).",
             "confidence": "estimated"
           }
         }

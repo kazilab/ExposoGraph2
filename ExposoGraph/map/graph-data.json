@@ -8565,14 +8565,17 @@
       "source": "etheno_dA",
       "target": "ERCC2",
       "type": "REPAIRED_BY",
-      "label": "NER proxy",
       "carcinogen": "VinylChloride",
-      "evidence": "Affiliation for the existing estimated ERCC2 repair proxy. etheno_dA is formed from chloroethylene oxide. Not a new measurement.",
+      "evidence": "1,N6-Etheno-deoxyadenosine formed from chloroethylene oxide is excised by human alkyladenine DNA glycosylase in base-excision repair (PMID:10626225).",
       "origin": "seeded",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Endpoint for classes.VinylChloride.pathways.repair.ERCC2. Estimated proxy, not an independent kinetic claim."
+          "source_db": "PubMed",
+          "record_id": "10626225",
+          "pmid": "10626225",
+          "evidence": "1,N6-Etheno-deoxyadenosine formed from chloroethylene oxide is excised by human alkyladenine DNA glycosylase in base-excision repair (PMID:10626225).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
     },
