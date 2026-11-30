@@ -7243,18 +7243,20 @@
       "label": "Secondary epoxidation",
       "carcinogen": "AFB1",
       "substrate_node_id": "AFB1",
-      "source_db": "Curated showcase",
-      "evidence": "Secondary epoxidation",
+      "source_db": "PubMed",
+      "evidence": "Expressed human CYP1A2 forms the aflatoxin B1-8,9-epoxide at both 16 and 128 uM (PMID:8261428).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A2->AFB1_epoxide",
-          "evidence": "Secondary epoxidation",
-          "citation": "Secondary epoxidation"
+          "source_db": "PubMed",
+          "record_id": "8261428",
+          "pmid": "8261428",
+          "evidence": "Expressed human CYP1A2 forms the aflatoxin B1-8,9-epoxide at both 16 and 128 uM (PMID:8261428).",
+          "citation": "Gallagher et al., Cancer Res 1994",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8261428/"
         }
       ]
     },
@@ -7626,18 +7628,20 @@
       "label": "Aflatoxin epoxidation",
       "carcinogen": "AFB1",
       "substrate_node_id": "AFB1",
-      "source_db": "Curated showcase",
-      "evidence": "Aflatoxin epoxidation",
+      "source_db": "PubMed",
+      "evidence": "Expressed human CYP3A4 forms the aflatoxin B1-8,9-epoxide only at 128 uM (PMID:8261428).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP3A4->AFB1_epoxide",
-          "evidence": "Aflatoxin epoxidation",
-          "citation": "Aflatoxin epoxidation"
+          "source_db": "PubMed",
+          "record_id": "8261428",
+          "pmid": "8261428",
+          "evidence": "Expressed human CYP3A4 forms the aflatoxin B1-8,9-epoxide only at 128 uM (PMID:8261428).",
+          "citation": "Gallagher et al., Cancer Res 1994",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8261428/"
         }
       ]
     },
@@ -14094,20 +14098,36 @@
       "target": "CYP1A2",
       "type": "SUBSTRATE_OF",
       "carcinogen": "AFB1",
-      "evidence": "AFB1 is a metabolic substrate of CYP1A2, which converts it to AFB1_epoxide (see that edge for citation: Secondary epoxidation).",
+      "evidence": "Expressed human CYP1A2 forms the aflatoxin B1-8,9-epoxide at both 16 and 128 uM (PMID:8261428).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8261428",
+          "pmid": "8261428",
+          "evidence": "Expressed human CYP1A2 forms the aflatoxin B1-8,9-epoxide at both 16 and 128 uM (PMID:8261428).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8261428/"
+        }
+      ]
     },
     {
       "source": "AFB1",
       "target": "CYP3A4",
       "type": "SUBSTRATE_OF",
       "carcinogen": "AFB1",
-      "evidence": "AFB1 is a metabolic substrate of CYP3A4, which converts it to AFB1_epoxide (see that edge for citation: Aflatoxin epoxidation).",
+      "evidence": "Expressed human CYP3A4 forms the aflatoxin B1-8,9-epoxide only at 128 uM (PMID:8261428).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8261428",
+          "pmid": "8261428",
+          "evidence": "Expressed human CYP3A4 forms the aflatoxin B1-8,9-epoxide only at 128 uM (PMID:8261428).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8261428/"
+        }
+      ]
     },
     {
       "source": "Benzene",
