@@ -7367,12 +7367,24 @@
       "type": "PRODUCES",
       "carcinogen": "Cyclophosphamide",
       "substrate_node_id": "Cyclophosphamide",
-      "evidence": "Major 4-hydroxylation activity in human liver microsomes (PMID:8242617; PMID:10348794)",
+      "source_db": "PubMed",
+      "evidence": "Human liver CYP2B preferentially 4-hydroxylates cyclophosphamide, and expressed CYP2B6 is a major 4-hydroxylase (PMID:8242617; PMID:10348794).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Major 4-hydroxylation activity in human liver microsomes (PMID:8242617; PMID:10348794)"
+          "source_db": "PubMed",
+          "record_id": "8242617",
+          "pmid": "8242617",
+          "evidence": "Liver microsomal CYP2B preferentially 4-hydroxylates cyclophosphamide, and expressed CYP2B6 is catalytically competent (PMID:8242617).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8242617/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10348794",
+          "pmid": "10348794",
+          "evidence": "Expressed CYP2B6 has the highest cyclophosphamide 4-hydroxylase activity, and CYP2B6 is a major catalyst in human liver microsomes (PMID:10348794).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10348794/"
         }
       ]
     },
@@ -7671,12 +7683,24 @@
       "type": "PRODUCES",
       "carcinogen": "Cyclophosphamide",
       "substrate_node_id": "Cyclophosphamide",
-      "evidence": "Secondary 4-hydroxylation with competing N-dechloroethylation producing chloroacetaldehyde (PMID:8242617)",
+      "source_db": "PubMed",
+      "evidence": "Expressed CYP3A4 hydroxylates cyclophosphamide, but liver microsomal CYP3A inhibition has little effect on cyclophosphamide and preferentially 4-hydroxylates ifosfamide (PMID:8242617; PMID:10348794).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Secondary 4-hydroxylation with competing N-dechloroethylation producing chloroacetaldehyde (PMID:8242617)"
+          "source_db": "PubMed",
+          "record_id": "8242617",
+          "pmid": "8242617",
+          "evidence": "Expressed CYP3A4 hydroxylates cyclophosphamide, but anti-CYP3A and troleandomycin have little effect on liver microsomal cyclophosphamide hydroxylation and inhibit ifosfamide hydroxylation (PMID:8242617).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8242617/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10348794",
+          "pmid": "10348794",
+          "evidence": "CYP3A4 has the highest expressed activity toward ifosfamide and is the dominant ifosfamide 4-hydroxylase in most human livers (PMID:10348794).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10348794/"
         }
       ]
     },
@@ -14004,20 +14028,50 @@
       "target": "CYP2B6",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Cyclophosphamide",
-      "evidence": "Cyclophosphamide is a metabolic substrate of CYP2B6, which converts it to 4OH_cyclophosphamide (see that edge for citation: Major 4-hydroxylation activity in human liver microsomes (PMID:8242617; PMID:10348794)).",
+      "evidence": "Human liver CYP2B preferentially 4-hydroxylates cyclophosphamide, and expressed CYP2B6 is a major 4-hydroxylase (PMID:8242617; PMID:10348794).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8242617",
+          "pmid": "8242617",
+          "evidence": "Liver microsomal CYP2B preferentially 4-hydroxylates cyclophosphamide, and expressed CYP2B6 is catalytically competent (PMID:8242617).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8242617/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10348794",
+          "pmid": "10348794",
+          "evidence": "Expressed CYP2B6 has the highest cyclophosphamide 4-hydroxylase activity, and CYP2B6 is a major catalyst in human liver microsomes (PMID:10348794).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10348794/"
+        }
+      ]
     },
     {
       "source": "Cyclophosphamide",
       "target": "CYP3A4",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Cyclophosphamide",
-      "evidence": "Cyclophosphamide is a metabolic substrate of CYP3A4, which converts it to 4OH_cyclophosphamide (see that edge for citation: Secondary 4-hydroxylation with competing N-dechloroethylation producing chloroacetaldehyde (PMID:8242617)).",
+      "evidence": "Expressed CYP3A4 hydroxylates cyclophosphamide, but liver microsomal CYP3A inhibition has little effect on cyclophosphamide and preferentially 4-hydroxylates ifosfamide (PMID:8242617; PMID:10348794).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8242617",
+          "pmid": "8242617",
+          "evidence": "Expressed CYP3A4 hydroxylates cyclophosphamide, but anti-CYP3A and troleandomycin have little effect on liver microsomal cyclophosphamide hydroxylation and inhibit ifosfamide hydroxylation (PMID:8242617).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8242617/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10348794",
+          "pmid": "10348794",
+          "evidence": "CYP3A4 has the highest expressed activity toward ifosfamide and is the dominant ifosfamide 4-hydroxylase in most human livers (PMID:10348794).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10348794/"
+        }
+      ]
     },
     {
       "source": "Urethane",
