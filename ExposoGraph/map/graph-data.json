@@ -2018,28 +2018,6 @@
       ]
     },
     {
-      "id": "BaP_epoxide",
-      "label": "BaP-7,8-epoxide",
-      "type": "Metabolite",
-      "detail": "Initial PAH epoxide intermediate formed during BaP activation.",
-      "reactivity": "Intermediate",
-      "source_db": "Curated showcase",
-      "evidence": "Initial PAH epoxide intermediate formed during BaP activation.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "BaP_epoxide",
-      "canonical_label": "BaP-7,8-epoxide",
-      "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "BaP_epoxide",
-          "evidence": "Initial PAH epoxide intermediate formed during BaP activation.",
-          "citation": "Curated metabolite entry for BaP-7,8-epoxide"
-        }
-      ]
-    },
-    {
       "id": "NOH_PhIP",
       "label": "N-hydroxy-PhIP",
       "type": "Metabolite",
@@ -3701,7 +3679,7 @@
         }
       ]
     },
-        {
+    {
       "id": "DCVC",
       "label": "DCVC",
       "type": "Metabolite",
@@ -5226,16 +5204,6 @@
       ]
     },
     {
-      "id": "DBA_3_4_diol",
-      "label": "Dibenz[a,h]anthracene-3,4-diol",
-      "type": "Metabolite",
-      "detail": "M-region dihydrodiol intermediate formed by CYP1A1/CYP1B1 epoxidation and EPHX1 hydration. Further activated to bis-diol-epoxide.",
-      "reactivity": "Intermediate",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "DBA_diol_epoxide",
       "label": "Dibenz[a,h]anthracene bis-diol-epoxide",
       "type": "Metabolite",
@@ -5285,16 +5253,6 @@
           "citation": "IARC Monographs Vol. 92, Suppl. 7"
         }
       ]
-    },
-    {
-      "id": "BaA_3_4_diol",
-      "label": "Benz[a]anthracene-3,4-diol",
-      "type": "Metabolite",
-      "detail": "Dihydrodiol intermediate formed by CYP1A1/CYP1B1 epoxidation and EPHX1 hydration.",
-      "reactivity": "Intermediate",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "BaA_diol_epoxide",
@@ -5348,16 +5306,6 @@
       ]
     },
     {
-      "id": "Chrysene_1_2_diol",
-      "label": "Chrysene-1,2-diol",
-      "type": "Metabolite",
-      "detail": "Dihydrodiol intermediate formed by CYP1A1/CYP1B1 epoxidation and EPHX1 hydration.",
-      "reactivity": "Intermediate",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "Chrysene_diol_epoxide",
       "label": "Chrysene-1,2-diol-3,4-epoxide",
       "type": "Metabolite",
@@ -5407,16 +5355,6 @@
           "citation": "IARC Monographs Vol. 92"
         }
       ]
-    },
-    {
-      "id": "BbF_9_10_diol",
-      "label": "Benzo[b]fluoranthene-9,10-diol",
-      "type": "Metabolite",
-      "detail": "Dihydrodiol intermediate formed by CYP1A1/CYP1B1 epoxidation and EPHX1 hydration.",
-      "reactivity": "Intermediate",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "BbF_diol_epoxide",
@@ -5674,7 +5612,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "id": "bilirubin",
       "label": "Bilirubin",
       "type": "Substrate",
@@ -5735,7 +5673,7 @@
         }
       ]
     },
-        {
+    {
       "id": "cotinine",
       "label": "Cotinine",
       "type": "Substrate",
@@ -5780,7 +5718,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "id": "diclofenac",
       "label": "Diclofenac",
       "type": "Substrate",
@@ -5798,7 +5736,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "id": "ethacrynic_acid",
       "label": "Ethacrynic acid",
       "type": "Substrate",
@@ -5868,7 +5806,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "id": "nicotine",
       "label": "Nicotine",
       "type": "Substrate",
@@ -6954,45 +6892,24 @@
     },
     {
       "source": "CYP1A1",
-      "target": "BaP_epoxide",
-      "type": "PRODUCES",
-      "label": "BaP epoxidation",
-      "carcinogen": "BaP",
-      "substrate_node_id": "BaP",
-      "source_db": "Curated showcase",
-      "evidence": "BaP epoxidation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A1->BaP_epoxide",
-          "evidence": "BaP epoxidation",
-          "citation": "BaP epoxidation"
-        }
-      ]
-    },
-    {
-      "source": "CYP1A1",
       "target": "BPDE",
       "type": "PRODUCES",
       "label": "Second epoxidation to BPDE",
       "carcinogen": "BaP",
       "substrate_node_id": "BaP_diol",
-      "source_db": "Curated showcase",
-      "evidence": "Second epoxidation to BPDE",
+      "source_db": "PubMed",
+      "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A1->BPDE",
-          "evidence": "Second epoxidation to BPDE",
-          "citation": "Second epoxidation to BPDE"
+          "source_db": "PubMed",
+          "record_id": "14633740",
+          "pmid": "14633740",
+          "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14633740/"
         }
       ]
     },
@@ -7070,50 +6987,6 @@
           "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
           "citation": "KEGG pathway record for Xenobiotic metabolism by cytochrome P450",
           "url": "https://www.kegg.jp/entry/hsa00980"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "BaP_epoxide",
-      "type": "PRODUCES",
-      "label": "Extrahepatic BaP epoxidation",
-      "carcinogen": "BaP",
-      "substrate_node_id": "BaP",
-      "source_db": "Curated showcase",
-      "evidence": "Extrahepatic BaP epoxidation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1B1->BaP_epoxide",
-          "evidence": "Extrahepatic BaP epoxidation",
-          "citation": "Extrahepatic BaP epoxidation"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "BPDE",
-      "type": "PRODUCES",
-      "label": "Second epoxidation to BPDE",
-      "carcinogen": "BaP",
-      "substrate_node_id": "BaP_diol",
-      "source_db": "Curated showcase",
-      "evidence": "Second epoxidation to BPDE",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1B1->BPDE",
-          "evidence": "Second epoxidation to BPDE",
-          "citation": "Second epoxidation to BPDE"
         }
       ]
     },
@@ -7346,7 +7219,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-            {
+    {
       "source": "CYP2E1",
       "target": "hsa00980",
       "type": "PATHWAY",
@@ -7513,19 +7386,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10348794/"
         }
       ]
-    },
-    {
-      "source": "EPHX1",
-      "target": "BaP_diol",
-      "type": "PRODUCES",
-      "label": "hydrolysis",
-      "carcinogen": "BaP",
-      "substrate_node_id": "BaP_epoxide",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": []
     },
     {
       "source": "AFB1_epoxide",
@@ -7958,7 +7818,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "source": "Vinyl_carbamate_epoxide",
       "target": "GSTT1",
       "type": "DETOXIFIED_BY",
@@ -12483,36 +12343,6 @@
       ]
     },
     {
-      "source": "CYP1A1",
-      "target": "DBA_3_4_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Dibenz_ah_anthracene",
-      "substrate_node_id": "Dibenz_ah_anthracene",
-      "evidence": "CYP1A1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1A1 catalyzes initial epoxidation"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "DBA_3_4_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Dibenz_ah_anthracene",
-      "substrate_node_id": "Dibenz_ah_anthracene",
-      "evidence": "CYP1B1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1B1 catalyzes initial epoxidation"
-        }
-      ]
-    },
-    {
       "source": "DBA_diol_epoxide",
       "target": "DBA_dG",
       "type": "FORMS_ADDUCT",
@@ -12533,36 +12363,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "CYP1A1",
-      "target": "BaA_3_4_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Benz_a_anthracene",
-      "substrate_node_id": "Benz_a_anthracene",
-      "evidence": "CYP1A1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1A1 catalyzes initial epoxidation"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "BaA_3_4_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Benz_a_anthracene",
-      "substrate_node_id": "Benz_a_anthracene",
-      "evidence": "CYP1B1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1B1 catalyzes initial epoxidation"
-        }
-      ]
     },
     {
       "source": "BaA_diol_epoxide",
@@ -12587,36 +12387,6 @@
       "provenance": []
     },
     {
-      "source": "CYP1A1",
-      "target": "Chrysene_1_2_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Chrysene",
-      "substrate_node_id": "Chrysene",
-      "evidence": "CYP1A1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1A1 catalyzes initial epoxidation"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "Chrysene_1_2_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Chrysene",
-      "substrate_node_id": "Chrysene",
-      "evidence": "CYP1B1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1B1 catalyzes initial epoxidation"
-        }
-      ]
-    },
-    {
       "source": "Chrysene_diol_epoxide",
       "target": "Chrysene_dG",
       "type": "FORMS_ADDUCT",
@@ -12637,36 +12407,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "CYP1A1",
-      "target": "BbF_9_10_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Benzo_b_fluoranthene",
-      "substrate_node_id": "Benzo_b_fluoranthene",
-      "evidence": "CYP1A1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1A1 catalyzes initial epoxidation"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "BbF_9_10_diol",
-      "type": "PRODUCES",
-      "carcinogen": "Benzo_b_fluoranthene",
-      "substrate_node_id": "Benzo_b_fluoranthene",
-      "evidence": "CYP1B1 catalyzes initial epoxidation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CYP1B1 catalyzes initial epoxidation"
-        }
-      ]
     },
     {
       "source": "BbF_diol_epoxide",
@@ -13050,7 +12790,7 @@
       ],
       "evidence": "PhIP is a metabolic substrate of CYP1A1."
     },
-        {
+    {
       "source": "7_ethoxyresorufin",
       "target": "CYP1A1",
       "type": "DETOXIFIED_BY",
@@ -13060,7 +12800,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "source": "4ABP",
       "target": "CYP1B1",
       "type": "SUBSTRATE_OF",
@@ -13419,7 +13159,7 @@
       "provenance": [],
       "evidence": "Benzene is a metabolic substrate of CYP2F1."
     },
-        {
+    {
       "source": "3_methylindole",
       "target": "CYP2F1",
       "type": "SUBSTRATE_OF",
@@ -13561,7 +13301,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "source": "CYP2E1",
       "target": "Vinyl_carbamate_epoxide",
       "type": "PRODUCES",
@@ -13577,126 +13317,6 @@
           "pmid": "20205516",
           "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
-        }
-      ]
-    },
-    {
-      "source": "CYP1A1",
-      "target": "DBA_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Dibenz_ah_anthracene",
-      "substrate_node_id": "DBA_3_4_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to bis-diol-epoxide; PMID:8439967",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to bis-diol-epoxide; PMID:8439967"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "DBA_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Dibenz_ah_anthracene",
-      "substrate_node_id": "DBA_3_4_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to bis-diol-epoxide; PMID:8439967",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to bis-diol-epoxide; PMID:8439967"
-        }
-      ]
-    },
-    {
-      "source": "CYP1A1",
-      "target": "BaA_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Benz_a_anthracene",
-      "substrate_node_id": "BaA_3_4_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to diol-epoxide; PMID:22282977",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to diol-epoxide; PMID:22282977"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "BaA_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Benz_a_anthracene",
-      "substrate_node_id": "BaA_3_4_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to diol-epoxide; PMID:22282977",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to diol-epoxide; PMID:22282977"
-        }
-      ]
-    },
-    {
-      "source": "CYP1A1",
-      "target": "Chrysene_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Chrysene",
-      "substrate_node_id": "Chrysene_1_2_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to 1,2-diol-3,4-epoxide; PMID:6652874",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to 1,2-diol-3,4-epoxide; PMID:6652874"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "Chrysene_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Chrysene",
-      "substrate_node_id": "Chrysene_1_2_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to 1,2-diol-3,4-epoxide; PMID:6652874",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to 1,2-diol-3,4-epoxide; PMID:6652874"
-        }
-      ]
-    },
-    {
-      "source": "CYP1A1",
-      "target": "BbF_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Benzo_b_fluoranthene",
-      "substrate_node_id": "BbF_9_10_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to 9,10-diol-11,12-epoxide; Polycyclic Aromatic Compounds 1994",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to 9,10-diol-11,12-epoxide; Polycyclic Aromatic Compounds 1994"
-        }
-      ]
-    },
-    {
-      "source": "CYP1B1",
-      "target": "BbF_diol_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Benzo_b_fluoranthene",
-      "substrate_node_id": "BbF_9_10_diol",
-      "evidence": "Further CYP1A1/CYP1B1 oxidation to 9,10-diol-11,12-epoxide; Polycyclic Aromatic Compounds 1994",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Further CYP1A1/CYP1B1 oxidation to 9,10-diol-11,12-epoxide; Polycyclic Aromatic Compounds 1994"
         }
       ]
     },
@@ -13810,7 +13430,7 @@
         }
       ]
     },
-            {
+    {
       "source": "Ethanol",
       "target": "ADH1B",
       "type": "SUBSTRATE_OF",
@@ -14146,50 +13766,54 @@
       "target": "CYP1A1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "BaP",
-      "evidence": "BaP is a metabolic substrate of CYP1A1, which converts it to BaP_epoxide (see that edge for citation: BaP epoxidation).",
+      "evidence": "Human CYP1A1 oxidizes benzo[a]pyrene (PMID:24362093).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "24362093",
+          "pmid": "24362093",
+          "evidence": "Human CYP1A1 oxidizes benzo[a]pyrene (PMID:24362093).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24362093/"
+        }
+      ]
     },
     {
       "source": "BaP",
       "target": "CYP1B1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "BaP",
-      "evidence": "BaP is a metabolic substrate of CYP1B1, which converts it to BaP_epoxide (see that edge for citation: Extrahepatic BaP epoxidation).",
+      "evidence": "Recombinant human CYP1B1 oxidizes benzo[a]pyrene; the 7,8-dihydrodiol is formed when epoxide hydrolase is present (PMID:10409402).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "BaP_epoxide",
-      "target": "EPHX1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "BaP_epoxide",
-      "evidence": "BaP_epoxide is a metabolic substrate of EPHX1 (see corresponding EPHX1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "Recombinant human CYP1B1 oxidizes benzo[a]pyrene; the 7,8-dihydrodiol is formed when epoxide hydrolase is present (PMID:10409402).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        }
+      ]
     },
     {
       "source": "BaP_diol",
       "target": "CYP1A1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "BaP_diol",
-      "evidence": "BaP_diol is a metabolic substrate of CYP1A1 (see corresponding CYP1A1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
+      "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "BaP_diol",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "BaP_diol",
-      "evidence": "BaP_diol is a metabolic substrate of CYP1B1 (see corresponding CYP1B1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "14633740",
+          "pmid": "14633740",
+          "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14633740/"
+        }
+      ]
     },
     {
       "source": "AndrogenicAnabolicSteroids",
@@ -14236,166 +13860,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/15970797/"
         }
       ]
-    },
-    {
-      "source": "Dibenz_ah_anthracene",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Dibenz_ah_anthracene",
-      "evidence": "Dibenz_ah_anthracene is a metabolic substrate of CYP1A1, which converts it to DBA_3_4_diol (see that edge for citation: CYP1A1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Dibenz_ah_anthracene",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Dibenz_ah_anthracene",
-      "evidence": "Dibenz_ah_anthracene is a metabolic substrate of CYP1B1, which converts it to DBA_3_4_diol (see that edge for citation: CYP1B1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "DBA_3_4_diol",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "DBA_3_4_diol",
-      "evidence": "DBA_3_4_diol is a metabolic substrate of CYP1A1 (see corresponding CYP1A1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "DBA_3_4_diol",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "DBA_3_4_diol",
-      "evidence": "DBA_3_4_diol is a metabolic substrate of CYP1B1 (see corresponding CYP1B1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Benz_a_anthracene",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benz_a_anthracene",
-      "evidence": "Benz_a_anthracene is a metabolic substrate of CYP1A1, which converts it to BaA_3_4_diol (see that edge for citation: CYP1A1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Benz_a_anthracene",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benz_a_anthracene",
-      "evidence": "Benz_a_anthracene is a metabolic substrate of CYP1B1, which converts it to BaA_3_4_diol (see that edge for citation: CYP1B1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "BaA_3_4_diol",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "BaA_3_4_diol",
-      "evidence": "BaA_3_4_diol is a metabolic substrate of CYP1A1 (see corresponding CYP1A1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "BaA_3_4_diol",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "BaA_3_4_diol",
-      "evidence": "BaA_3_4_diol is a metabolic substrate of CYP1B1 (see corresponding CYP1B1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Chrysene",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Chrysene",
-      "evidence": "Chrysene is a metabolic substrate of CYP1A1, which converts it to Chrysene_1_2_diol (see that edge for citation: CYP1A1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Chrysene",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Chrysene",
-      "evidence": "Chrysene is a metabolic substrate of CYP1B1, which converts it to Chrysene_1_2_diol (see that edge for citation: CYP1B1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Chrysene_1_2_diol",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Chrysene_1_2_diol",
-      "evidence": "Chrysene_1_2_diol is a metabolic substrate of CYP1A1 (see corresponding CYP1A1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Chrysene_1_2_diol",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Chrysene_1_2_diol",
-      "evidence": "Chrysene_1_2_diol is a metabolic substrate of CYP1B1 (see corresponding CYP1B1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Benzo_b_fluoranthene",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benzo_b_fluoranthene",
-      "evidence": "Benzo_b_fluoranthene is a metabolic substrate of CYP1A1, which converts it to BbF_9_10_diol (see that edge for citation: CYP1A1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Benzo_b_fluoranthene",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benzo_b_fluoranthene",
-      "evidence": "Benzo_b_fluoranthene is a metabolic substrate of CYP1B1, which converts it to BbF_9_10_diol (see that edge for citation: CYP1B1 catalyzes initial epoxidation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "BbF_9_10_diol",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "BbF_9_10_diol",
-      "evidence": "BbF_9_10_diol is a metabolic substrate of CYP1A1 (see corresponding CYP1A1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "BbF_9_10_diol",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "BbF_9_10_diol",
-      "evidence": "BbF_9_10_diol is a metabolic substrate of CYP1B1 (see corresponding CYP1B1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "Naphthalene",

@@ -346,27 +346,6 @@
         "ki_reference": null,
         "notes": "CYP1A2 is primary HCA activator; CYP1A1 secondary"
       },
-      "chrysene": {
-        "source_node_id": "Chrysene",
-        "km_source": "no_direct_reference_available; assumed from structural homology to BaP",
-        "km_confidence": "assumed",
-        "vmax_source": "no_direct_reference_available; assumed from structural homology",
-        "vmax_confidence": "assumed",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Km estimated by PAH class analogy; requires empirical confirmation"
-      },
-      "DMBA": {
-        "km_source": "no_direct_reference_available; assumed from structural homology to other CYP1A1-activated PAHs",
-        "km_confidence": "assumed",
-        "vmax_source": "no_direct_reference_available; assumed from structural homology to other CYP1A1-activated PAHs",
-        "vmax_confidence": "assumed",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "7,12-dimethylbenz[a]anthracene; model PAH carcinogen. The prior Wen & Walle 2005 citation did not directly support CYP1A1 DMBA kinetic constants, so this entry is now treated as a semi-quantitative proxy pending direct measurement."
-      },
       "7_ethoxyresorufin": {
         "source_node_id": "7_ethoxyresorufin",
         "km_source": "PMID:16719376; DOI:10.1385/1-59259-998-2:85",
@@ -377,28 +356,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "EROD probe substrate used for comparative analysis of cDNA-expressed human CYP1A1, CYP1A2, and CYP1B1."
-      },
-      "benzo_a_anthracene": {
-        "source_node_id": "Benz_a_anthracene",
-        "km_source": "no_direct_reference_available; proxy anchored to PMID:11502724",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; proxy anchored to PMID:11502724",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "4-ring PAH; CYP1A1 activation is supported in broader human P450 procarcinogen activation assays, but a direct purified-enzyme kinetic constant for benzo[a]anthracene was not validated here."
-      },
-      "dibenz_ah_anthracene": {
-        "source_node_id": "Dibenz_ah_anthracene",
-        "km_source": "no_direct_reference_available; estimated from Shimada PAH series",
-        "km_confidence": "medium",
-        "vmax_source": "no_direct_reference_available; estimated from Shimada PAH series",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "5-ring PAH; IARC 2A carcinogen"
       },
       "estradiol_2_OH": {
         "source_node_id": "E2",

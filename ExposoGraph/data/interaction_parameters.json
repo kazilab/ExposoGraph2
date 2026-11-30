@@ -774,17 +774,6 @@
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/PhIP"
         },
-        "chrysene": {
-          "source_node_id": "Chrysene",
-          "Km_uM": 0.5,
-          "Vmax_relative": 1.5,
-          "relative_priority": 1,
-          "product": "chrysene_diol_epoxide",
-          "product_carcinogenic": true,
-          "notes": "PAH component of cigarette smoke",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/chrysene"
-        },
         "7_ethoxyresorufin": {
           "source_node_id": "7_ethoxyresorufin",
           "Km_uM": 0.1,
@@ -796,28 +785,6 @@
           "assumed_ki": false,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/7_ethoxyresorufin",
           "Ki_uM": 0.05
-        },
-        "benzo_a_anthracene": {
-          "source_node_id": "Benz_a_anthracene",
-          "Km_uM": 0.5,
-          "Vmax_relative": 1.3,
-          "relative_priority": 2,
-          "product": "BaA_3_4_diol_1_2_epoxide",
-          "product_carcinogenic": true,
-          "notes": "4-ring PAH; combustion marker and IARC 2B",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/benzo_a_anthracene"
-        },
-        "dibenz_ah_anthracene": {
-          "source_node_id": "Dibenz_ah_anthracene",
-          "Km_uM": 0.3,
-          "Vmax_relative": 1.4,
-          "relative_priority": 1,
-          "product": "DBahA_diol_epoxide",
-          "product_carcinogenic": true,
-          "notes": "5-ring PAH; IARC 2A; high-affinity CYP1A1 activation",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/dibenz_ah_anthracene"
         },
         "estradiol_2_OH": {
           "source_node_id": "E2",
@@ -875,17 +842,6 @@
           "assumed_ki": false,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1B1/BaP",
           "Ki_uM": 0.1
-        },
-        "Dibenz_ah_anthracene": {
-          "source_node_id": "Dibenz_ah_anthracene",
-          "Km_uM": 0.4,
-          "Vmax_relative": 1.1,
-          "relative_priority": 1,
-          "product": "DBA_diol_epoxide",
-          "product_carcinogenic": true,
-          "notes": "Mapped from the legacy DMBA placeholder (removed from the graph; non-IARC-evaluated) to Dibenz[a,h]anthracene (IARC Group 2A). Km/Vmax carried over unchanged from the DMBA placeholder pending dedicated kinetic revalidation.",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1B1/Dibenz_ah_anthracene"
         },
         "4_aminobiphenyl": {
           "source_node_id": "4ABP",
