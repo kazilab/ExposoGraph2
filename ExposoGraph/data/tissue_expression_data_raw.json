@@ -52,13 +52,11 @@
       ]
     },
     "source_gene_aliases": {
-      "CCBL1": "KYAT1",
       "HLA_DPB1": "HLA-DPB1",
       "CAR": "NR1I3",
       "PXR": "NR1I2",
       "DMT1_Pb": "SLC11A2",
       "LAT1_Hg": "SLC7A5",
-      "SEPP1": "SELENOP",
       "ZIP14_Co": "SLC39A14",
       "GPx": "GPX1",
       "RyR": "RYR1"
@@ -271,18 +269,6 @@
       "esophagus": 0.1,
       "skin_not_sun_exposed": 0.7,
       "skin_sun_exposed": 0.7
-    },
-    "CCBL1": {
-      "liver": 11.8,
-      "lung": 3.2,
-      "prostate": 7.0,
-      "bladder": 7.1,
-      "colon": 3.65,
-      "breast": 3.1,
-      "kidney": 7.6,
-      "esophagus": 4.9,
-      "skin_not_sun_exposed": 5.1,
-      "skin_sun_exposed": 4.0
     },
     "COMT": {
       "liver": 268.0,
@@ -799,18 +785,6 @@
       "esophagus": 6.0,
       "skin_not_sun_exposed": 6.9,
       "skin_sun_exposed": 5.8
-    },
-    "SEPP1": {
-      "liver": 1782.0,
-      "lung": 327.0,
-      "prostate": 109.2,
-      "bladder": 111.8,
-      "colon": 179.7,
-      "breast": 280.6,
-      "kidney": 211.7,
-      "esophagus": 94.9,
-      "skin_not_sun_exposed": 126.9,
-      "skin_sun_exposed": 114.7
     },
     "SLC11A1": {
       "liver": 5.3,

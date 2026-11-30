@@ -47,7 +47,7 @@
       {
         "priority": 6,
         "source": "PubMed primary literature",
-        "scope": "Long-tail manual curation for ADH1B/1C/5, AKR1C2/3, SRD5A1/2, CYP17A1, CYP19A1, AS3MT, MT1A/MT2A, CCBL1, HLA-DPB1, and other non-canonical interactions",
+        "scope": "Long-tail manual curation for ADH1B/1C/5, AKR1C2/3, SRD5A1/2, CYP17A1, CYP19A1, AS3MT, MT1A/MT2A, HLA-DPB1, and other non-canonical interactions",
         "status": "supporting_reference"
       }
     ],
@@ -142,7 +142,7 @@
           "requested_pair_count_estimate": 3,
           "already_parameterized_enzymes": [],
           "already_parameterized_pair_count": 0,
-          "pending_enzymes": ["CCBL1", "HLA-DPB1"],
+          "pending_enzymes": ["HLA-DPB1"],
           "notes": "Niche exposure modifiers identified for later curation."
         }
       },

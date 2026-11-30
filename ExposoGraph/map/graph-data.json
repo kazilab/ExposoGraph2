@@ -3650,22 +3650,6 @@
       ]
     },
     {
-      "id": "CCBL1",
-      "label": "CCBL1",
-      "type": "Enzyme",
-      "detail": "Cysteine conjugate beta-lyase 1; renal proximal tubule enzyme that bioactivates DCVC to reactive DCVT thiol, causing DNA adducts and VHL mutations. rs2293968/rs2280841/rs2259043/rs941960 tagging SNPs.",
-      "phase": "II",
-      "role": "Activation",
-      "tissue": "kidney (proximal tubule)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "tissue": "kidney (proximal tubule)"
-        }
-      ]
-    },
-    {
       "id": "Acetaldehyde_int",
       "label": "Acetaldehyde (intracellular)",
       "type": "Metabolite",
@@ -4616,25 +4600,6 @@
       "provenance": [
         {
           "tissue": "blood, liver, kidney"
-        }
-      ]
-    },
-    {
-      "id": "SEPP1",
-      "label": "SEPP1",
-      "type": "Enzyme",
-      "detail": "Selenoprotein P. Protective against mercury toxicity via selenium antagonism.",
-      "group": "Selenium_Protection",
-      "phase": "II",
-      "role": "Detoxification",
-      "tissue": "liver, plasma",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "SEPP1",
-      "canonical_label": "SEPP1",
-      "provenance": [
-        {
-          "tissue": "liver, plasma"
         }
       ]
     },

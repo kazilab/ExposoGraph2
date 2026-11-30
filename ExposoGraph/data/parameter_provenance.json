@@ -90,7 +90,6 @@
         "GSTO2",
         "MT1A",
         "MT2A",
-        "CCBL1",
         "HLA-DPB1"
       ],
       "pending_induction_only_regulators": ["AHR", "ARNT"]

@@ -56,7 +56,6 @@ NCBI_GENE_IDS: dict[str, str] = {
     "AHR": "196",
     "ARNT": "405",
     "AHRR": "57491",
-    "CCBL1": "883",
 }
 
 # ClinPGx (formerly PharmGKB) accession IDs — verified via PharmGKB API
@@ -109,7 +108,6 @@ CLINPGX_ACCESSIONS: dict[str, str] = {
     "AHR": "PA61",
     "ARNT": "PA24717",
     "AHRR": "PA134872392",
-    "CCBL1": "PA26127",
 }
 
 DNA_REPAIR_CLASSES: dict[str, str] = {
@@ -667,14 +665,7 @@ WAVE2_GENES: list[dict[str, Any]] = [
         detail="AhR repressor; negative feedback regulator that competes with AhR for ARNT binding. cg05575921 CpG hypomethylation is a validated blood-based biomarker for tobacco/TCDD exposure",
         tissue="ubiquitous",
     ),
-    _gene_entry(
-        "CCBL1",
-        phase="II",
-        role="Bioactivation",
-        detail="Cysteine conjugate beta-lyase 1; renal proximal tubule enzyme that bioactivates DCVC to reactive DCVT thiol, causing DNA adducts and VHL tumor suppressor mutations. rs2293968, rs2280841, rs2259043, rs941960 tagging SNPs associated with elevated RCC risk",
-        tissue="kidney (proximal tubule)",
-    ),
-]
+    ]
 
 
 # ── Activity Score Reference (per-allele values, CPIC-format) ────────────
