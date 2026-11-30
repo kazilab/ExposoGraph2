@@ -261,8 +261,8 @@
         },
         "detoxification": {
           "CYP3A4_AFQ1": {
-            "source_node_id": "CYP3A4",
-            "target_node_id": "AFQ1",
+            "source_node_id": "AFB1",
+            "target_node_id": "CYP3A4",
             "rate_law": "hill",
             "hill_n": 2.0,
             "reaction": "AFB1 → AFQ1 (hydroxylation, non-reactive detox product)",
@@ -497,9 +497,7 @@
             "form": "relative_to_base",
             "confidence": "moderate"
           }
-        },
-        "detox_fraction_of_activation": 0.3,
-        "detox_entry": {"name": "NNAL_reduction", "confidence": "estimated"}
+        }
       },
       "pathways": {
         "activation": {
@@ -542,16 +540,16 @@
             "tissue_expression": ["liver", "lung"]
           }
         },
-        "detoxification": {
-          "carbonyl_reduction": {
+        "carbonyl_reduction": {
+          "AKR1C2": {
             "source_node_id": "NNK",
+            "target_node_id": "AKR1C2",
             "dormant": true,
-            "reaction": "NNK → NNAL (reduction, detoxification product)",
+            "reaction": "NNK → NNAL",
             "Km_uM": null,
-            "CLint_relative": "moderate",
             "confidence": "low",
-            "notes": "Carbonyl reduction to NNAL (4-(methylnitrosamino)-1-(3-pyridyl)-1-butanol) — major competing pathway; exact kinetics not provided",
-            "sources": ["Hecht SS nitrosamine review"],
+            "notes": "AKR1C2 reduces the NNK carbonyl to NNAL (PMID:24976539; PMID:29788210). NNAL alkylates DNA to a similar extent as NNK (PMID:3409470).",
+            "sources": ["PMID:24976539", "PMID:29788210", "PMID:3409470"],
             "tissue_expression": ["liver", "lung", "blood"]
           }
         }
@@ -570,9 +568,7 @@
         "exposure_default_field": "NDMA",
         "vmax_field": {"activation": "Vmax_pmol_min_mg"},
         "km_field": "Km_uM",
-        "unit_note": "Flux in pmol/min/mg microsomal protein",
-        "detox_fraction_of_activation": 0.1,
-        "detox_entries": false
+        "unit_note": "Flux in pmol/min/mg microsomal protein"
       },
       "pathways": {
         "activation": {
@@ -601,19 +597,6 @@
             "confidence": "high",
             "sources": ["PMID:1444447"],
             "tissue_expression": ["liver"]
-          }
-        },
-        "detoxification": {
-          "note": "No major enzymatic detoxification pathway identified for NDMA; clearance is primarily through activation and conjugation of formaldehyde downstream",
-          "ADH5_formaldehyde": {
-            "source_node_id": "Formaldehyde",
-            "target_node_id": "ADH5",
-            "dormant": true,
-            "reaction": "Formaldehyde (downstream) → Formate",
-            "CLint_relative": "low",
-            "confidence": "low",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["liver", "ubiquitous"]
           }
         }
       }
@@ -685,18 +668,16 @@
             "notes": "NAT2 O-acetylates N-hydroxy-PhIP to the DNA-reactive N-acetoxy ester (Hein et al. 2006, Int J Cancer, PMID:16570281); NAT2 genotype modulates PhIP-DNA adduct formation in vivo (Fretland et al. 2001, Toxicol Sci 59(2):226-230)",
             "sources": ["Hein DW, Fretland AJ, Doll MA. Int J Cancer. 2006;119(5):1208-1211 (PMID:16570281)", "Fretland AJ, Devanaboyina US, Feng Y, Leff MA, Xiao GH, Webb SJ, Hein DW. Toxicol Sci. 2001;59(2):226-230"],
             "tissue_expression": ["liver", "colon"]
-          }
-        },
-        "detoxification": {
+          },
           "SULT1A1": {
             "source_node_id": "NOH_PhIP",
             "target_node_id": "SULT1A1",
             "dormant": true,
-            "reaction": "N-OH-PhIP → N-sulfonyloxy-PhIP (further activation) OR competing detox sulfation",
+            "reaction": "N-OH-PhIP → N-sulfonyloxy-PhIP",
             "CLint_relative": "moderate",
             "confidence": "low",
-            "notes": "Sulfotransferases can both activate (N-O-sulfonylation) and detoxify N-OH-PhIP depending on tissue context; numerical kinetics not well established for human enzymes",
-            "sources": ["Literature estimates"],
+            "notes": "Human and rat arylsulfotransferases activate N-hydroxy-PhIP to DNA-bound products (PMID:7852185).",
+            "sources": ["PMID:7852185"],
             "tissue_expression": ["liver", "colon", "prostate"]
           }
         }
