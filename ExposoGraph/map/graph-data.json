@@ -14079,16 +14079,6 @@
       "provenance": []
     },
     {
-      "source": "4ABP",
-      "target": "NAT1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "4ABP",
-      "evidence": "4ABP is a metabolic substrate of NAT1, which converts it to NOH_4ABP (see that edge for citation: ).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "PhIP",
       "target": "CYP1A2",
       "type": "SUBSTRATE_OF",
