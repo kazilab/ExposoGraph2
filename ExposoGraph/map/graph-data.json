@@ -2959,7 +2959,7 @@
       "detail": "Arsenic (+3 oxidation state) methyltransferase; primary enzyme for iAs(III) → MMA → DMA methylation; key determinant of arsenic metabolism efficiency",
       "phase": "II",
       "role": "Methylation",
-      "source_db": "PharmVar; PMID:34730462",
+      "source_db": "PMID:22868225",
       "tissue": "Liver",
       "variant": "rs3740393, rs7085104, rs11191454 — haplotypes alter MMA/DMA ratio and cancer risk",
       "activity_score": 1.0,
@@ -2968,7 +2968,7 @@
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PharmVar; PMID:34730462",
+          "source_db": "PMID:22868225",
           "tissue": "Liver"
         }
       ]
@@ -3152,14 +3152,18 @@
       "id": "MMA_III",
       "label": "MMA(III)",
       "type": "Metabolite",
-      "detail": "Monomethylarsonous acid; trivalent methylated arsenic species. Produced by GSTO1-catalyzed reduction of MMA(V). More toxic than inorganic arsenic; generates ROS, inhibits DNA repair via PARP1, and induces oxidative DNA damage. The rate-limiting toxic metabolite in arsenic methylation pathway.",
+      "detail": "Monomethylarsonous acid. GSTO1-1 reduces monomethylarsonic acid to this trivalent species (PMID:34959192).",
       "reactivity": "Very High",
-      "source_db": "PMID:34730462",
+      "source_db": "PMID:34959192",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PMID:34730462"
+          "source_db": "PubMed",
+          "record_id": "34959192",
+          "pmid": "34959192",
+          "evidence": "GSTO1-1 reduces monomethylarsonate to monomethylarsonous acid (PMID:34959192).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34959192/"
         }
       ]
     },
@@ -3182,14 +3186,18 @@
       "id": "DMA_V",
       "label": "DMA(V)",
       "type": "Metabolite",
-      "detail": "Dimethylarsinic acid; final methylation product; less toxic than MMA; primary urinary excretion form; higher %DMA = more efficient metabolism = lower cancer risk",
+      "detail": "Dimethylarsinic acid. Recombinant human AS3MT produces this dimethylated species from arsenite and from methylarsonous acid (PMID:22868225).",
       "reactivity": "Low",
-      "source_db": "PMID:34730462",
+      "source_db": "PMID:22868225",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PMID:34730462"
+          "source_db": "PubMed",
+          "record_id": "22868225",
+          "pmid": "22868225",
+          "evidence": "Recombinant human AS3MT converts arsenite and methylarsonous acid to dimethylarsinic acid (PMID:22868225).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
         }
       ]
     },
@@ -9710,12 +9718,16 @@
       "type": "PRODUCES",
       "carcinogen": "ArsenicInorganic",
       "substrate_node_id": "ArsenicInorganic",
-      "evidence": "PMID:34730462",
+      "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "PMID:34730462"
+          "source_db": "PubMed",
+          "record_id": "22868225",
+          "pmid": "22868225",
+          "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
         }
       ]
     },
@@ -9725,12 +9737,16 @@
       "type": "PRODUCES",
       "carcinogen": "ArsenicInorganic",
       "substrate_node_id": "MMA_III",
-      "evidence": "PMID:34730462",
+      "evidence": "Recombinant human AS3MT converts arsenite and methylarsonous acid to dimethylarsinic acid (PMID:22868225).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "PMID:34730462"
+          "source_db": "PubMed",
+          "record_id": "22868225",
+          "pmid": "22868225",
+          "evidence": "Recombinant human AS3MT converts arsenite and methylarsonous acid to dimethylarsinic acid (PMID:22868225).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
         }
       ]
     },
@@ -13894,10 +13910,18 @@
       "target": "AS3MT",
       "type": "SUBSTRATE_OF",
       "carcinogen": "ArsenicInorganic",
-      "evidence": "ArsenicInorganic is a metabolic substrate of AS3MT, which converts it to MMA_V (see that edge for citation: PMID:34730462).",
+      "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "22868225",
+          "pmid": "22868225",
+          "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
+        }
+      ]
     },
     {
       "source": "NDEA",
