@@ -13823,16 +13823,6 @@
       ]
     },
     {
-      "source": "AndrogenicAnabolicSteroids",
-      "target": "AKR1C3",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "AndrogenicAnabolicSteroids",
-      "evidence": "AndrogenicAnabolicSteroids is a metabolic substrate of AKR1C3 (see corresponding AKR1C3 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "MMA_V",
       "target": "GSTO1",
       "type": "SUBSTRATE_OF",
