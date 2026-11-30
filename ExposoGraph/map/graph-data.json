@@ -6524,21 +6524,6 @@
       ]
     },
     {
-      "source": "ALAD",
-      "target": "delta_ALA",
-      "type": "PRODUCES",
-      "carcinogen": "LeadInorganicCompounds",
-      "evidence": "Inhibition causes ALA accumulation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "provenance": [
-        {
-          "evidence": "Inhibition causes ALA accumulation"
-        }
-      ]
-    },
-    {
       "source": "delta_ALA",
       "target": "ROS_metal",
       "type": "TRANSFORMS_SPONTANEOUSLY",
@@ -6700,20 +6685,6 @@
       "provenance": [
         {
           "evidence": "Fenton-like chemistry"
-        }
-      ]
-    },
-    {
-      "source": "AntimonyTrivalent",
-      "target": "GSTO1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "AntimonyTrivalent",
-      "evidence": "GSTO1 catalyzes reduction of Sb(V) to toxic Sb(III), analogous to arsenic biotransformation (IARC Vol 131, 2023) [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review, per explicit instruction to convert all such edges to SUBSTRATE_OF. CAUTION: this one does not fit the substrate-of pattern cleanly -- the evidence describes GSTO1 *producing* Sb(III) from Sb(V), not consuming AntimonyTrivalent as a substrate. The Sb(V) precursor is not modeled as a separate node in this graph. Recommend follow-up review rather than treating this retype as validated.]",
-      "origin": "imported",
-      "match_status": "canonical",
-      "provenance": [
-        {
-          "evidence": "GSTO1 catalyzes reduction of Sb(V) to toxic Sb(III), analogous to arsenic biotransformation (IARC Vol 131, 2023)"
         }
       ]
     },
@@ -7084,20 +7055,6 @@
           "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
           "citation": "KEGG pathway record for Xenobiotic metabolism by cytochrome P450",
           "url": "https://www.kegg.jp/entry/hsa00980"
-        }
-      ]
-    },
-    {
-      "source": "Cd",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Cd",
-      "evidence": "Singh et al. Urol Oncol 2023 [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Singh et al. Urol Oncol 2023"
         }
       ]
     },
@@ -9044,20 +9001,6 @@
       "provenance": []
     },
     {
-      "source": "Ni_DPC",
-      "target": "MGMT",
-      "type": "REPAIRED_BY",
-      "carcinogen": "NickelCompounds",
-      "evidence": "MGMT repairs O6-methylguanine and related alkyl adducts; nickel-mediated DNA-protein crosslinks are repaired by the proteasomal/SPRTN pathway, not MGMT — redirected to Ni_DPC adduct per structural consistency (PMC6802009)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "PMC6802009"
-        }
-      ]
-    },
-    {
       "source": "MGMT",
       "target": "hsa05204",
       "type": "PATHWAY",
@@ -10287,21 +10230,6 @@
     },
     {
       "source": "AHR",
-      "target": "ARNT",
-      "type": "PRODUCES",
-      "carcinogen": "TCDD",
-      "substrate_node_id": "ARNT",
-      "evidence": "Nuclear translocation and dimerization with ARNT",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Nuclear translocation and dimerization with ARNT"
-        }
-      ]
-    },
-    {
-      "source": "AHR",
       "target": "AhR_ARNT_complex",
       "type": "PRODUCES",
       "carcinogen": "TCDD",
@@ -10390,21 +10318,6 @@
       "provenance": [
         {
           "evidence": "Competes with AhR for ARNT binding; negative feedback loop"
-        }
-      ]
-    },
-    {
-      "source": "CCBL1",
-      "target": "DCVC",
-      "type": "PRODUCES",
-      "carcinogen": "TCE",
-      "substrate_node_id": "DCVG",
-      "evidence": "Beta-lyase generates reactive DCVT thiol from DCVC (PMID:20663906)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Beta-lyase generates reactive DCVT thiol from DCVC (PMID:20663906)"
         }
       ]
     },
