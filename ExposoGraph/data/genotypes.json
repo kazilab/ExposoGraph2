@@ -254,11 +254,9 @@
             "Acetaldehyde": 6.0,
             "Acrolein": 6.0,
             "Crotonaldehyde": 6.0,
-            "Formaldehyde": 6.0,
-            "Furfural": 6.0,
-            "MDA": 6.0
+            "Formaldehyde": 6.0
           },
-          "note": "Dominant-negative *2 heterozygote. Formerly special_cases.ALDH2_star1_star2."
+          "note": "Dominant-negative *2 heterozygote."
         },
         "homozygous": {
           "aliases": [
@@ -271,11 +269,8 @@
             "Acetaldehyde": 19.0,
             "Acrolein": 19.0,
             "Crotonaldehyde": 19.0,
-            "Formaldehyde": 19.0,
-            "Furfural": 19.0,
-            "MDA": 19.0
-          },
-          "note": "Current code fallback, written down. Not changed to 0.0."
+            "Formaldehyde": 19.0
+          }
         }
       }
     },
@@ -295,30 +290,10 @@
           "exposure_match": "GSTM1_null",
           "risk_folds": {
             "BaP": 2.0,
-            "Benz_a_anthracene": 2.0,
-            "Benzo_b_fluoranthene": 2.0,
-            "Chrysene": 2.0,
-            "Dibenz_ah_anthracene": 2.0,
-            "Naphthalene": 2.0,
             "AFB1": 2.5,
-            "4ABP": 1.5,
-            "Benzidine": 1.5,
-            "AntimonyTrivalent": 1.8,
-            "ArsenicInorganic": 1.8,
-            "Be": 1.8,
-            "Cd": 1.8,
-            "CobaltMetal": 1.8,
-            "CobaltOxide": 1.8,
-            "CrVI": 1.8,
-            "LeadInorganicCompounds": 1.8,
-            "LeadMetallic": 1.8,
-            "LeadOrganicCompounds": 1.8,
-            "MercuryInorganicCompounds": 1.8,
-            "MethylmercuryCompounds": 1.8,
-            "NickelCompounds": 1.8,
-            "NickelMetallic": 1.8
+            "4ABP": 1.5
           },
-          "note": "Gene deletion. Activity is 0.0, not the former flux constant 0.05."
+          "note": "Homozygous gene deletion."
         },
         "present": {
           "aliases": [
@@ -349,17 +324,10 @@
           "frequency": 0.2,
           "exposure_match": "GSTT1_null",
           "risk_folds": {
-            "BaP": 1.5,
-            "Benz_a_anthracene": 1.5,
-            "Benzo_b_fluoranthene": 1.5,
-            "Chrysene": 1.5,
-            "Dibenz_ah_anthracene": 1.5,
-            "Naphthalene": 1.5,
             "Benzene": 1.8,
-            "PCE": 0.5,
             "TCE": 0.5
           },
-          "note": "Gene deletion. Activity is 0.0, not the former flux constant 0.05."
+          "note": "Homozygous gene deletion."
         },
         "present": {
           "aliases": [
@@ -433,8 +401,6 @@
             "Benzo_b_fluoranthene": 1.8,
             "Chrysene": 1.8,
             "Dibenz_ah_anthracene": 1.8,
-            "Naphthalene": 1.8,
-            "MeIQx": 1.5,
             "PhIP": 1.5
           }
         }
@@ -450,12 +416,7 @@
           "activity_fraction": 0.4,
           "exposure_match": "EPHX1_low_activity_Y113H",
           "risk_folds": {
-            "BaP": 1.7,
-            "Benz_a_anthracene": 1.7,
-            "Benzo_b_fluoranthene": 1.7,
-            "Chrysene": 1.7,
-            "Dibenz_ah_anthracene": 1.7,
-            "Naphthalene": 1.7
+            "BaP": 1.7
           },
           "note": "Y113H slow retains about 40% activity. Hassett 1994; Smith 1997."
         },
