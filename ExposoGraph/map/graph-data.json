@@ -5907,11 +5907,25 @@
     {
       "id": "phenacetin",
       "label": "Phenacetin",
-      "type": "Substrate",
-      "detail": "Historic analgesic drug (withdrawn) used as the classic laboratory CYP1A2 O-deethylation probe.",
+      "type": "Carcinogen",
+      "detail": "Analgesic pharmaceutical, withdrawn from the market, and the classic CYP1A2 O-deethylation probe. IARC Group 1 as phenacetin, not as an aromatic amine.",
+      "iarc": "Group 1",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 1; Vol. 24, Suppl. 7, Vol. 100A; CAS 62-44-2.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "62-44-2",
+      "canonical_label": "Phenacetin",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "62-44-2",
+          "evidence": "IARC Group 1; Vol. 24, Suppl. 7, Vol. 100A; CAS 62-44-2.",
+          "citation": "IARC Monographs Vol. 24, Suppl. 7, Vol. 100A",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "resveratrol",
@@ -5950,20 +5964,48 @@
     {
       "id": "styrene",
       "label": "Styrene",
-      "type": "Substrate",
-      "detail": "Aromatic vinyl monomer used in plastics and rubber manufacturing, bioactivated to a genotoxic epoxide.",
+      "type": "Carcinogen",
+      "detail": "Aromatic vinyl monomer used in plastics and rubber manufacturing, bioactivated to a genotoxic epoxide. IARC Group 2A. No existing carcinogen group fits; none is invented.",
+      "iarc": "Group 2A",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2A; Vol. 60, Vol. 82, Vol. 121; CAS 100-42-5.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "100-42-5",
+      "canonical_label": "Styrene",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "100-42-5",
+          "evidence": "IARC Group 2A; Vol. 60, Vol. 82, Vol. 121; CAS 100-42-5.",
+          "citation": "IARC Monographs Vol. 60, Vol. 82, Vol. 121",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "styrene_oxide",
       "label": "Styrene oxide",
-      "type": "Substrate",
-      "detail": "Reactive epoxide metabolite of styrene, detoxified primarily via glutathione conjugation.",
+      "type": "Carcinogen",
+      "detail": "Reactive epoxide metabolite of styrene and a separately evaluated IARC Group 2A agent. Detoxified primarily via glutathione conjugation. Not folded into a styrene group.",
+      "iarc": "Group 2A",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 2A; Suppl. 7, Vol. 60, Vol. 121; CAS 96-09-3.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "96-09-3",
+      "canonical_label": "Styrene oxide",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "96-09-3",
+          "evidence": "IARC Group 2A; Suppl. 7, Vol. 60, Vol. 121; CAS 96-09-3.",
+          "citation": "IARC Monographs Suppl. 7, Vol. 60, Vol. 121",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "sulfamethazine",
