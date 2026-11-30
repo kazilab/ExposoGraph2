@@ -4082,7 +4082,7 @@
       "id": "Urethane",
       "label": "Urethane (ethyl carbamate)",
       "type": "Carcinogen",
-      "detail": "Ethyl carbamate; natural contaminant of fermented foods and alcoholic beverages, especially stone-fruit brandies, sake, sherry, and bread crust. CYP2E1 dehydrogenates urethane to vinyl carbamate, which is then re-epoxidized to vinyl carbamate epoxide — the ultimate mutagen that forms etheno-A/etheno-C DNA adducts (same adduct family as vinyl chloride). References: J Pharmacol Exp Ther 2003 (PMID:12704224); Chem Res Toxicol 2010 (PMID:20205516); IARC Monograph Vol 96 (2010).",
+      "detail": "Ethyl carbamate; natural contaminant of fermented foods and alcoholic beverages, especially stone-fruit brandies, sake, sherry, and bread crust. In mice, CYP2E1 oxidizes ethyl carbamate to vinyl carbamate and vinyl carbamate to the epoxide (PMID:20205516). IARC Monograph Vol 96 (2010).",
 
       "iarc": "Group 2A",
       "exposure": "alcoholic beverages (stone-fruit brandies, sake, sherry), fermented foods, bread crust",
@@ -4180,7 +4180,7 @@
       "id": "Vinyl_carbamate",
       "label": "Vinyl carbamate",
       "type": "Metabolite",
-      "detail": "CYP2E1-derived dehydrogenation product of urethane; proximal intermediate re-epoxidized to vinyl carbamate epoxide (PMID:12704224).",
+      "detail": "In mice, CYP2E1 oxidizes ethyl carbamate to vinyl carbamate, then oxidizes vinyl carbamate to the epoxide (PMID:20205516).",
       "reactivity": "Intermediate",
       "origin": "imported",
       "match_status": "unmatched",
@@ -7593,12 +7593,16 @@
       "type": "PRODUCES",
       "carcinogen": "Urethane",
       "substrate_node_id": "Urethane",
-      "evidence": "Primary P450 for urethane dehydrogenation; abolished in CYP2E1-null mice (PMID:12704224)",
+      "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Primary P450 for urethane dehydrogenation; abolished in CYP2E1-null mice (PMID:12704224)"
+          "source_db": "PubMed",
+          "record_id": "20205516",
+          "pmid": "20205516",
+          "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
         }
       ]
     },
@@ -13720,12 +13724,16 @@
       "type": "PRODUCES",
       "carcinogen": "Urethane",
       "substrate_node_id": "Vinyl_carbamate",
-      "evidence": "Second CYP2E1 epoxidation generates the ultimate electrophile (PMID:20205516)",
+      "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Second CYP2E1 epoxidation generates the ultimate electrophile (PMID:20205516)"
+          "source_db": "PubMed",
+          "record_id": "20205516",
+          "pmid": "20205516",
+          "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
         }
       ]
     },
@@ -14030,10 +14038,18 @@
       "target": "CYP2E1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Urethane",
-      "evidence": "Urethane is a metabolic substrate of CYP2E1, which converts it to Vinyl_carbamate (see that edge for citation: Primary P450 for urethane dehydrogenation; abolished in CYP2E1-null mice (PMID:12704224)).",
+      "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "20205516",
+          "pmid": "20205516",
+          "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
+        }
+      ]
     },
     {
       "source": "HMF",
@@ -14058,10 +14074,18 @@
       "target": "CYP2E1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Vinyl_carbamate",
-      "evidence": "Vinyl_carbamate is a metabolic substrate of CYP2E1 (see corresponding CYP2E1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
+      "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "20205516",
+          "pmid": "20205516",
+          "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
+        }
+      ]
     },
     {
       "source": "AristolochicAcid",
