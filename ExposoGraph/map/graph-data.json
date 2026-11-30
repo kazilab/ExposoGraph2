@@ -10433,16 +10433,16 @@
       "provenance": []
     },
     {
-      "source": "Cyclophosphamide",
+      "source": "4OH_cyclophosphamide",
       "target": "Acrolein_CP",
       "type": "TRANSFORMS_SPONTANEOUSLY",
       "carcinogen": "Cyclophosphamide",
-      "evidence": "Acrolein is the obligate byproduct of aldophosphamide beta-elimination during cyclophosphamide activation; drives hemorrhagic cystitis and contributes to secondary bladder cancer (PMID:10348794)",
+      "evidence": "4-Hydroxycyclophosphamide equilibrates with aldophosphamide, which undergoes beta-elimination to phosphoramide mustard and acrolein (PMID:10348794).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Acrolein is the obligate byproduct of aldophosphamide beta-elimination during cyclophosphamide activation; drives hemorrhagic cystitis and contributes to secondary bladder cancer (PMID:10348794)"
+          "evidence": "4-Hydroxycyclophosphamide equilibrates with aldophosphamide, which undergoes beta-elimination to phosphoramide mustard and acrolein (PMID:10348794)."
         }
       ]
     },
