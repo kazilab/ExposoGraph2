@@ -12920,12 +12920,28 @@
     {
       "source": "acetaminophen",
       "target": "CYP2E1",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2E1 metabolism of Acetaminophen",
+      "type": "SUBSTRATE_OF",
+      "label": "CYP2E1 oxidation of acetaminophen",
       "carcinogen": "acetaminophen",
+      "evidence": "Human CYP2E1 oxidizes acetaminophen to NAPQI. That is bioactivation, not detoxification.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "pmid": "10741631",
+          "evidence": "CYP2E1 accounts for formation of NAPQI from acetaminophen in intact humans.",
+          "citation": "Manyike et al., Clin Pharmacol Ther 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10741631/"
+        },
+        {
+          "source_db": "PubMed",
+          "pmid": "9548799",
+          "evidence": "Purified human CYP2E1 selectively oxidized acetaminophen to NAPQI.",
+          "citation": "Chen et al., Chem Res Toxicol 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9548799/"
+        }
+      ]
     },
     {
       "source": "chloroform",
