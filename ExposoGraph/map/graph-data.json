@@ -13137,12 +13137,21 @@
     {
       "source": "phenacetin",
       "target": "CYP1A2",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP1A2 metabolism of Phenacetin",
+      "type": "SUBSTRATE_OF",
+      "label": "O-deethylation to acetaminophen",
       "carcinogen": "phenacetin",
+      "evidence": "CYP1A2 O-deethylates phenacetin to acetaminophen, the index reaction for this enzyme (PMID:8986010).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8986010",
+          "pmid": "8986010",
+          "evidence": "CYP1A2 O-deethylates phenacetin to acetaminophen, the index reaction for this enzyme (PMID:8986010).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8986010/"
+        }
+      ]
     },
     {
       "source": "theophylline",
