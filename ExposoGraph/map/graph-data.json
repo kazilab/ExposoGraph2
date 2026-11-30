@@ -4082,14 +4082,27 @@
       "id": "Furfural",
       "label": "Furfural",
       "type": "Carcinogen",
-      "detail": "Furan-2-carbaldehyde; Maillard-reaction aldehyde abundant in roasted coffee, beer, bread, and heated fruit products. Modeled via an HMF/SMF activation branch: SULT1A1 converts 5-hydroxymethylfurfural (HMF) to 5-sulfoxymethylfurfural (SMF), a DNA-reactive electrophile that alkylates dA/dG. Classified IARC Group 3 but included for mechanistic completeness of dietary aldehyde exposures. References: Chem Res Toxicol 2012 (PMID:22563731); Food Chem Toxicol 2015 (PMID:26454887); EFSA CONTAM Panel Opinion 2011.",
+      "detail": "Furan-2-carbaldehyde; a Maillard-reaction aldehyde in roasted coffee, beer, bread, and heated fruit products. IARC Group 3.",
       "group": "Aldehydes",
       "carcinogen_group_id": "group_aldehydes",
       "iarc": "Group 3",
       "exposure": "roasted coffee, beer, bread, heated fruit/sugar products",
+      "source_db": "IARC Monographs",
+      "evidence": "IARC Group 3; Vol. 63; CAS 98-01-1.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "98-01-1",
+      "canonical_label": "Furfural",
+      "canonical_namespace": "iarc",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "98-01-1",
+          "evidence": "IARC Group 3; Vol. 63; CAS 98-01-1.",
+          "citation": "IARC Monographs Vol. 63",
+          "url": "https://monographs.iarc.who.int/list-of-classifications"
+        }
+      ]
     },
     {
       "id": "MDA",
@@ -4134,6 +4147,26 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
+    },
+    {
+      "id": "HMF",
+      "label": "5-Hydroxymethylfurfural",
+      "type": "Substrate",
+      "detail": "5-(Hydroxymethyl)furfural, a Maillard product in heat-processed foods. SULT1A1 sulfates the benzylic alcohol to 5-sulfoxymethylfurfural.",
+      "origin": "imported",
+      "match_status": "canonical",
+      "canonical_id": "67-47-0",
+      "canonical_label": "5-Hydroxymethylfurfural",
+      "canonical_namespace": "cas",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "pmid": "22563731",
+          "evidence": "Sulfo conjugation of the benzylic alcohol of 5-hydroxymethylfurfural yields 5-sulfoxymethylfurfural.",
+          "citation": "Monien et al., Chem Res Toxicol 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22563731/"
+        }
+      ]
     },
     {
       "id": "SMF",
@@ -8296,14 +8329,18 @@
       "source": "SULT1A1",
       "target": "SMF",
       "type": "PRODUCES",
-      "carcinogen": "Furfural",
-      "substrate_node_id": "Furfural",
-      "evidence": "SULT1A1 is the principal sulfotransferase generating SMF in human systems (PMID:22563731; PMID:26454887; PMID:21462333)",
+      "carcinogen": "HMF",
+      "substrate_node_id": "HMF",
+      "evidence": "SULT1A1 sulfates 5-hydroxymethylfurfural to 5-sulfoxymethylfurfural (PMID:22563731).",
       "origin": "imported",
-      "match_status": "unmatched",
+      "match_status": "canonical",
       "provenance": [
         {
-          "evidence": "SULT1A1 is the principal sulfotransferase generating SMF in human systems (PMID:22563731; PMID:26454887; PMID:21462333)"
+          "source_db": "PubMed",
+          "pmid": "22563731",
+          "evidence": "Sulfo conjugation of the benzylic alcohol of 5-hydroxymethylfurfural yields 5-sulfoxymethylfurfural.",
+          "citation": "Monien et al., Chem Res Toxicol 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22563731/"
         }
       ]
     },
@@ -12477,7 +12514,7 @@
       "source": "SMF",
       "target": "SMF_dA",
       "type": "FORMS_ADDUCT",
-      "carcinogen": "Furfural",
+      "carcinogen": "HMF",
       "evidence": "SMF alkylates deoxyadenosine at N6 and deoxyguanosine; detected in liver of SMF-exposed animals (PMID:22563731; PMID:26454887)",
       "origin": "imported",
       "match_status": "unmatched",
@@ -13918,14 +13955,22 @@
       "provenance": []
     },
     {
-      "source": "Furfural",
+      "source": "HMF",
       "target": "SULT1A1",
       "type": "SUBSTRATE_OF",
-      "carcinogen": "Furfural",
-      "evidence": "Furfural is a metabolic substrate of SULT1A1, which converts it to SMF (see that edge for citation: SULT1A1 is the principal sulfotransferase generating SMF in human systems (PMID:22563731; PMID:26454887; PMID:21462333)).",
+      "carcinogen": "HMF",
+      "evidence": "SULT1A1 sulfates the benzylic alcohol of 5-hydroxymethylfurfural (PMID:22563731).",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "pmid": "22563731",
+          "evidence": "Sulfo conjugation of the benzylic alcohol of 5-hydroxymethylfurfural yields 5-sulfoxymethylfurfural.",
+          "citation": "Monien et al., Chem Res Toxicol 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22563731/"
+        }
+      ]
     },
     {
       "source": "Vinyl_carbamate",
