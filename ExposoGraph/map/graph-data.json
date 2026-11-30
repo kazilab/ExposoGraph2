@@ -10043,16 +10043,16 @@
       "type": "PRODUCES",
       "carcinogen": "Acetaldehyde",
       "substrate_node_id": "Ethanol",
-      "evidence": "ADH1B oxidizes ethanol to acetaldehyde. The fast allele is rs1229984 *2 (His48); the slow Arg48 allele carries the elevated ESCC risk (additive-model OR 2.50; PMID:37795758).",
+      "evidence": "Recombinant human ADH1B oxidizes ethanol (PMID:16792560).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
           "source_db": "PubMed",
-          "record_id": "37795758",
-          "pmid": "37795758",
-          "evidence": "ADH1B oxidizes ethanol to acetaldehyde. The fast allele is rs1229984 *2 (His48); the slow Arg48 allele carries the elevated ESCC risk (additive-model OR 2.50; PMID:37795758).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/37795758/"
+          "record_id": "16792560",
+          "pmid": "16792560",
+          "evidence": "Recombinant human ADH1B oxidizes ethanol (PMID:16792560).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16792560/"
         }
       ]
     },
@@ -10062,12 +10062,16 @@
       "type": "PRODUCES",
       "carcinogen": "Acetaldehyde",
       "substrate_node_id": "Ethanol",
-      "evidence": "ADH1C contributes to ethanol oxidation (rs698 Ile349Val)",
+      "evidence": "Recombinant human ADH1C oxidizes ethanol (PMID:16792560).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "ADH1C contributes to ethanol oxidation (rs698 Ile349Val)"
+          "source_db": "PubMed",
+          "record_id": "16792560",
+          "pmid": "16792560",
+          "evidence": "Recombinant human ADH1C oxidizes ethanol (PMID:16792560).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16792560/"
         }
       ]
     },
@@ -13838,20 +13842,36 @@
       "target": "ADH1B",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Ethanol",
-      "evidence": "Ethanol is a metabolic substrate of ADH1B (see corresponding ADH1B -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
+      "evidence": "Recombinant human ADH1B oxidizes ethanol (PMID:16792560).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16792560",
+          "pmid": "16792560",
+          "evidence": "Recombinant human ADH1B oxidizes ethanol (PMID:16792560).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16792560/"
+        }
+      ]
     },
     {
       "source": "Ethanol",
       "target": "ADH1C",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Ethanol",
-      "evidence": "Ethanol is a metabolic substrate of ADH1C (see corresponding ADH1C -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
+      "evidence": "Recombinant human ADH1C oxidizes ethanol (PMID:16792560).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16792560",
+          "pmid": "16792560",
+          "evidence": "Recombinant human ADH1C oxidizes ethanol (PMID:16792560).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16792560/"
+        }
+      ]
     },
     {
       "source": "Acrylamide",
