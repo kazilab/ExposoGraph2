@@ -8335,19 +8335,6 @@
     },
     {
       "source": "NAT1",
-      "target": "NOH_4ABP",
-      "type": "PRODUCES",
-      "label": "O-acetylation (bladder)",
-      "carcinogen": "4ABP",
-      "substrate_node_id": "4ABP",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "NAT1",
       "target": "MeIQx_acetoxy",
       "type": "PRODUCES",
       "label": "Reactive acetoxy ester formation",
@@ -9453,17 +9440,6 @@
       "target": "O6_methyl_dG",
       "type": "FORMS_ADDUCT",
       "label": "methylation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "MeIQx_acetoxy",
-      "target": "PhIP_dG",
-      "type": "FORMS_ADDUCT",
-      "label": "HCA C8-dG adduct",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "FORMS_ADDUCT",
