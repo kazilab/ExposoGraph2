@@ -3701,17 +3701,7 @@
         }
       ]
     },
-    {
-      "id": "DCVG",
-      "label": "DCVG",
-      "type": "Metabolite",
-      "detail": "S-(1,2-dichlorovinyl)glutathione; GSTT1 conjugation product of TCE. Transported to kidney for further processing.",
-      "reactivity": "Moderate",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
+        {
       "id": "DCVC",
       "label": "DCVC",
       "type": "Metabolite",
@@ -7968,22 +7958,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "source": "GSTT1",
-      "target": "DCVG",
-      "type": "PRODUCES",
-      "carcinogen": "TCE",
-      "substrate_node_id": "TCE",
-      "evidence": "BIOACTIVATION for TCE (inverted role); GSTT1-active required for renal carcinogenesis. GSTT1-null is PROTECTIVE (OR 0.93) (PMID:20663906)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
         {
-          "evidence": "BIOACTIVATION for TCE (inverted role); GSTT1-active required for renal carcinogenesis. GSTT1-null is PROTECTIVE (OR 0.93) (PMID:20663906)"
-        }
-      ]
-    },
-    {
       "source": "Vinyl_carbamate_epoxide",
       "target": "GSTT1",
       "type": "DETOXIFIED_BY",
@@ -13835,17 +13810,7 @@
         }
       ]
     },
-    {
-      "source": "TCE",
-      "target": "GSTT1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "TCE",
-      "evidence": "TCE is a metabolic substrate of GSTT1, which converts it to DCVG (see that edge for citation: BIOACTIVATION for TCE (inverted role); GSTT1-active required for renal carcinogenesis. GSTT1-null is PROTECTIVE (OR 0.93) (PMID:20663906)).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-        {
+            {
       "source": "Ethanol",
       "target": "ADH1B",
       "type": "SUBSTRATE_OF",
