@@ -31,17 +31,9 @@
           "mppgl_mg_per_g": 40.0,
           "organ_weight_g": 1500.0
         },
-        "lung": {
-          "mppgl_mg_per_g": 20.0,
-          "organ_weight_g": 1000.0
-        },
         "kidney": {
           "mppgl_mg_per_g": 12.0,
           "organ_weight_g": 300.0
-        },
-        "intestine": {
-          "mppgl_mg_per_g": 35.0,
-          "organ_weight_g": 900.0
         }
       }
     },
