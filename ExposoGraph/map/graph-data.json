@@ -6531,6 +6531,30 @@
     },
     {
       "source": "delta_ALA",
+      "target": "ALAD",
+      "type": "SUBSTRATE_OF",
+      "evidence": "Human ALAD condenses two molecules of delta-aminolevulinic acid to porphobilinogen (PMID:20583792).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "20583792",
+          "pmid": "20583792",
+          "evidence": "Human ALAD condenses two molecules of delta-aminolevulinic acid to porphobilinogen (PMID:20583792).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20583792/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "28045381",
+          "pmid": "28045381",
+          "evidence": "Crystal structure of human ALAD bound to porphobilinogen (PMID:28045381).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28045381/"
+        }
+      ]
+    },
+    {
+      "source": "delta_ALA",
       "target": "ROS_metal",
       "type": "TRANSFORMS_SPONTANEOUSLY",
       "carcinogen": "LeadInorganicCompounds",
