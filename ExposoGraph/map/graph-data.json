@@ -4035,8 +4035,7 @@
       "label": "Urethane (ethyl carbamate)",
       "type": "Carcinogen",
       "detail": "Ethyl carbamate; natural contaminant of fermented foods and alcoholic beverages, especially stone-fruit brandies, sake, sherry, and bread crust. CYP2E1 dehydrogenates urethane to vinyl carbamate, which is then re-epoxidized to vinyl carbamate epoxide — the ultimate mutagen that forms etheno-A/etheno-C DNA adducts (same adduct family as vinyl chloride). References: J Pharmacol Exp Ther 2003 (PMID:12704224); Chem Res Toxicol 2010 (PMID:20205516); IARC Monograph Vol 96 (2010).",
-      "group": "Alcohols",
-      "carcinogen_group_id": "group_alcohols",
+
       "iarc": "Group 2A",
       "exposure": "alcoholic beverages (stone-fruit brandies, sake, sherry), fermented foods, bread crust",
       "origin": "imported",
@@ -6092,7 +6091,7 @@
       "id": "group_alcohols",
       "label": "Alcohols",
       "type": "CarcinogenGroup",
-      "detail": "Carcinogen group aggregating the 2 Alcohols members.",
+      "detail": "Carcinogen group aggregating Ethanol. Urethane is ethyl carbamate and is not a member.",
       "group": "Alcohols",
       "provenance": [
         {
@@ -10607,15 +10606,6 @@
       ]
     },
     {
-      "source": "Urethane",
-      "target": "aldehyde_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "Urethane",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "Acrolein",
       "target": "Acr_dG",
       "type": "FORMS_ADDUCT",
@@ -14617,13 +14607,6 @@
     {
       "source": "group_alcohols",
       "target": "Ethanol",
-      "type": "INCLUDES",
-      "label": "Group membership: Alcohols",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_alcohols",
-      "target": "Urethane",
       "type": "INCLUDES",
       "label": "Group membership: Alcohols",
       "evidence": "Carcinogen group membership derived from the member node's group value."
