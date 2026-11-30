@@ -13931,16 +13931,6 @@
       "provenance": []
     },
     {
-      "source": "DCVG",
-      "target": "CCBL1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "DCVG",
-      "evidence": "DCVG is a metabolic substrate of CCBL1 (see corresponding CCBL1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "Ethanol",
       "target": "ADH1B",
       "type": "SUBSTRATE_OF",
