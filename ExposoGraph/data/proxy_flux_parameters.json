@@ -83,7 +83,7 @@
         },
         "repair": {
           "XPC": {
-            "source_node_id": "Benzidine_dG",
+            "source_node_id": "ABP_dG",
             "target_node_id": "XPC",
             "rate_law": "repair",
             "gene": "XPC",
@@ -94,7 +94,7 @@
             "provenance_ref": "classes.group_aromatic_amines.pathways.repair.XPC"
           },
           "ERCC2": {
-            "source_node_id": "Benzidine_dG",
+            "source_node_id": "ABP_dG",
             "target_node_id": "ERCC2",
             "rate_law": "repair",
             "gene": "ERCC2",
