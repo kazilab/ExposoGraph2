@@ -2406,10 +2406,10 @@
       "id": "NDMA_hydroxyl",
       "label": "NDMA alpha-hydroxylated intermediate",
       "type": "Metabolite",
-      "detail": "Primary NDMA activation intermediate.",
-      "reactivity": "Intermediate",
-      "source_db": "Curated showcase",
-      "evidence": "Primary NDMA activation intermediate.",
+      "detail": "α-Hydroxymethyl metabolite of NDMA. Decomposes spontaneously to methyldiazonium and formaldehyde.",
+      "reactivity": "High",
+      "source_db": "PubMed",
+      "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine in HepG2 cells (PMID:40390554). The α-hydroxy metabolite decomposes to methyldiazonium and formaldehyde.",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_id": "NDMA_hydroxyl",
@@ -2417,10 +2417,10 @@
       "canonical_namespace": "curated_showcase",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "NDMA_hydroxyl",
-          "evidence": "Primary NDMA activation intermediate.",
-          "citation": "Curated metabolite entry for NDMA alpha-hydroxylated intermediate"
+          "source_db": "PubMed",
+          "record_id": "40390554",
+          "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine and strand breaks in HepG2 cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40390554/"
         }
       ]
     },
@@ -3677,16 +3677,6 @@
       "type": "Metabolite",
       "detail": "Active transcription factor heterodimer; binds XRE/DRE elements to induce CYP1A1/CYP1B1. Not a metabolite per se but modeled as an intermediate complex.",
       "reactivity": "Low",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Hydroxymethylnitrosamine",
-      "label": "Hydroxymethylnitrosamine",
-      "type": "Metabolite",
-      "detail": "Alpha-hydroxylation product of NDMA/NDEA; proximate carcinogen that spontaneously decomposes to methyldiazonium + formaldehyde.",
-      "reactivity": "High",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -7426,18 +7416,18 @@
       "label": "Alpha-hydroxylation",
       "carcinogen": "NDMA",
       "substrate_node_id": "NDMA",
-      "source_db": "Curated showcase",
-      "evidence": "Alpha-hydroxylation",
+      "source_db": "PubMed",
+      "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine in HepG2 cells (PMID:40390554).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP2E1->NDMA_hydroxyl",
-          "evidence": "Alpha-hydroxylation",
-          "citation": "Alpha-hydroxylation"
+          "source_db": "PubMed",
+          "record_id": "40390554",
+          "evidence": "CYP2E1-dependent metabolism of NDMA forms O6-methyldeoxyguanosine and strand breaks in HepG2 cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40390554/"
         }
       ]
     },
@@ -7495,21 +7485,6 @@
       "canonical_predicate": "PATHWAY",
       "canonical_namespace": "schema",
       "provenance": []
-    },
-    {
-      "source": "CYP2E1",
-      "target": "Hydroxymethylnitrosamine",
-      "type": "PRODUCES",
-      "carcinogen": "NDMA",
-      "substrate_node_id": "NDMA",
-      "evidence": "Primary P450; required for NDMA genotoxicity (PMID:40390554)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Primary P450; required for NDMA genotoxicity (PMID:40390554)"
-        }
-      ]
     },
     {
       "source": "CYP2E1",
@@ -10299,7 +10274,7 @@
       ]
     },
     {
-      "source": "Hydroxymethylnitrosamine",
+      "source": "NDMA_hydroxyl",
       "target": "Methyldiazonium",
       "type": "TRANSFORMS_SPONTANEOUSLY",
       "carcinogen": "NDMA",
