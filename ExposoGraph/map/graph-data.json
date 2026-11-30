@@ -7356,51 +7356,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "source": "CYP2E1",
-      "target": "Benzene_oxide",
-      "type": "PRODUCES",
-      "label": "Benzene oxidation",
-      "carcinogen": "Benzene",
-      "substrate_node_id": "Benzene",
-      "source_db": "Curated showcase",
-      "evidence": "Benzene oxidation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "CYP2E1->Benzene_oxide",
-          "evidence": "Benzene oxidation",
-          "citation": "Benzene oxidation"
-        }
-      ]
-    },
-    {
-      "source": "CYP2E1",
-      "target": "Chloroethylene_oxide",
-      "type": "PRODUCES",
-      "label": "Vinyl chloride oxidation",
-      "carcinogen": "VinylChloride",
-      "substrate_node_id": "VinylChloride",
-      "source_db": "Curated showcase",
-      "evidence": "Vinyl chloride oxidation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "CYP2E1->Chloroethylene_oxide",
-          "evidence": "Vinyl chloride oxidation",
-          "citation": "Vinyl chloride oxidation"
-        }
-      ]
-    },
-    {
+            {
       "source": "CYP2E1",
       "target": "hsa00980",
       "type": "PATHWAY",
@@ -7417,12 +7373,16 @@
       "type": "PRODUCES",
       "carcinogen": "TCE",
       "substrate_node_id": "TCE",
-      "evidence": "Primary CYP2E1 oxidation of TCE",
+      "evidence": "Human liver microsomes form chloral hydrate from trichloroethylene, and CYP2E1 accounts for most of that microsomal metabolism (PMID:9070354).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Primary CYP2E1 oxidation of TCE"
+          "source_db": "PubMed",
+          "record_id": "9070354",
+          "pmid": "9070354",
+          "evidence": "Human liver microsomes form chloral hydrate from trichloroethylene, and CYP2E1 accounts for most of that microsomal metabolism (PMID:9070354).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9070354/"
         }
       ]
     },
@@ -13626,22 +13586,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "source": "CYP2E1",
-      "target": "TCA",
-      "type": "PRODUCES",
-      "carcinogen": "PCE",
-      "substrate_node_id": "PCE",
-      "evidence": "PCE CYP2E1 oxidation to trichloroacetic acid",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
         {
-          "evidence": "PCE CYP2E1 oxidation to trichloroacetic acid"
-        }
-      ]
-    },
-    {
       "source": "CYP2E1",
       "target": "Vinyl_carbamate_epoxide",
       "type": "PRODUCES",
@@ -13831,10 +13776,18 @@
       "target": "CYP2E1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "VinylChloride",
-      "evidence": "VinylChloride is a metabolic substrate of CYP2E1, which converts it to Chloroethylene_oxide (see that edge for citation: Vinyl chloride oxidation).",
+      "evidence": "Human CYP2E1 oxidizes vinyl chloride (PMID:1664256).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "1664256",
+          "pmid": "1664256",
+          "evidence": "Human CYP2E1 oxidizes vinyl chloride (PMID:1664256).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1664256/"
+        }
+      ]
     },
     {
       "source": "E2_from_T",
@@ -13869,10 +13822,18 @@
       "target": "CYP2E1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "TCE",
-      "evidence": "TCE is a metabolic substrate of CYP2E1, which converts it to Chloral_hydrate (see that edge for citation: Primary CYP2E1 oxidation of TCE).",
+      "evidence": "Human liver microsomes form chloral hydrate from trichloroethylene, and CYP2E1 accounts for most of that microsomal metabolism (PMID:9070354).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9070354",
+          "pmid": "9070354",
+          "evidence": "Human liver microsomes form chloral hydrate from trichloroethylene, and CYP2E1 accounts for most of that microsomal metabolism (PMID:9070354).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9070354/"
+        }
+      ]
     },
     {
       "source": "TCE",
@@ -13884,17 +13845,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "source": "PCE",
-      "target": "CYP2E1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "PCE",
-      "evidence": "PCE is a metabolic substrate of CYP2E1, which converts it to TCA (see that edge for citation: PCE CYP2E1 oxidation to trichloroacetic acid).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
+        {
       "source": "Ethanol",
       "target": "ADH1B",
       "type": "SUBSTRATE_OF",
@@ -14113,10 +14064,18 @@
       "target": "CYP2E1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "Benzene",
-      "evidence": "Benzene is a metabolic substrate of CYP2E1, which converts it to Benzene_oxide (see that edge for citation: Benzene oxidation).",
+      "evidence": "Human CYP2E1 oxidizes benzene (PMID:1664256).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "1664256",
+          "pmid": "1664256",
+          "evidence": "Human CYP2E1 oxidizes benzene (PMID:1664256).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1664256/"
+        }
+      ]
     },
     {
       "source": "4ABP",
