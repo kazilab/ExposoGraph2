@@ -10008,12 +10008,16 @@
       "target": "ALDH2",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Formaldehyde",
-      "evidence": "Mitochondrial formaldehyde oxidation to formate (PMC7758861)",
+      "evidence": "Formaldehyde is a common substrate of ALDH2 and ADH5 (PMID:33147438).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Mitochondrial formaldehyde oxidation to formate (PMC7758861)"
+          "source_db": "PubMed",
+          "record_id": "33147438",
+          "pmid": "33147438",
+          "evidence": "Formaldehyde is a common substrate of ALDH2 and ADH5 (PMID:33147438).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33147438/"
         }
       ]
     },
@@ -10117,12 +10121,16 @@
       "target": "ADH5",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Formaldehyde",
-      "evidence": "Cytosolic formaldehyde dehydrogenase; S-hydroxymethylglutathione pathway (PMC7758861)",
+      "evidence": "Human liver class III alcohol dehydrogenase, the glutathione-dependent formaldehyde dehydrogenase, oxidizes S-hydroxymethylglutathione (PMID:1872853).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Cytosolic formaldehyde dehydrogenase; S-hydroxymethylglutathione pathway (PMC7758861)"
+          "source_db": "PubMed",
+          "record_id": "1872853",
+          "pmid": "1872853",
+          "evidence": "Human liver class III alcohol dehydrogenase, the glutathione-dependent formaldehyde dehydrogenase, oxidizes S-hydroxymethylglutathione (PMID:1872853).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1872853/"
         }
       ]
     },
