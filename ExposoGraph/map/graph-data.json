@@ -3058,15 +3058,32 @@
       "role": "Sequestration",
       "source_db": "PMID:33340085; PMID:21328412; PMID:26529669",
       "tissue": "Liver, Kidney, Ubiquitous",
-      "variant": "rs1610216, rs10636 — haplotype G/A/C/T: OR 6.2 for OSCC",
+      "variant": "rs10636, rs28366003. OSCC risk haplotype rs1610216/rs11076161/rs964372/rs8052334 (G/A/C/T) OR 6.2 (PMID:33340085)",
       "activity_score": 1.0,
       "tier": 3,
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PMID:33340085; PMID:21328412; PMID:26529669",
-          "tissue": "Liver, Kidney, Ubiquitous"
+          "source_db": "PubMed",
+          "record_id": "33340085",
+          "pmid": "33340085",
+          "evidence": "The G/A/C/T haplotype rs1610216/rs11076161/rs964372/rs8052334 was associated with oral squamous cell carcinoma (OR 6.2).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33340085/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "26529669",
+          "pmid": "26529669",
+          "evidence": "rs10636 and rs28366003 near MT2A were associated with urinary cadmium.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26529669/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "21328412",
+          "pmid": "21328412",
+          "evidence": "The MT2A -5 A/G polymorphism was associated with placental cadmium accumulation.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21328412/"
         }
       ]
     },
