@@ -7854,28 +7854,43 @@
     {
       "source": "ArsenicInorganic",
       "target": "GSTM1",
-      "type": "DETOXIFIED_BY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "ArsenicInorganic",
-      "evidence": "PMID:21798077; PMID:32650499",
+      "evidence": "Genotype association, not enzymatic turnover of the arsenical. GSTM1-null participants had higher urinary MMA and DMA (PMID:32650499). PMID:21798077 did not find a critical GST role in arsenic-related urothelial carcinoma.",
       "origin": "imported",
-      "match_status": "unmatched",
+      "match_status": "canonical",
       "provenance": [
         {
-          "evidence": "PMID:21798077; PMID:32650499"
+          "source_db": "PubMed",
+          "pmid": "32650499",
+          "evidence": "GSTM1-null genotype was associated with higher urinary DMA and MMA. This is not a catalytic substrate measurement.",
+          "citation": "Gonzalez-Martinez et al., Int J Mol Sci 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32650499/"
+        },
+        {
+          "source_db": "PubMed",
+          "pmid": "21798077",
+          "evidence": "GST polymorphism study. The authors concluded GSTs do not play a critical role in arsenic-induced urothelial carcinogenesis.",
+          "citation": "Hsu et al., J Biomed Sci 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21798077/"
         }
       ]
     },
     {
       "source": "Cd",
       "target": "GSTM1",
-      "type": "DETOXIFIED_BY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "Cd",
-      "evidence": "PMID:22291700",
+      "evidence": "Genotype association, not enzymatic turnover of cadmium. GSTM1 deletion, combined with other GST variants, was associated with blood cadmium concentration (PMID:22291700).",
       "origin": "imported",
-      "match_status": "unmatched",
+      "match_status": "canonical",
       "provenance": [
         {
-          "evidence": "PMID:22291700"
+          "source_db": "PubMed",
+          "pmid": "22291700",
+          "evidence": "GSTT1, GSTM1, and GSTP1 polymorphisms were associated with blood cadmium in a non-occupational population. Not a catalytic assay of GSTM1 on Cd.",
+          "citation": "Khansakorn et al., J Toxicol 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22291700/"
         }
       ]
     },
@@ -8041,20 +8056,6 @@
       "provenance": []
     },
     {
-      "source": "ArsenicInorganic",
-      "target": "GSTT1",
-      "type": "DETOXIFIED_BY",
-      "carcinogen": "ArsenicInorganic",
-      "evidence": "PMID:21798077; PMID:32650499",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "PMID:21798077; PMID:32650499"
-        }
-      ]
-    },
-    {
       "source": "GSTT1",
       "target": "DCVG",
       "type": "PRODUCES",
@@ -8102,20 +8103,6 @@
           "record_id": "GSTP1->BPDE_GSH",
           "evidence": "Glutathione conjugation",
           "citation": "Glutathione conjugation"
-        }
-      ]
-    },
-    {
-      "source": "CrVI",
-      "target": "GSTP1",
-      "type": "DETOXIFIED_BY",
-      "carcinogen": "CrVI",
-      "evidence": "PMC390765",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "PMC390765"
         }
       ]
     },
@@ -8413,20 +8400,6 @@
       "canonical_predicate": "DETOXIFIED_BY",
       "canonical_namespace": "schema",
       "provenance": []
-    },
-    {
-      "source": "CrVI",
-      "target": "NQO1",
-      "type": "DETOXIFIED_BY",
-      "carcinogen": "CrVI",
-      "evidence": "PMC390765",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "PMC390765"
-        }
-      ]
     },
     {
       "source": "COMT",
