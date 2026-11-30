@@ -295,21 +295,19 @@
         "other": 0.06
       }
     },
-    "group_aldehydes": {
+    "group_alcohols": {
       "class_kind": "carcinogen_group",
-      "carcinogen_group_id": "group_aldehydes",
-      "member_carcinogen_ids": ["Acetaldehyde", "Acrolein", "Crotonaldehyde", "Formaldehyde", "Furfural", "MDA"],
-      "graph_group": "Aldehydes",
-      "index_carcinogen": "Acetaldehyde (from ethanol metabolism)",
-      "description": "Ethanol oxidized sequentially: ethanol → acetaldehyde (ADH) → acetate (ALDH2/ALDH1A1). Acetaldehyde is the proximate carcinogen.",
+      "carcinogen_group_id": "group_alcohols",
+      "member_carcinogen_ids": ["Ethanol"],
+      "graph_group": "Alcohols",
+      "index_carcinogen": "Ethanol",
+      "description": "ADH1B oxidizes ethanol to acetaldehyde.",
       "kinetics_model": "michaelis_menten",
       "aggregation": {
-        "exposure_default_field": "acetaldehyde",
-        "vmax_field": {"detoxification": "Vmax_U_per_mg", "ethanol_oxidation": "Vmax_U_per_mg"},
+        "exposure_default_field": "ethanol",
+        "vmax_field": {"ethanol_oxidation": "Vmax_U_per_mg"},
         "km_field": "Km_uM",
-        "unit_note": "Flux in U/mg; ratio dimensionally consistent",
-        "status": "dedicated_function",
-        "notes": "Hand-rolled: diplotype-driven parameter-row selection (ALDH2/ADH1B) and the ethanol substrate override (metadata exposure default, no gm/tw scaling) are model-specific."
+        "unit_note": "Flux in U/mg"
       },
       "pathways": {
         "ethanol_oxidation": {
@@ -341,7 +339,25 @@
             "sources": ["PMC3525274"],
             "tissue_expression": ["liver", "stomach", "intestine"]
           }
-        },
+        }
+      }
+    },
+    "group_aldehydes": {
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_aldehydes",
+      "member_carcinogen_ids": ["Acetaldehyde", "Acrolein", "Crotonaldehyde", "Formaldehyde", "Furfural", "MDA"],
+      "graph_group": "Aldehydes",
+      "index_carcinogen": "Acetaldehyde (from ethanol metabolism)",
+      "description": "Acetaldehyde is oxidized to acetate by ALDH2 and ALDH1A1. Formaldehyde is oxidized to formate by ADH5.",
+      "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "acetaldehyde",
+        "vmax_field": {"detoxification": "Vmax_U_per_mg"},
+        "km_field": "Km_uM",
+        "unit_note": "Flux in U/mg",
+        "status": "dedicated_function"
+      },
+      "pathways": {
         "acetaldehyde_clearance": {
           "ALDH2_star1": {
             "source_node_id": "Acetaldehyde_int",
