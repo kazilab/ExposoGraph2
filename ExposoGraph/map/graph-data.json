@@ -9909,12 +9909,16 @@
       "target": "ALDH2",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Acetaldehyde",
-      "evidence": "Primary clearance; rs671 ALDH2*2 causes 6-19x acetaldehyde accumulation (PMC4376259)",
+      "evidence": "Human ALDH2 oxidizes acetaldehyde. The ALDH2*1 Km is 0.20 μM (PMID:19164089).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Primary clearance; rs671 ALDH2*2 causes 6-19x acetaldehyde accumulation (PMC4376259)"
+          "source_db": "PubMed",
+          "record_id": "19164089",
+          "pmid": "19164089",
+          "evidence": "Human ALDH2 oxidizes acetaldehyde. The ALDH2*1 Km is 0.20 μM (PMID:19164089).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19164089/"
         }
       ]
     },    {
@@ -9922,12 +9926,16 @@
       "target": "ALDH1A1",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Acetaldehyde",
-      "evidence": "Cytosolic backup acetaldehyde oxidation, lower affinity than mitochondrial ALDH2; mainly responsible for residual acetaldehyde oxidation in ALDH2*2 homozygotes (PMC3525274)",
+      "evidence": "Cytosolic ALDH1A1 oxidizes acetaldehyde and is the main route in ALDH2*2 homozygotes (PMID:19164089).",
       "origin": "seeded",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Cytosolic backup acetaldehyde oxidation; residual activity in ALDH2*2 homozygotes (PMC3525274)"
+          "source_db": "PubMed",
+          "record_id": "19164089",
+          "pmid": "19164089",
+          "evidence": "Cytosolic ALDH1A1 oxidizes acetaldehyde and is the main route in ALDH2*2 homozygotes (PMID:19164089).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19164089/"
         }
       ]
     },
@@ -9936,15 +9944,16 @@
       "target": "ALDH2",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Acetaldehyde",
-      "evidence": "Environmental acetaldehyde is the same ALDH2 substrate as intracellular acetaldehyde. Mitochondrial clearance; rs671 ALDH2*2 impairs oxidation (PMC4376259). Kinetics are the Acetaldehyde_int pair, not a separate measurement.",
+      "evidence": "Human ALDH2 oxidizes acetaldehyde. The ALDH2*1 Km is 0.20 μM (PMID:19164089).",
       "origin": "seeded",
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PMC",
-          "record_id": "PMC4376259",
-          "evidence": "Same enzyme-substrate clearance as Acetaldehyde_int to ALDH2, applied to the environmental acetaldehyde node.",
-          "citation": "PMC4376259"
+          "source_db": "PubMed",
+          "record_id": "19164089",
+          "pmid": "19164089",
+          "evidence": "Human ALDH2 oxidizes acetaldehyde. The ALDH2*1 Km is 0.20 μM (PMID:19164089).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19164089/"
         }
       ]
     },
@@ -9953,15 +9962,16 @@
       "target": "ALDH1A1",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Acetaldehyde",
-      "evidence": "Environmental acetaldehyde is the same ALDH1A1 substrate as intracellular acetaldehyde. Cytosolic backup oxidation, lower affinity than ALDH2 (PMC3525274). Kinetics are the Acetaldehyde_int pair, not a separate measurement.",
+      "evidence": "Cytosolic ALDH1A1 oxidizes acetaldehyde and is the main route in ALDH2*2 homozygotes (PMID:19164089).",
       "origin": "seeded",
       "match_status": "unmatched",
       "provenance": [
         {
-          "source_db": "PMC",
-          "record_id": "PMC3525274",
-          "evidence": "Same enzyme-substrate clearance as Acetaldehyde_int to ALDH1A1, applied to the environmental acetaldehyde node.",
-          "citation": "PMC3525274"
+          "source_db": "PubMed",
+          "record_id": "19164089",
+          "pmid": "19164089",
+          "evidence": "Cytosolic ALDH1A1 oxidizes acetaldehyde and is the main route in ALDH2*2 homozygotes (PMID:19164089).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19164089/"
         }
       ]
     },
