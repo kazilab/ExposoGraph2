@@ -12880,8 +12880,16 @@
       "carcinogen": "Ethanol",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "Ethanol in alcoholic beverages is a metabolic substrate of CYP2E1."
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9368031",
+          "pmid": "9368031",
+          "evidence": "Recombinant human CYP2E1 oxidizes ethanol to acetaldehyde (PMID:9368031).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9368031/"
+        }
+      ],
+      "evidence": "Recombinant human CYP2E1 oxidizes ethanol to acetaldehyde (PMID:9368031)."
     },
     {
       "source": "acetaminophen",
