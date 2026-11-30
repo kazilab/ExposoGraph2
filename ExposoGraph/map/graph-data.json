@@ -10787,20 +10787,6 @@
     },
     {
       "source": "PCB_non_dioxin",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "PCB_non_dioxin",
-      "evidence": "Non-dioxin-like PCB; CAR/PXR-mediated tumor promotion rather than AhR activation (IARC Monograph 107, 2016)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Non-dioxin-like PCB; CAR/PXR-mediated tumor promotion rather than AhR activation (IARC Monograph 107, 2016)"
-        }
-      ]
-    },
-    {
-      "source": "PCB_non_dioxin",
       "target": "CAR",
       "type": "AGONIZES",
       "carcinogen": "PCB_non_dioxin",
@@ -10884,34 +10870,6 @@
       "provenance": []
     },
     {
-      "source": "Lindane",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "Lindane",
-      "evidence": "Non-AhR organochlorine; CAR/PXR-mediated CYP2B/CYP3A induction and GABA-A antagonism (IARC Monograph 113, 2015)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Non-AhR organochlorine; CAR/PXR-mediated CYP2B/CYP3A induction and GABA-A antagonism (IARC Monograph 113, 2015)"
-        }
-      ]
-    },
-    {
-      "source": "DDT",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "DDT",
-      "evidence": "Primarily CAR/PXR-mediated tumor promotion; dechlorinated to DDE via hepatic CYP2B (IARC Monograph 113, 2015)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Primarily CAR/PXR-mediated tumor promotion; dechlorinated to DDE via hepatic CYP2B (IARC Monograph 113, 2015)"
-        }
-      ]
-    },
-    {
       "source": "PCP",
       "target": "AHR",
       "type": "AGONIZES",
@@ -10933,48 +10891,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "Chlordane",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "Chlordane",
-      "evidence": "CAR-mediated phenobarbital-like liver tumor promotion (IARC Monograph 53, 1991)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "CAR-mediated phenobarbital-like liver tumor promotion (IARC Monograph 53, 1991)"
-        }
-      ]
-    },
-    {
-      "source": "Heptachlor",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "Heptachlor",
-      "evidence": "Bioactivated to heptachlor epoxide; CAR/PXR-mediated hepatic CYP induction (IARC Monograph 53, 1991)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Bioactivated to heptachlor epoxide; CAR/PXR-mediated hepatic CYP induction (IARC Monograph 53, 1991)"
-        }
-      ]
-    },
-    {
-      "source": "Toxaphene",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "Toxaphene",
-      "evidence": "Mixed CAR/PXR and weak AhR activity; GABA-A antagonism (IARC Monograph 79, 2001)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Mixed CAR/PXR and weak AhR activity; GABA-A antagonism (IARC Monograph 79, 2001)"
-        }
-      ]
     },
     {
       "source": "BPDE_dG",
