@@ -820,7 +820,7 @@
           "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/dibenz_ah_anthracene"
         },
         "estradiol_2_OH": {
-          "source_node_id": "estradiol_2_OH",
+          "source_node_id": "E2",
           "Km_uM": 15,
           "Vmax_relative": 0.9,
           "relative_priority": 3,

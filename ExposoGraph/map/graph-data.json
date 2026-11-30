@@ -2556,8 +2556,8 @@
       "id": "E2_from_T",
       "label": "E2 (from T)",
       "type": "Metabolite",
-      "detail": "Estradiol produced by aromatization of testosterone; genotoxic bridge",
-      "reactivity": "High",
+      "detail": "17β-Estradiol formed by CYP19A1 aromatization of testosterone.",
+      "reactivity": "Low",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -5820,15 +5820,6 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "id": "estradiol_2_OH",
-      "label": "Estradiol (2-hydroxylation substrate)",
-      "type": "Substrate",
-      "detail": "Represents the 2-hydroxylation branch of estradiol metabolism; a distinct interaction-parameters substrate key from the parent estrogen node E2.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
         {
       "id": "ethacrynic_acid",
       "label": "Ethacrynic acid",
@@ -7010,29 +7001,54 @@
       "label": "2-hydroxylation",
       "carcinogen": "E2",
       "substrate_node_id": "E2",
+      "evidence": "CYP1A1 catalyzes C2 hydroxylation of 17β-estradiol to 2-hydroxyestradiol (PMID:24784887).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "24784887",
+          "pmid": "24784887",
+          "evidence": "CYP1A1 catalyzes C2 hydroxylation of parent estrogens to 2-hydroxyestradiol.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24784887/"
+        }
+      ]
     },
     {
       "source": "2OHE2",
       "target": "COMT",
       "type": "DETOXIFIED_BY",
       "carcinogen": "E2",
-      "evidence": "COMT O-methylates 2-hydroxyestradiol. The proxy is moved off the unproduced estradiol_2_OH key.",
+      "evidence": "COMT O-methylates 2-hydroxyestradiol at the 2-OH and 3-OH positions (PMID:23734165).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "23734165",
+          "pmid": "23734165",
+          "evidence": "COMT catalyzes O-methylation of 2-OHE2 at the 2-OH and 3-OH positions.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23734165/"
+        }
+      ]
     },
     {
       "source": "2OHE2",
       "target": "UGT2B7",
       "type": "DETOXIFIED_BY",
       "carcinogen": "E2",
-      "evidence": "UGT2B7 glucuronidates 2-hydroxyestradiol. The proxy is moved off the unproduced estradiol_2_OH key.",
+      "evidence": "UGT2B7 glucuronidates catechol estrogens (PMID:11159850).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11159850",
+          "pmid": "11159850",
+          "evidence": "UGT2B7 glucuronidates estrogens and catechol estrogens.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11159850/"
+        }
+      ]
     },
     {
       "source": "CYP1A1",
@@ -9382,15 +9398,6 @@
           "url": "https://www.kegg.jp/entry/hsa00140"
         }
       ]
-    },
-    {
-      "source": "E2_from_T",
-      "target": "E2_depurin",
-      "type": "FORMS_ADDUCT",
-      "label": "via quinone pathway",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "BPDE_dG",
@@ -13107,16 +13114,6 @@
       "match_status": "unmatched",
       "provenance": []
     },
-            {
-      "source": "estradiol_2_OH",
-      "target": "CYP1A1",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP1A1 metabolism of Estradiol (2-hydroxylation substrate)",
-      "carcinogen": "estradiol_2_OH",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
         {
       "source": "4ABP",
       "target": "CYP1B1",
@@ -13789,7 +13786,7 @@
       "target": "CYP1B1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "E2",
-      "evidence": "E2 is a metabolic substrate of CYP1B1, which converts it to HydroxyE2 (see that edge for citation: Catechol estrogen formation).",
+      "evidence": "CYP1B1 4-hydroxylates 17β-estradiol to 4-hydroxyestradiol (PMID:10426814).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -13809,7 +13806,7 @@
       "target": "CYP1B1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "E2_from_T",
-      "evidence": "E2_from_T is a metabolic substrate of CYP1B1 (see corresponding CYP1B1 -> metabolite ACTIVATES/DETOXIFIES edge for citation).",
+      "evidence": "CYP1B1 4-hydroxylates estradiol to 4-hydroxyestradiol (PMID:10426814).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -15065,46 +15062,6 @@
       ]
     },
     {
-      "source": "estradiol_2_OH",
-      "target": "COMT",
-      "type": "DETOXIFIED_BY",
-      "label": "O-methylation",
-      "carcinogen": "estradiol_2_OH",
-      "evidence": "COMT catalyzes O-methylation of 2-hydroxyestradiol at the 2-OH and 3-OH positions, inactivating catechol estrogens and lowering quinone formation (Yager 2012, PMID:23734165).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "23734165",
-          "pmid": "23734165",
-          "evidence": "COMT catalyzes O-methylation of 2-OHE2/E1 at the 2-OH and 3-OH positions.",
-          "citation": "Yager JD. Catechol-O-methyltransferase: characteristics, polymorphisms and role in breast cancer. Drug Discov Today Dis Mech. 2012;9(1-2):e41-e46. doi:10.1016/j.ddmec.2012.10.002",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/23734165/"
-        }
-      ]
-    },
-    {
-      "source": "estradiol_2_OH",
-      "target": "UGT2B7",
-      "type": "DETOXIFIED_BY",
-      "label": "glucuronidation",
-      "carcinogen": "estradiol_2_OH",
-      "evidence": "UGT2B7 glucuronidates estrogens and catechol estrogens more efficiently than any other human UGT2B isoform (Turgeon et al. 2001, PMID:11159850).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "11159850",
-          "pmid": "11159850",
-          "evidence": "UGT2B7 was demonstrated to glucuronidate estrogens, catechol estrogens, and androstane-3alpha,17beta-diol more efficiently than any other human UGT2B isoform.",
-          "citation": "Turgeon D, Carrier JS, Levesque E, Hum DW, Belanger A. Relative enzymatic activity, protein stability, and tissue distribution of human steroid-metabolizing UGT2B subfamily members. Endocrinology. 2001;142(2):778-787. doi:10.1210/endo.142.2.7958",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/11159850/"
-        }
-      ]
-    },
-    {
       "source": "E2_quinone",
       "target": "GSTP1",
       "type": "DETOXIFIED_BY",
@@ -15185,11 +15142,11 @@
       ]
     },
     {
-      "source": "estradiol_2_OH",
+      "source": "2OHE2",
       "target": "SULT1E1",
       "type": "DETOXIFIED_BY",
       "label": "sulfation",
-      "carcinogen": "estradiol_2_OH",
+      "carcinogen": "E2",
       "evidence": "SULT1E1 catalyzes sulfate conjugation of catecholestrogens with nM-range Km (Adjei et al. 2003, PMID:12922923).",
       "origin": "imported",
       "match_status": "unmatched",

@@ -402,7 +402,7 @@
         "notes": "5-ring PAH; IARC 2A carcinogen"
       },
       "estradiol_2_OH": {
-        "source_node_id": "estradiol_2_OH",
+        "source_node_id": "E2",
         "km_source": "PMID:12865317; DOI:10.1210/EN.2003-0192",
         "km_confidence": "high",
         "vmax_source": "PMID:12865317; DOI:10.1210/EN.2003-0192",
