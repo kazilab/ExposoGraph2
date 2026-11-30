@@ -1263,7 +1263,7 @@
         {
           "source_db": "NCBI Gene",
           "record_id": "9",
-          "evidence": "Human arylamine N-acetyltransferase 1. Gene ID 6530 is SLC6A2, whose alias NAT1 is the norepinephrine transporter, not this enzyme.",
+          "evidence": "Human arylamine N-acetyltransferase 1 (NCBI Gene 9).",
           "citation": "NCBI Gene record for NAT1 (Homo sapiens)",
           "url": "https://www.ncbi.nlm.nih.gov/gene/9"
         },
@@ -5512,7 +5512,7 @@
       "id": "1_nitropyrene",
       "label": "1-Nitropyrene",
       "type": "Carcinogen",
-      "detail": "Nitro-substituted polycyclic aromatic hydrocarbon found in diesel exhaust and combustion particulate matter. IARC Group 2A. Group membership does not copy BaP diol-epoxide flux terms.",
+      "detail": "Nitro-substituted polycyclic aromatic hydrocarbon found in diesel exhaust and combustion particulate matter. IARC Group 2A.",
       "group": "PAHs",
       "carcinogen_group_id": "group_pahs",
       "iarc": "Group 2A",
@@ -5623,9 +5623,9 @@
       "id": "NNAL",
       "label": "NNAL",
       "type": "Metabolite",
-      "detail": "4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol; the major carbonyl-reduction metabolite of NNK. IARC Vol. 89 treats NNAL as that metabolite. The Group 1 listing is NNK and NNN, not NNAL as its own classified agent, so this node is not added to group_nitrosamines.",
+      "detail": "4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol; the major carbonyl-reduction metabolite of NNK. IARC Vol. 89.",
       "source_db": "IARC Monographs",
-      "evidence": "NNAL is the principal metabolite of NNK. It is not a separately listed IARC agent.",
+      "evidence": "Principal metabolite of NNK (IARC Vol. 89).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_id": "76014-81-8",
@@ -5920,7 +5920,7 @@
       "id": "phenacetin",
       "label": "Phenacetin",
       "type": "Carcinogen",
-      "detail": "Analgesic pharmaceutical, withdrawn from the market, and the classic CYP1A2 O-deethylation probe. IARC Group 1 as phenacetin, not as an aromatic amine.",
+      "detail": "Analgesic pharmaceutical, withdrawn from the market, and the classic CYP1A2 O-deethylation probe. IARC Group 1.",
       "iarc": "Group 1",
       "source_db": "IARC Monographs",
       "evidence": "IARC Group 1; Vol. 24, Suppl. 7, Vol. 100A; CAS 62-44-2.",
@@ -5952,7 +5952,7 @@
       "id": "sterigmatocystin",
       "label": "Sterigmatocystin",
       "type": "Carcinogen",
-      "detail": "Mycotoxin structurally related to aflatoxin B1 and a precursor in its biosynthesis. IARC Group 2B. Group membership does not copy AFB1 kinetic parameters.",
+      "detail": "Mycotoxin structurally related to aflatoxin B1 and a precursor in its biosynthesis. IARC Group 2B.",
       "group": "Mycotoxins",
       "carcinogen_group_id": "group_mycotoxins",
       "iarc": "Group 2B",
@@ -5977,7 +5977,7 @@
       "id": "styrene",
       "label": "Styrene",
       "type": "Carcinogen",
-      "detail": "Aromatic vinyl monomer used in plastics and rubber manufacturing, bioactivated to a genotoxic epoxide. IARC Group 2A. No existing carcinogen group fits; none is invented.",
+      "detail": "Aromatic vinyl monomer used in plastics and rubber manufacturing, bioactivated to a genotoxic epoxide. IARC Group 2A.",
       "iarc": "Group 2A",
       "source_db": "IARC Monographs",
       "evidence": "IARC Group 2A; Vol. 60, Vol. 82, Vol. 121; CAS 100-42-5.",
@@ -6000,7 +6000,7 @@
       "id": "styrene_oxide",
       "label": "Styrene oxide",
       "type": "Carcinogen",
-      "detail": "Reactive epoxide metabolite of styrene and a separately evaluated IARC Group 2A agent. Detoxified primarily via glutathione conjugation. Not folded into a styrene group.",
+      "detail": "Reactive epoxide metabolite of styrene and a separately evaluated IARC Group 2A agent. Detoxified primarily via glutathione conjugation.",
       "iarc": "Group 2A",
       "source_db": "IARC Monographs",
       "evidence": "IARC Group 2A; Suppl. 7, Vol. 60, Vol. 121; CAS 96-09-3.",
@@ -6091,7 +6091,7 @@
       "id": "group_alcohols",
       "label": "Alcohols",
       "type": "CarcinogenGroup",
-      "detail": "Carcinogen group aggregating Ethanol. Urethane is ethyl carbamate and is not a member.",
+      "detail": "Ethanol and its oxidative metabolism to acetaldehyde.",
       "group": "Alcohols",
       "provenance": [
         {
@@ -7239,7 +7239,7 @@
       "target": "CYP2A6",
       "type": "SUBSTRATE_OF",
       "carcinogen": "NDMA",
-      "evidence": "Secondary activation at higher NDMA concentrations (ATSDR TP-141) [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]",
+      "evidence": "Secondary activation at higher NDMA concentrations (ATSDR TP-141)",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_namespace": "schema",
@@ -7856,23 +7856,16 @@
       "target": "GSTM1",
       "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "ArsenicInorganic",
-      "evidence": "Genotype association, not enzymatic turnover of the arsenical. GSTM1-null participants had higher urinary MMA and DMA (PMID:32650499). PMID:21798077 did not find a critical GST role in arsenic-related urothelial carcinoma.",
+      "evidence": "GSTM1-null genotype was associated with higher urinary MMA and DMA (PMID:32650499).",
       "origin": "imported",
       "match_status": "canonical",
       "provenance": [
         {
           "source_db": "PubMed",
           "pmid": "32650499",
-          "evidence": "GSTM1-null genotype was associated with higher urinary DMA and MMA. This is not a catalytic substrate measurement.",
+          "evidence": "GSTM1-null genotype was associated with higher urinary DMA and MMA.",
           "citation": "Gonzalez-Martinez et al., Int J Mol Sci 2020",
           "url": "https://pubmed.ncbi.nlm.nih.gov/32650499/"
-        },
-        {
-          "source_db": "PubMed",
-          "pmid": "21798077",
-          "evidence": "GST polymorphism study. The authors concluded GSTs do not play a critical role in arsenic-induced urothelial carcinogenesis.",
-          "citation": "Hsu et al., J Biomed Sci 2011",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/21798077/"
         }
       ]
     },
@@ -7881,14 +7874,14 @@
       "target": "GSTM1",
       "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "Cd",
-      "evidence": "Genotype association, not enzymatic turnover of cadmium. GSTM1 deletion, combined with other GST variants, was associated with blood cadmium concentration (PMID:22291700).",
+      "evidence": "GSTM1 deletion, combined with other GST variants, was associated with blood cadmium concentration (PMID:22291700).",
       "origin": "imported",
       "match_status": "canonical",
       "provenance": [
         {
           "source_db": "PubMed",
           "pmid": "22291700",
-          "evidence": "GSTT1, GSTM1, and GSTP1 polymorphisms were associated with blood cadmium in a non-occupational population. Not a catalytic assay of GSTM1 on Cd.",
+          "evidence": "GSTT1, GSTM1, and GSTP1 polymorphisms were associated with blood cadmium in a non-occupational population.",
           "citation": "Khansakorn et al., J Toxicol 2012",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22291700/"
         }
@@ -12888,7 +12881,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "Ethanol in alcoholic beverages is a metabolic substrate of CYP2E1. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "Ethanol in alcoholic beverages is a metabolic substrate of CYP2E1."
     },
     {
       "source": "acetaminophen",
@@ -12984,7 +12977,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2E1. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NNK is a metabolic substrate of CYP2E1."
     },
     {
       "source": "p_nitrophenol",
@@ -13025,7 +13018,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "Benzo[a]pyrene is a metabolic substrate of CYP1A2. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "Benzo[a]pyrene is a metabolic substrate of CYP1A2."
     },
     {
       "source": "NNK",
@@ -13035,7 +13028,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP1A2. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NNK is a metabolic substrate of CYP1A2."
     },
     {
       "source": "AalphaC",
@@ -13085,7 +13078,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/9855011/"
         }
       ],
-      "evidence": "PhIP is a metabolic substrate of CYP1A1. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "PhIP is a metabolic substrate of CYP1A1."
     },
         {
       "source": "7_ethoxyresorufin",
@@ -13115,7 +13108,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP1B1. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP1B1."
     },
     {
       "source": "resveratrol",
@@ -13165,7 +13158,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NDEA is a metabolic substrate of CYP2A6. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NDEA is a metabolic substrate of CYP2A6."
     },
     {
       "source": "Benzene",
@@ -13175,7 +13168,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "Benzene is a metabolic substrate of CYP2A13. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "Benzene is a metabolic substrate of CYP2A13."
     },
     {
       "source": "NDEA",
@@ -13185,7 +13178,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NDEA is a metabolic substrate of CYP2A13. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NDEA is a metabolic substrate of CYP2A13."
     },
     {
       "source": "NNAL",
@@ -13236,7 +13229,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2B6. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NNK is a metabolic substrate of CYP2B6."
     },
     {
       "source": "tolbutamide",
@@ -13276,7 +13269,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2C9. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NNK is a metabolic substrate of CYP2C9."
     },
     {
       "source": "4ABP",
@@ -13286,7 +13279,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP2C9. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP2C9."
     },
     {
       "source": "S_mephenytoin",
@@ -13326,7 +13319,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2C19. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NNK is a metabolic substrate of CYP2C19."
     },
     {
       "source": "dextromethorphan",
@@ -13366,7 +13359,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2D6. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NNK is a metabolic substrate of CYP2D6."
     },
     {
       "source": "sterigmatocystin",
@@ -13449,7 +13442,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP3A4. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "NNK is a metabolic substrate of CYP3A4."
     },
     {
       "source": "Benzene",
@@ -13459,7 +13452,7 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [],
-      "evidence": "Benzene is a metabolic substrate of CYP2F1. [Retyped 2026-08-23 from an Enzyme→Carcinogen PRODUCES edge during curation review -- an enzyme cannot produce an exogenous carcinogen; the original edge encoded this enzyme metabolizing this carcinogen as substrate.]"
+      "evidence": "Benzene is a metabolic substrate of CYP2F1."
     },
         {
       "source": "3_methylindole",
@@ -14836,7 +14829,7 @@
       "target": "sterigmatocystin",
       "type": "INCLUDES",
       "label": "Group membership: Mycotoxins",
-      "evidence": "IARC Group 2B (Vol. 10, Suppl. 7); CAS 10048-13-2. Existing mycotoxin group; AFB1 kinetic terms are not copied."
+      "evidence": "IARC Group 2B (Vol. 10, Suppl. 7); CAS 10048-13-2."
     },
     {
       "source": "group_nitrosamines",
@@ -14955,7 +14948,7 @@
       "target": "1_nitropyrene",
       "type": "INCLUDES",
       "label": "Group membership: PAHs",
-      "evidence": "IARC Group 2A (Suppl. 7, Vol. 46, Vol. 105); CAS 5522-43-0. BaP diol-epoxide flux terms are not copied."
+      "evidence": "IARC Group 2A (Suppl. 7, Vol. 46, Vol. 105); CAS 5522-43-0."
     },
     {
       "source": "group_pcbs",
