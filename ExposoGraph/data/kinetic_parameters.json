@@ -223,7 +223,7 @@
         "km_field": "Km_uM",
         "unit_note": "All fluxes in pmol/min/pmolP450; GSTA1 Vmax is estimated",
         "status": "dedicated_function",
-        "notes": "Dedicated function: term-factor sharing (CYP3A4_AFQ1 reuses CYP3A4 gm/tw) is model-specific. Term kinetics, estimates, fraction contributions, and the GSTA1 tissue-weight proxy live on the terms; entry/total rounding and the unit note are read from this block."
+        "notes": "Dedicated function: term-factor sharing (CYP3A4_AFQ1 reuses CYP3A4 gm/tw) is model-specific. Term kinetics, estimates, and fraction contributions live on the terms; entry/total rounding and the unit note are read from this block."
       },
       "pathways": {
         "activation": {
@@ -278,13 +278,12 @@
             "source_node_id": "AFB1_epoxide",
             "target_node_id": "GSTA1",
             "rate_law": "michaelis_menten",
-            "tissue_weight_gene": "GSTM1",
             "reaction": "AFBO → AFBO-GSH conjugate",
             "Km_uM": 10.0,
             "Vmax_pmol_min_pmolP450_estimated": 0.05,
             "CLint_relative": 1.0,
             "confidence": "low",
-            "notes": "GSTA1 is the main AFB1-epoxide conjugating enzyme in human liver; exact human Km is not well-established — estimate from rat/human comparison",
+            "notes": "GSTA1 is the main AFB1-epoxide conjugating enzyme in human liver; exact human Km is not well-established — estimate from rat/human comparison. GSTA1 has no GTEx expression row, so the tissue weight is the missing-gene stand-in of 0.5. Revisit when a GSTA1 expression row is added.",
             "sources": ["Literature estimates"],
             "tissue_expression": ["liver"]
           }
