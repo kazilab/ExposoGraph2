@@ -10823,18 +10823,19 @@
       "type": "PRODUCES",
       "label": "Nitroreduction (CYP1A1)",
       "carcinogen": "AristolochicAcid",
-      "source_db": "Curated showcase",
-      "evidence": "CYP1A1-mediated nitroreduction of aristolochic acid",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP1A1 reductively activates aristolochic acid (PMID:11511187).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1A1->AL_nitrenium",
-          "evidence": "CYP1A1-mediated nitroreduction of aristolochic acid",
-          "citation": "CYP1A1-mediated nitroreduction of aristolochic acid"
+          "source_db": "PubMed",
+          "record_id": "11511187",
+          "pmid": "11511187",
+          "evidence": "Recombinant human CYP1A1 reductively activates aristolochic acid (PMID:11511187).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11511187/"
         }
       ]
     },
@@ -10844,18 +10845,19 @@
       "type": "PRODUCES",
       "label": "Nitroreduction (NQO1)",
       "carcinogen": "AristolochicAcid",
-      "source_db": "Curated showcase",
-      "evidence": "NQO1-mediated nitroreduction of aristolochic acid",
+      "source_db": "PubMed",
+      "evidence": "NQO1 is the most efficient cytosolic nitroreductase for aristolochic acid in human liver and kidney (PMID:17851120).",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "NQO1->AL_nitrenium",
-          "evidence": "NQO1-mediated nitroreduction of aristolochic acid",
-          "citation": "NQO1-mediated nitroreduction of aristolochic acid"
+          "source_db": "PubMed",
+          "record_id": "17851120",
+          "pmid": "17851120",
+          "evidence": "NQO1 is the most efficient cytosolic nitroreductase for aristolochic acid in human liver and kidney (PMID:17851120).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17851120/"
         }
       ]
     },
@@ -13582,20 +13584,36 @@
       "target": "CYP1A1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "AristolochicAcid",
-      "evidence": "AristolochicAcid is a metabolic substrate of CYP1A1, which converts it to AL_nitrenium (see that edge for citation: CYP1A1-mediated nitroreduction of aristolochic acid).",
+      "evidence": "Recombinant human CYP1A1 reductively activates aristolochic acid (PMID:11511187).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11511187",
+          "pmid": "11511187",
+          "evidence": "Recombinant human CYP1A1 reductively activates aristolochic acid (PMID:11511187).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11511187/"
+        }
+      ]
     },
     {
       "source": "AristolochicAcid",
       "target": "NQO1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "AristolochicAcid",
-      "evidence": "AristolochicAcid is a metabolic substrate of NQO1, which converts it to AL_nitrenium (see that edge for citation: NQO1-mediated nitroreduction of aristolochic acid).",
+      "evidence": "NQO1 is the most efficient cytosolic nitroreductase for aristolochic acid in human liver and kidney (PMID:17851120).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "17851120",
+          "pmid": "17851120",
+          "evidence": "NQO1 is the most efficient cytosolic nitroreductase for aristolochic acid in human liver and kidney (PMID:17851120).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17851120/"
+        }
+      ]
     },
     {
       "source": "AFB1",
