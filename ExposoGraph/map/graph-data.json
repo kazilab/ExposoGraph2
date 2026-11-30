@@ -5623,11 +5623,24 @@
     {
       "id": "NNAL",
       "label": "NNAL",
-      "type": "Substrate",
-      "detail": "4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol; a major tobacco-specific nitrosamine metabolite of NNK.",
+      "type": "Metabolite",
+      "detail": "4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol; the major carbonyl-reduction metabolite of NNK. IARC Vol. 89 treats NNAL as that metabolite. The Group 1 listing is NNK and NNN, not NNAL as its own classified agent, so this node is not added to group_nitrosamines.",
+      "source_db": "IARC Monographs",
+      "evidence": "NNAL is the principal metabolite of NNK. It is not a separately listed IARC agent.",
       "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
+      "match_status": "canonical",
+      "canonical_id": "76014-81-8",
+      "canonical_label": "4-(Methylnitrosamino)-1-(3-pyridyl)-1-butanol",
+      "canonical_namespace": "cas",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs",
+          "record_id": "76014-81-8",
+          "evidence": "IARC Vol. 89 identifies NNAL as a principal metabolite of NNK and reports sufficient evidence of carcinogenicity in experimental animals. The agents-classified list assigns Group 1 to NNK and NNN, not to NNAL as a separate agent.",
+          "citation": "IARC Monographs Vol. 89",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK326496/"
+        }
+      ]
     },
     {
       "id": "S_mephenytoin",
