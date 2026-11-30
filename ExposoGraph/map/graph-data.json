@@ -10400,12 +10400,16 @@
       "target": "Acrolein_CP",
       "type": "TRANSFORMS_SPONTANEOUSLY",
       "carcinogen": "Cyclophosphamide",
-      "evidence": "4-Hydroxycyclophosphamide equilibrates with aldophosphamide, which undergoes beta-elimination to phosphoramide mustard and acrolein (PMID:10348794).",
+      "evidence": "4-Hydroxycyclophosphamide decomposes to acrolein and phosphoramide mustard (PMID:24277218).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "4-Hydroxycyclophosphamide equilibrates with aldophosphamide, which undergoes beta-elimination to phosphoramide mustard and acrolein (PMID:10348794)."
+          "source_db": "PubMed",
+          "record_id": "24277218",
+          "pmid": "24277218",
+          "evidence": "4-Hydroxycyclophosphamide decomposes to acrolein and phosphoramide mustard (PMID:24277218).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24277218/"
         }
       ]
     },
