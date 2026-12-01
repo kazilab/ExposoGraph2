@@ -6162,12 +6162,12 @@
     {
       "source": "Co_plus2",
       "target": "ROS_metal",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "CobaltMetal",
       "evidence": "Fenton-like chemistry",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "TRANSFORMS_SPONTANEOUSLY",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "provenance": [
         {
           "evidence": "Fenton-like chemistry"
@@ -8490,7 +8490,7 @@
     {
       "source": "Cd",
       "target": "ROS_metal",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "Cd",
       "evidence": "PMC6802009",
       "origin": "imported",
@@ -8513,7 +8513,7 @@
     {
       "source": "CrVI",
       "target": "Cr_III",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "CrVI",
       "evidence": "Metallomics 2023 mfad045",
       "origin": "imported",
@@ -8527,7 +8527,7 @@
     {
       "source": "CrVI",
       "target": "Cr_V",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "CrVI",
       "evidence": "Metallomics 2023 mfad045",
       "origin": "imported",
@@ -8541,7 +8541,7 @@
     {
       "source": "CrVI",
       "target": "Asc_Cr_III",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "CrVI",
       "evidence": "Biochemistry 2003",
       "origin": "imported",
@@ -8564,7 +8564,7 @@
     {
       "source": "NickelCompounds",
       "target": "ROS_metal",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "NickelCompounds",
       "evidence": "PMC6802009",
       "origin": "imported",
@@ -8770,7 +8770,7 @@
     {
       "source": "MMA_III",
       "target": "ROS_metal",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "ArsenicInorganic",
       "evidence": "PMC3606021",
       "origin": "imported",
@@ -8798,7 +8798,7 @@
     {
       "source": "Cr_V",
       "target": "ROS_metal",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "CrVI",
       "evidence": "Metallomics 2023",
       "origin": "imported",
@@ -10363,14 +10363,14 @@
     {
       "source": "IonizingRadiation",
       "target": "ROS_radiation",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Radiolysis of water generates ROS",
       "carcinogen": "IonizingRadiation",
       "source_db": "IARC Monographs Vol. 100D",
       "evidence": "Ionizing radiation causes radiolysis of water generating hydroxyl radicals; indirect DNA damage pathway",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "TRANSFORMS_SPONTANEOUSLY",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -11452,7 +11452,7 @@
     {
       "source": "MethylmercuryCompounds",
       "target": "MeHg_GSH",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "MethylmercuryCompounds",
       "evidence": "Methylmercury conjugates with GSH via thiol group to form MeHg-GSH complex; PMC6635095",
       "origin": "imported",
@@ -11466,7 +11466,7 @@
     {
       "source": "GSH",
       "target": "MeHg_GSH",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "MethylmercuryCompounds",
       "evidence": "GSH thiol group conjugates with MeHg forming MeHg-GSH complex; PMC6635095",
       "origin": "imported",
