@@ -320,12 +320,12 @@
             "confidence": "estimated"
           }
         },
-        "detoxification": {
+        "biotransformation": {
           "AS3MT": {
             "sources": [
               "kinetic_parameters.json:HeavyMetal/biotransformation/AS3MT"
             ],
-            "parameter_basis": "Proxy absolute Vmax paired with bundled qualitative CLint label and bundled Km.",
+            "parameter_basis": "AS3MT oxidative methylation of arsenite produces monomethylarsonous acid as well as dimethylarsinic acid.",
             "confidence": "low"
           }
         }

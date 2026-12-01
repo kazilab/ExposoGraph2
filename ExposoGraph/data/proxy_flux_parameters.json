@@ -7,7 +7,7 @@
       "model_kind": "proxy class family",
       "dispatch": "active or shadowed when the class also exists in kinetic_parameters.json",
       "exposure_default": "Where the default substrate or damage burden should be sourced from",
-      "pathways": "Role-keyed term blocks: activation, detoxification, repair. Each term uses rate_law.",
+      "pathways": "Role-keyed term blocks: activation, detoxification, repair, and biotransformation. Each term uses rate_law.",
       "signal": "Class-level receptor signal, not a pathway term"
     }
   },
@@ -544,7 +544,7 @@
             "rate_law": "saturating"
           }
         },
-        "detoxification": {
+        "biotransformation": {
           "AS3MT": {
             "source_node_id": "ArsenicInorganic",
             "target_node_id": "AS3MT",
@@ -553,9 +553,9 @@
             "km": 50.0,
             "relative_capacity": "moderate",
             "confidence": "low",
-            "note": "AS3MT methylation proxy representing arsenic biotransformation capacity.",
+            "note": "AS3MT oxidative methylation of arsenite produces monomethylarsonous acid as well as dimethylarsinic acid.",
             "supported_tissues": ["liver"],
-            "provenance_ref": "classes.group_heavy_metals.pathways.detoxification.AS3MT",
+            "provenance_ref": "classes.group_heavy_metals.pathways.biotransformation.AS3MT",
             "rate_law": "michaelis_menten"
           }
         }
