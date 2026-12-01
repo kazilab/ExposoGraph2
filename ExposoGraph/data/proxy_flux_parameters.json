@@ -493,21 +493,7 @@
             "provenance_ref": "classes.group_chlorinated_solvents.pathways.activation.GSTT1",
             "rate_law": "michaelis_menten"
           }
-        },
-        "detoxification": {
-          "non_genotoxic_clearance_proxy": {
-            "source_node_id": "CYP2E1",
-            "target_node_id": "Chloral_hydrate",
-            "rate_law": "derived_scale",
-            "scale_of": "CYP2E1",
-            "scale": 0.6,
-            "tissue_weight_floor": 0.2,
-            "confidence": "estimated",
-            "note": "Estimated downstream oxidative clearance balancing TCE bioactivation. Affiliated with the existing CYP2E1 to Chloral_hydrate edge. Not a new measurement.",
-            "provenance_ref": "classes.group_chlorinated_solvents.pathways.detoxification.non_genotoxic_clearance_proxy"
-          }
-        }
-      },
+        }      },
       "exposure_default": {
         "source": "kinetic_parameters",
         "field": "TCE"

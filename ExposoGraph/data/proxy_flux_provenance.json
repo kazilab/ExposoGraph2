@@ -295,17 +295,7 @@
             "parameter_basis": "Proxy absolute conjugation scale paired with bundled qualitative CLint label.",
             "confidence": "low"
           }
-        },
-        "detoxification": {
-          "non_genotoxic_clearance_proxy": {
-            "sources": [
-              "kinetic_parameters.json:ChlorinatedSolvent"
-            ],
-            "parameter_basis": "A fixed downstream-clearance share opposing TCE bioactivation burden.",
-            "confidence": "estimated"
-          }
-        }
-      }
+        }      }
     },
     "group_dioxins": {
       "signal": {
