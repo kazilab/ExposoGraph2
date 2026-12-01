@@ -289,42 +289,6 @@
           }
         },
         "detoxification": {
-          "GSTT1": {
-            "source_node_id": "Chloroethylene_oxide",
-            "target_node_id": "GSTT1",
-            "gene": "GSTT1",
-            "vmax": 14.0,
-            "km": 30.0,
-            "confidence": "estimated",
-            "note": "GST conjugation proxy attenuating chloroethylene-oxide burden.",
-            "supported_tissues": ["liver", "kidney", "brain", "lung"],
-            "provenance_ref": "classes.VinylChloride.pathways.detoxification.GSTT1",
-            "rate_law": "michaelis_menten"
-          },
-          "GSTM1": {
-            "source_node_id": "Chloroethylene_oxide",
-            "target_node_id": "GSTM1",
-            "gene": "GSTM1",
-            "vmax": 9.0,
-            "km": 30.0,
-            "confidence": "estimated",
-            "note": "Secondary GST detoxification proxy for vinyl-chloride metabolites. Affiliated with chloroethylene oxide to GSTM1, parallel to the GSTT1 edge. Not a new measurement.",
-            "supported_tissues": ["liver", "lung", "kidney"],
-            "provenance_ref": "classes.VinylChloride.pathways.detoxification.GSTM1",
-            "rate_law": "michaelis_menten"
-          },
-          "EPHX1": {
-            "source_node_id": "Chloroethylene_oxide",
-            "target_node_id": "EPHX1",
-            "gene": "EPHX1",
-            "vmax": 7.0,
-            "km": 20.0,
-            "confidence": "estimated",
-            "note": "Epoxide hydrolysis proxy for reactive vinyl-chloride intermediates. Affiliated with chloroethylene oxide to EPHX1. Not a new measurement.",
-            "supported_tissues": ["liver", "lung"],
-            "provenance_ref": "classes.VinylChloride.pathways.detoxification.EPHX1",
-            "rate_law": "michaelis_menten"
-          },
           "ALDH2": {
             "source_node_id": "Chloroacetaldehyde",
             "target_node_id": "ALDH2",
@@ -357,7 +321,7 @@
         "scenario_id": "VinylChloride_general_population",
         "field": "estimated_tissue_conc_uM"
       },
-      "unit_note": "Semi-quantitative vinyl-chloride proxy integrating CYP2E1 activation with GST/epoxide-hydrolase and repair attenuation."
+      "unit_note": "Semi-quantitative vinyl-chloride proxy integrating CYP2E1 oxidation, chloroacetaldehyde oxidation by ALDH2, and ethenoadenine repair."
     },
     "group_uv_radiation": {
       "class_kind": "carcinogen_group",

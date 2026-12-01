@@ -178,27 +178,6 @@
           }
         },
         "detoxification": {
-          "GSTT1": {
-            "sources": [
-              "reference_data.py:GSTT1"
-            ],
-            "parameter_basis": "Primary conjugation attenuation term for reactive vinyl-chloride intermediates.",
-            "confidence": "estimated"
-          },
-          "GSTM1": {
-            "sources": [
-              "reference_data.py:GSTM1"
-            ],
-            "parameter_basis": "Secondary GST attenuation term.",
-            "confidence": "estimated"
-          },
-          "EPHX1": {
-            "sources": [
-              "reference_data.py:EPHX1"
-            ],
-            "parameter_basis": "Epoxide hydrolysis attenuation term.",
-            "confidence": "estimated"
-          },
           "ALDH2": {
             "sources": [
               "reference_data.py:ALDH2"
