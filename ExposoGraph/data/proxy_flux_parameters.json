@@ -30,20 +30,7 @@
             "note": "4-ABP N-hydroxylation proxy anchored to local CYP1A2 aromatic-amine/HCA context.",
             "provenance_ref": "classes.group_aromatic_amines.pathways.activation.CYP1A2",
             "rate_law": "michaelis_menten"
-          },
-          "NAT1": {
-            "source_node_id": "4ABP",
-            "target_node_id": "NAT1",
-            "gene": "NAT1",
-            "vmax": 10.0,
-            "km": 0.01,
-            "confidence": "estimated",
-            "note": "Peripheral O-acetylation proxy for reactive aromatic-amine ester formation.",
-            "supported_tissues": ["bladder", "colon", "breast", "lung"],
-            "provenance_ref": "classes.group_aromatic_amines.pathways.activation.NAT1",
-            "rate_law": "michaelis_menten"
-          }
-        },
+          }        },
         "detoxification": {
           "NAT2": {
             "source_node_id": "4ABP",
@@ -99,7 +86,7 @@
         "scenario_id": "group_aromatic_amines_general_population",
         "field": "estimated_tissue_conc_uM"
       },
-      "unit_note": "Semi-quantitative 4-ABP proxy integrating CYP1A2/NAT1 activation with NAT2, GST, and NER attenuation."
+      "unit_note": "Semi-quantitative 4-ABP proxy integrating CYP1A2 N-hydroxylation with NAT2 N-acetylation and GST attenuation."
     },
     "group_estrogen": {
       "class_kind": "carcinogen_group",

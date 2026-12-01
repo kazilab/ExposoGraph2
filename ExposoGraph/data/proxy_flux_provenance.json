@@ -21,23 +21,14 @@
             ],
             "parameter_basis": "Proxy Km aligned to local aromatic-amine/HCA CYP1A2 context; Vmax chosen as a comparative activation scale for 4-ABP N-hydroxylation.",
             "confidence": "estimated"
-          },
-          "NAT1": {
-            "sources": [
-              "reference_data.py:NAT1",
-              "example_graphs.py:ABP_acetoxy"
-            ],
-            "parameter_basis": "Peripheral O-acetylation proxy for reactive aromatic-amine ester formation in bladder/breast-associated tissues.",
-            "confidence": "estimated"
-          }
-        },
+          }        },
         "detoxification": {
           "NAT2": {
             "sources": [
               "reference_data.py:NAT2",
               "exposure_database.json:genotype_multipliers"
             ],
-            "parameter_basis": "Protective acetylation scale chosen to oppose NAT1-mediated activation and reflect slow-acetylator risk enrichment.",
+            "parameter_basis": "Protective N-acetylation of 4-aminobiphenyl; slow-acetylator states reduce this term.",
             "confidence": "estimated"
           },
           "GSTP1": {
