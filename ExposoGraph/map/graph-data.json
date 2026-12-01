@@ -7702,20 +7702,6 @@
       "provenance": []
     },
     {
-      "source": "DMA_V",
-      "target": "ABCC2",
-      "type": "TRANSPORTED_BY",
-      "carcinogen": "ArsenicInorganic",
-      "evidence": "ScienceDirect 2016",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "ScienceDirect 2016"
-        }
-      ]
-    },
-    {
       "source": "8_OHdG",
       "target": "XRCC1",
       "type": "REPAIRED_BY",
