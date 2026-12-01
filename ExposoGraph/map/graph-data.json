@@ -13300,7 +13300,7 @@
     {
       "source": "CPD",
       "target": "POLH",
-      "type": "REPAIRED_BY",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "translesion bypass",
       "carcinogen": "CPD",
       "evidence": "DNA polymerase eta performs error-free translesion synthesis across UV-induced cyclobutane pyrimidine dimers; XP-V cell extracts lacking it cannot replicate thymine-dimer-containing DNA (Masutani et al. 1999, PMID:10385124).",
