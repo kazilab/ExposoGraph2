@@ -271,21 +271,7 @@
             "supported_tissues": ["liver", "esophagus", "stomach", "colon", "kidney"],
             "provenance_ref": "classes.NDEA.pathways.repair.MGMT"
           }
-        },
-        "detoxification": {
-          "GSTP1": {
-            "source_node_id": "NDEA",
-            "target_node_id": "GSTP1",
-            "gene": "GSTP1",
-            "vmax": 8.0,
-            "km": 0.02,
-            "confidence": "estimated",
-            "note": "Secondary conjugation proxy for reactive nitrosamine intermediates. Affiliated with NDEA to GSTP1 because no reactive-intermediate node exists. Not a new measurement.",
-            "provenance_ref": "classes.NDEA.pathways.detoxification.GSTP1",
-            "rate_law": "michaelis_menten"
-          }
-        }
-      },
+        }      },
       "exposure_default": {
         "source": "exposure_database",
         "scenario_id": "group_nitrosamines_dietary_general_population",

@@ -172,17 +172,7 @@
             "parameter_basis": "Direct-reversal repair share used as the main alkyl-adduct attenuation term.",
             "confidence": "estimated"
           }
-        },
-        "detoxification": {
-          "GSTP1": {
-            "sources": [
-              "reference_data.py:GSTP1"
-            ],
-            "parameter_basis": "Secondary conjugation attenuation term for reactive NDEA intermediates.",
-            "confidence": "estimated"
-          }
-        }
-      }
+        }      }
     },
     "VinylChloride": {
       "pathways": {
