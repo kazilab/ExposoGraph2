@@ -628,18 +628,6 @@
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1A2/IQ"
         },
-        "caffeine": {
-          "source_node_id": "caffeine",
-          "Km_uM": 82,
-          "Vmax_relative": 0.7,
-          "relative_priority": 3,
-          "product": "paraxanthine",
-          "product_carcinogenic": false,
-          "notes": "Km=0.082 mM; competitive with phenacetin, Ki=0.080 mM; used as CYP1A2 phenotyping probe",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1A2/caffeine",
-          "Ki_uM": 80.0
-        },
         "BaP": {
           "source_node_id": "BaP",
           "Km_uM": 0.054,
@@ -695,18 +683,6 @@
           "assumed_ki": false,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1A2/phenacetin",
           "Ki_uM": 50.0
-        },
-        "theophylline": {
-          "source_node_id": "theophylline",
-          "Km_uM": 280,
-          "Vmax_relative": 0.5,
-          "relative_priority": 4,
-          "product": "1_3_dimethyluric_acid",
-          "product_carcinogenic": false,
-          "notes": "Therapeutic methylxanthine; competitive with caffeine at CYP1A2",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1A2/theophylline",
-          "Ki_uM": 250.0
         },
         "4_aminobiphenyl": {
           "source_node_id": "4ABP",
@@ -773,18 +749,6 @@
           "notes": "Km 94x higher than BaP; significantly inhibited when BaP is present",
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/PhIP"
-        },
-        "7_ethoxyresorufin": {
-          "source_node_id": "7_ethoxyresorufin",
-          "Km_uM": 0.1,
-          "Vmax_relative": 1.2,
-          "relative_priority": 2,
-          "product": "resorufin",
-          "product_carcinogenic": false,
-          "notes": "EROD probe substrate for CYP1A1 induction quantification",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1A1/7_ethoxyresorufin",
-          "Ki_uM": 0.05
         },
         "estradiol_2_OH": {
           "source_node_id": "E2",
@@ -853,20 +817,7 @@
           "notes": "Alternative aromatic-amine activation pathway in extrahepatic tissues",
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1B1/4_aminobiphenyl"
-        },
-        "resveratrol": {
-          "source_node_id": "resveratrol",
-          "Km_uM": 25,
-          "Vmax_relative": 0.5,
-          "relative_priority": 3,
-          "product": "piceatannol",
-          "product_carcinogenic": false,
-          "notes": "Dietary stilbene; competitive inhibitor of CYP1B1-mediated estrogen hydroxylation",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1B1/resveratrol",
-          "Ki_uM": 50.0
-        }
-      },
+        }      },
       "induction": {
         "smoking_PAH": {
           "fold": 2.0,
@@ -886,42 +837,6 @@
       "_description": "Hepatic P450 responsible for nicotine and coumarin metabolism; also activates tobacco-specific nitrosamines.",
       "target_node_id": "CYP2A6",
       "substrates": {
-        "nicotine": {
-          "source_node_id": "nicotine",
-          "Km_uM": 47,
-          "Vmax_relative": 1.0,
-          "relative_priority": 1,
-          "product": "cotinine",
-          "product_carcinogenic": false,
-          "notes": "C-oxidation to cotinine; primary nicotine clearance pathway",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2A6/nicotine",
-          "Ki_uM": 86.0
-        },
-        "cotinine": {
-          "source_node_id": "cotinine",
-          "Km_uM": 58,
-          "Vmax_relative": 0.6,
-          "relative_priority": 2,
-          "product": "trans_3_hydroxycotinine",
-          "product_carcinogenic": false,
-          "notes": "Secondary metabolism of cotinine; major urinary biomarker for CYP2A6 activity",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2A6/cotinine",
-          "Ki_uM": 170.0
-        },
-        "coumarin": {
-          "source_node_id": "coumarin",
-          "Km_uM": 0.5,
-          "Vmax_relative": 1.2,
-          "relative_priority": 1,
-          "product": "7_hydroxycoumarin",
-          "product_carcinogenic": false,
-          "notes": "Canonical CYP2A6 phenotyping probe substrate",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2A6/coumarin",
-          "Ki_uM": 0.5
-        },
         "NNK": {
           "source_node_id": "NNK",
           "Km_uM": 10,
@@ -1003,20 +918,7 @@
           "notes": "Activation of NNK-derived alcohol metabolite in lung",
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/CYP2A13/NNAL"
-        },
-        "methoxsalen": {
-          "source_node_id": "methoxsalen",
-          "Km_uM": 1.0,
-          "Vmax_relative": 0.4,
-          "relative_priority": 3,
-          "product": "8_MOP_oxide",
-          "product_carcinogenic": false,
-          "notes": "Mechanism-based inhibitor of CYP2A13; Ki ~0.08 uM",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2A13/methoxsalen",
-          "Ki_uM": 0.08
-        }
-      },
+        }      },
       "induction": {
         "smoking_PAH": {
           "fold": 1.5,
@@ -1041,28 +943,6 @@
           "assumed_ki": false,
           "provenance_ref": "parameter_provenance.json#pairs/CYP2B6/cyclophosphamide",
           "Ki_uM": 65.0
-        },
-        "bupropion": {
-          "source_node_id": "bupropion",
-          "Km_uM": 80,
-          "Vmax_relative": 0.8,
-          "relative_priority": 2,
-          "product": "hydroxybupropion",
-          "product_carcinogenic": false,
-          "notes": "Clinical CYP2B6 probe substrate",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2B6/bupropion"
-        },
-        "nicotine": {
-          "source_node_id": "nicotine",
-          "Km_uM": 150,
-          "Vmax_relative": 0.4,
-          "relative_priority": 3,
-          "product": "nornicotine",
-          "product_carcinogenic": false,
-          "notes": "Minor nicotine N-demethylation pathway",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2B6/nicotine"
         },
         "NNK": {
           "source_node_id": "NNK",
@@ -1089,42 +969,6 @@
       "_description": "Major hepatic P450 for NSAID and warfarin metabolism; polymorphic (*2, *3 reduced activity).",
       "target_node_id": "CYP2C9",
       "substrates": {
-        "tolbutamide": {
-          "source_node_id": "tolbutamide",
-          "Km_uM": 120,
-          "Vmax_relative": 1.0,
-          "relative_priority": 1,
-          "product": "hydroxytolbutamide",
-          "product_carcinogenic": false,
-          "notes": "Canonical CYP2C9 probe substrate",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2C9/tolbutamide",
-          "Ki_uM": 200.0
-        },
-        "S_warfarin": {
-          "source_node_id": "S_warfarin",
-          "Km_uM": 4,
-          "Vmax_relative": 0.7,
-          "relative_priority": 1,
-          "product": "7_hydroxywarfarin",
-          "product_carcinogenic": false,
-          "notes": "High-affinity CYP2C9 substrate; anticoagulant dosing depends on genotype",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2C9/S_warfarin",
-          "Ki_uM": 1.7
-        },
-        "diclofenac": {
-          "source_node_id": "diclofenac",
-          "Km_uM": 5,
-          "Vmax_relative": 0.9,
-          "relative_priority": 1,
-          "product": "4_hydroxydiclofenac",
-          "product_carcinogenic": false,
-          "notes": "NSAID with reactive acyl-glucuronide downstream metabolite",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2C9/diclofenac",
-          "Ki_uM": 5.0
-        },
         "NNK": {
           "source_node_id": "NNK",
           "Km_uM": 200,
@@ -1161,41 +1005,6 @@
       "_description": "Polymorphic hepatic P450 (extensive vs poor metabolizer). Proton-pump inhibitor and mephenytoin metabolism.",
       "target_node_id": "CYP2C19",
       "substrates": {
-        "S_mephenytoin": {
-          "source_node_id": "S_mephenytoin",
-          "Km_uM": 24,
-          "Vmax_relative": 1.0,
-          "relative_priority": 1,
-          "product": "4_hydroxymephenytoin",
-          "product_carcinogenic": false,
-          "notes": "Phenotyping probe for CYP2C19 activity",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2C19/S_mephenytoin",
-          "Ki_uM": 35.0
-        },
-        "omeprazole": {
-          "source_node_id": "omeprazole",
-          "Km_uM": 17,
-          "Vmax_relative": 0.8,
-          "relative_priority": 1,
-          "product": "5_hydroxyomeprazole",
-          "product_carcinogenic": false,
-          "notes": "Clinical PPI metabolism; CYP2C19 poor metabolizers have elevated plasma levels",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2C19/omeprazole",
-          "Ki_uM": 6.0
-        },
-        "nicotine": {
-          "source_node_id": "nicotine",
-          "Km_uM": 120,
-          "Vmax_relative": 0.3,
-          "relative_priority": 3,
-          "product": "nornicotine",
-          "product_carcinogenic": false,
-          "notes": "Minor nicotine demethylation route",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2C19/nicotine"
-        },
         "NNK": {
           "source_node_id": "NNK",
           "Km_uM": 300,
@@ -1221,41 +1030,6 @@
       "_description": "Highly polymorphic hepatic P450 (PM/IM/EM/UM phenotypes). Metabolizes ~25% of clinically used drugs.",
       "target_node_id": "CYP2D6",
       "substrates": {
-        "dextromethorphan": {
-          "source_node_id": "dextromethorphan",
-          "Km_uM": 6,
-          "Vmax_relative": 1.0,
-          "relative_priority": 1,
-          "product": "dextrorphan",
-          "product_carcinogenic": false,
-          "notes": "O-demethylation probe substrate for CYP2D6 phenotyping",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2D6/dextromethorphan",
-          "Ki_uM": 1.0
-        },
-        "debrisoquine": {
-          "source_node_id": "debrisoquine",
-          "Km_uM": 4,
-          "Vmax_relative": 0.9,
-          "relative_priority": 1,
-          "product": "4_hydroxydebrisoquine",
-          "product_carcinogenic": false,
-          "notes": "Classical CYP2D6 phenotyping substrate",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2D6/debrisoquine",
-          "Ki_uM": 4.0
-        },
-        "bufuralol": {
-          "source_node_id": "bufuralol",
-          "Km_uM": 13,
-          "Vmax_relative": 0.8,
-          "relative_priority": 2,
-          "product": "1_hydroxybufuralol",
-          "product_carcinogenic": false,
-          "notes": "Beta-blocker; alternative CYP2D6 probe substrate",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2D6/bufuralol"
-        },
         "NNK": {
           "source_node_id": "NNK",
           "Km_uM": 150,
@@ -1308,54 +1082,6 @@
           "assumed_ki": false,
           "provenance_ref": "parameter_provenance.json#pairs/CYP3A4/testosterone",
           "Ki_uM": 62.0
-        },
-        "midazolam": {
-          "source_node_id": "midazolam",
-          "Km_uM": 3,
-          "Vmax_relative": 1.3,
-          "relative_priority": 1,
-          "product": "1_hydroxymidazolam",
-          "product_carcinogenic": false,
-          "notes": "Clinical CYP3A4 activity probe; lowest Km",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP3A4/midazolam",
-          "Ki_uM": 2.7
-        },
-        "nifedipine": {
-          "source_node_id": "nifedipine",
-          "Km_uM": 10,
-          "Vmax_relative": 0.9,
-          "relative_priority": 2,
-          "product": "oxidized_nifedipine",
-          "product_carcinogenic": false,
-          "notes": "Dihydropyridine oxidation; CYP3A4 probe",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP3A4/nifedipine",
-          "Ki_uM": 28.0
-        },
-        "erythromycin": {
-          "source_node_id": "erythromycin",
-          "Km_uM": 45,
-          "Vmax_relative": 0.7,
-          "relative_priority": 3,
-          "product": "N_demethyl_erythromycin",
-          "product_carcinogenic": false,
-          "notes": "ERMBT probe; mechanism-based inactivator at high concentrations",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP3A4/erythromycin",
-          "Ki_uM": 17.0
-        },
-        "cyclosporine": {
-          "source_node_id": "cyclosporine",
-          "Km_uM": 1.7,
-          "Vmax_relative": 0.6,
-          "relative_priority": 1,
-          "product": "AM1_and_AM9",
-          "product_carcinogenic": false,
-          "notes": "Immunosuppressant; CYP3A4 metabolism saturates at clinical doses",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP3A4/cyclosporine",
-          "Ki_uM": 1.3
         },
         "1_nitropyrene": {
           "source_node_id": "1_nitropyrene",
@@ -1481,28 +1207,6 @@
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/GSTM1/BPDE"
         },
-        "trans_stilbene_oxide": {
-          "source_node_id": "trans_stilbene_oxide",
-          "Km_uM": 35,
-          "Vmax_relative": 0.8,
-          "relative_priority": 2,
-          "product": "stilbene_oxide_GSH",
-          "product_carcinogenic": false,
-          "notes": "GSTM1-preferential probe substrate",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/GSTM1/trans_stilbene_oxide"
-        },
-        "CDNB": {
-          "source_node_id": "CDNB",
-          "Km_uM": 500,
-          "Vmax_relative": 1.2,
-          "relative_priority": 3,
-          "product": "CDNB_GSH",
-          "product_carcinogenic": false,
-          "notes": "1-chloro-2,4-dinitrobenzene; generic GST activity probe",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/GSTM1/CDNB"
-        },
         "styrene_oxide": {
           "source_node_id": "styrene_oxide",
           "Km_uM": 40,
@@ -1581,18 +1285,6 @@
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/GSTP1/acrolein"
         },
-        "ethacrynic_acid": {
-          "source_node_id": "ethacrynic_acid",
-          "Km_uM": 6,
-          "Vmax_relative": 0.8,
-          "relative_priority": 2,
-          "product": "ethacrynic_acid_SG",
-          "product_carcinogenic": false,
-          "notes": "GSTP1 competitive inhibitor/substrate; Ki=0.14 uM (Ploemen et al. 1990)",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/GSTP1/ethacrynic_acid",
-          "Ki_uM": 0.14
-        },
         "chlorambucil": {
           "source_node_id": "Chlorambucil_aziridinium",
           "Km_uM": 80,
@@ -1610,17 +1302,6 @@
       "_description": "N-acetyltransferase 1; polymorphic (*10, *11); extrahepatic aromatic amine acetylation.",
       "target_node_id": "NAT1",
       "substrates": {
-        "p_aminobenzoic_acid": {
-          "source_node_id": "p_aminobenzoic_acid",
-          "Km_uM": 50,
-          "Vmax_relative": 1.0,
-          "relative_priority": 1,
-          "product": "N_acetyl_PABA",
-          "product_carcinogenic": false,
-          "notes": "Canonical NAT1 probe substrate",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/NAT1/p_aminobenzoic_acid"
-        },
         "4_aminobiphenyl": {
           "source_node_id": "4ABP",
           "Km_uM": 30,
@@ -1637,30 +1318,7 @@
     "NAT2": {
       "_description": "N-acetyltransferase 2; fast/slow acetylator phenotype; hepatic.",
       "target_node_id": "NAT2",
-      "substrates": {
-        "isoniazid": {
-          "source_node_id": "isoniazid",
-          "Km_uM": 40,
-          "Vmax_relative": 1.0,
-          "relative_priority": 1,
-          "product": "N_acetyl_isoniazid",
-          "product_carcinogenic": false,
-          "notes": "Canonical NAT2 probe substrate; isoniazid-induced hepatotoxicity linked to slow acetylators",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/NAT2/isoniazid"
-        },
-        "sulfamethazine": {
-          "source_node_id": "sulfamethazine",
-          "Km_uM": 120,
-          "Vmax_relative": 0.8,
-          "relative_priority": 1,
-          "product": "N_acetyl_sulfamethazine",
-          "product_carcinogenic": false,
-          "notes": "NAT2 phenotyping probe; historic ratio for acetylator status",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/NAT2/sulfamethazine"
-        }
-      }
+      "substrates": {}
     },
     "SULT1A1": {
       "_description": "Sulfotransferase 1A1; hepatic activation of N-OH aromatic amines/HCAs via sulfation.",
@@ -1682,19 +1340,7 @@
     "UGT1A1": {
       "_description": "UDP-glucuronosyltransferase 1A1; hepatic bilirubin and xenobiotic glucuronidation.",
       "target_node_id": "UGT1A1",
-      "substrates": {
-        "bilirubin": {
-          "source_node_id": "bilirubin",
-          "Km_uM": 4,
-          "Vmax_relative": 1.0,
-          "relative_priority": 1,
-          "product": "bilirubin_glucuronide",
-          "product_carcinogenic": false,
-          "notes": "Endogenous UGT1A1 substrate; *28 polymorphism reduces activity (Gilbert syndrome)",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/UGT1A1/bilirubin"
-        }
-      }
+      "substrates": {}
     }
   },
   "gsh_depletion": {

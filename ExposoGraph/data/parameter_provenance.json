@@ -233,17 +233,6 @@
         "ki_reference": null,
         "notes": "HCA from cooked meat; Km ~12 uM"
       },
-      "caffeine": {
-        "source_node_id": "caffeine",
-        "km_source": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696",
-        "km_confidence": "high",
-        "vmax_source": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 80.0,
-        "ki_reference": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696 \u2014 Ki=0.08 mM vs phenacetin N-deethylation",
-        "notes": "Used as CYP1A2 phenotyping probe"
-      },
       "BaP": {
         "source_node_id": "BaP",
         "km_source": "PMID:7703357; DOI:10.1021/TX00043A018",
@@ -299,17 +288,6 @@
         "ki_reference": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696 \u2014 self-inhibition Ki equivalent to Km for N-deethylation",
         "notes": "Historic CYP1A2 probe; withdrawn clinically"
       },
-      "theophylline": {
-        "source_node_id": "theophylline",
-        "km_source": "PMID:8786569; DOI:10.1016/S0022-3565(25)12414-2",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8786569; DOI:10.1016/S0022-3565(25)12414-2",
-        "vmax_confidence": "medium",
-        "ki_status": "curated",
-        "ki_value_uM": 250.0,
-        "ki_reference": "PMID:8786569; DOI:10.1016/S0022-3565(25)12414-2 \u2014 human liver microsome inhibition study for theophylline metabolism",
-        "notes": "Competitive with caffeine at CYP1A2"
-      },
       "4_aminobiphenyl": {
         "source_node_id": "4ABP",
         "km_source": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696",
@@ -345,17 +323,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "CYP1A2 is primary HCA activator; CYP1A1 secondary"
-      },
-      "7_ethoxyresorufin": {
-        "source_node_id": "7_ethoxyresorufin",
-        "km_source": "PMID:16719376; DOI:10.1385/1-59259-998-2:85",
-        "km_confidence": "high",
-        "vmax_source": "PMID:16719376; DOI:10.1385/1-59259-998-2:85",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "EROD probe substrate used for comparative analysis of cDNA-expressed human CYP1A1, CYP1A2, and CYP1B1."
       },
       "estradiol_2_OH": {
         "source_node_id": "E2",
@@ -413,54 +380,9 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "Potential CYP1B1 contribution to 4-aminobiphenyl activation in extrahepatic tissues; direct purified-enzyme kinetic constants are not validated here."
-      },
-      "resveratrol": {
-        "source_node_id": "resveratrol",
-        "km_source": "PMID:11714871; DOI:10.1016/S0022-3565(24)29205-3",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:11714871; DOI:10.1016/S0022-3565(24)29205-3",
-        "vmax_confidence": "low",
-        "ki_status": "curated",
-        "ki_value_uM": 50.0,
-        "ki_reference": "PMID:11714871; DOI:10.1016/S0022-3565(24)29205-3 \u2014 CYP1B1 inhibition reported within a broader human CYP1 enzyme comparison",
-        "notes": "Dietary chemopreventive candidate; CYP1B1 inhibition is supported, but the mechanistic emphasis in the source paper is stronger for CYP1A2 than for CYP1B1."
-      }
-    },
+      }    },
 
     "CYP2A6": {
-      "nicotine": {
-        "source_node_id": "nicotine",
-        "km_source": "PMID:9316878; DOI:10.1016/S0022-3565(24)36947-2",
-        "km_confidence": "high",
-        "vmax_source": "PMID:9316878; DOI:10.1016/S0022-3565(24)36947-2",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 86.0,
-        "ki_reference": "PMID:9316878; DOI:10.1016/S0022-3565(24)36947-2 \u2014 Ki for nicotine C-oxidation competitive with coumarin",
-        "notes": "Primary nicotine clearance pathway"
-      },
-      "cotinine": {
-        "source_node_id": "cotinine",
-        "km_source": "PMID:8627511; DOI:10.1016/S0022-3565(25)12887-5",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8627511; DOI:10.1016/S0022-3565(25)12887-5",
-        "vmax_confidence": "medium",
-        "ki_status": "curated",
-        "ki_value_uM": 170.0,
-        "ki_reference": "PMID:8627511; DOI:10.1016/S0022-3565(25)12887-5 \u2014 Ki for cotinine trans-3\u2032-hydroxylation",
-        "notes": "Urinary 3-hydroxycotinine/cotinine ratio is CYP2A6 activity biomarker"
-      },
-      "coumarin": {
-        "source_node_id": "coumarin",
-        "km_source": "PMID:10781881; DOI:10.1016/S0300-483X(99)00200-0",
-        "km_confidence": "high",
-        "vmax_source": "PMID:10781881; DOI:10.1016/S0300-483X(99)00200-0",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 0.5,
-        "ki_reference": "PMID:10781881; DOI:10.1016/S0300-483X(99)00200-0 \u2014 Ki equivalent to Km for coumarin 7-hydroxylation",
-        "notes": "Canonical CYP2A6 phenotyping probe"
-      },
       "NNK": {
         "source_node_id": "NNK",
         "km_source": "PMID:8806763; DOI:10.1006/ABBI.1996.0373",
@@ -529,19 +451,7 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "Pulmonary NNAL activation back to NNK-equivalent reactive species"
-      },
-      "methoxsalen": {
-        "source_node_id": "methoxsalen",
-        "km_source": "no_direct_reference_available; same-subfamily inhibitor proxy anchored to PMID:9665710; DOI:10.1021/BI980003C",
-        "km_confidence": "medium",
-        "vmax_source": "no_direct_reference_available; same-subfamily inhibitor proxy anchored to PMID:9665710; DOI:10.1021/BI980003C",
-        "vmax_confidence": "medium",
-        "ki_status": "curated",
-        "ki_value_uM": 0.08,
-        "ki_reference": "PMID:9665710; DOI:10.1021/BI980003C",
-        "notes": "Potent clinical CYP2A enzyme inhibitor. The cited experiment was performed with CYP2A6 rather than CYP2A13, so this entry is retained only as a same-subfamily inhibitor proxy."
-      }
-    },
+      }    },
 
     "CYP2B6": {
       "cyclophosphamide": {
@@ -554,28 +464,6 @@
         "ki_value_uM": 65.0,
         "ki_reference": "PMID:10348794; DOI:10.1016/S0090-9556(24)15302-0 \u2014 cyclophosphamide activation profile in cDNA-expressed human P450s and liver microsomes",
         "notes": "Bioactivation of oxazaphosphorine prodrug"
-      },
-      "bupropion": {
-        "source_node_id": "bupropion",
-        "km_source": "PMID:10997944; DOI:10.1016/S0026-895X(24)12054-8",
-        "km_confidence": "high",
-        "vmax_source": "PMID:10997944; DOI:10.1016/S0026-895X(24)12054-8",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Clinical CYP2B6 probe"
-      },
-      "nicotine": {
-        "source_node_id": "nicotine",
-        "km_source": "PMID:10350185; DOI:10.1007/S002040050588",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:10350185; DOI:10.1007/S002040050588",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Minor nicotine N-demethylation pathway"
       },
       "NNK": {
         "source_node_id": "NNK",
@@ -591,39 +479,6 @@
     },
 
     "CYP2C9": {
-      "tolbutamide": {
-        "source_node_id": "tolbutamide",
-        "km_source": "PMID:9578596; DOI:10.1006/ABBI.1998.0615",
-        "km_confidence": "high",
-        "vmax_source": "PMID:9578596; DOI:10.1006/ABBI.1998.0615",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Canonical CYP2C9 probe; genotype drives dose requirements"
-      },
-      "S_warfarin": {
-        "source_node_id": "S_warfarin",
-        "km_source": "PMID:1581537; DOI:10.1021/TX00025A009",
-        "km_confidence": "high",
-        "vmax_source": "PMID:1581537; DOI:10.1021/TX00025A009",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "*2/*3 variants markedly reduce clearance"
-      },
-      "diclofenac": {
-        "source_node_id": "diclofenac",
-        "km_source": "PMID:8417277; DOI:10.1016/0024-3205(93)90285-B",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8417277; DOI:10.1016/0024-3205(93)90285-B",
-        "vmax_confidence": "medium",
-        "ki_status": "curated",
-        "ki_value_uM": 5.0,
-        "ki_reference": "PMID:8417277; DOI:10.1016/0024-3205(93)90285-B \u2014 Ki for diclofenac 4\u2032-hydroxylation",
-        "notes": "Forms reactive acyl-glucuronide downstream"
-      },
       "NNK": {
         "source_node_id": "NNK",
         "km_source": "no_direct_reference_available; proxy anchored to PMID:11774366; DOI:10.1002/EM.10036",
@@ -649,39 +504,6 @@
     },
 
     "CYP2C19": {
-      "S_mephenytoin": {
-        "source_node_id": "S_mephenytoin",
-        "km_source": "PMID:8110777; DOI:10.1021/BI00173A017",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8110777; DOI:10.1021/BI00173A017",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 35.0,
-        "ki_reference": "PMID:8110777; DOI:10.1021/BI00173A017 \u2014 Ki for S-mephenytoin 4\u2032-hydroxylation self-inhibition",
-        "notes": "Defines extensive/poor metabolizer phenotype"
-      },
-      "omeprazole": {
-        "source_node_id": "omeprazole",
-        "km_source": "PMID:9578596; DOI:10.1006/ABBI.1998.0615",
-        "km_confidence": "high",
-        "vmax_source": "PMID:9578596; DOI:10.1006/ABBI.1998.0615",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "PPI plasma exposure ties directly to CYP2C19 genotype"
-      },
-      "nicotine": {
-        "source_node_id": "nicotine",
-        "km_source": "PMID:10350185; DOI:10.1007/S002040050588",
-        "km_confidence": "low",
-        "vmax_source": "PMID:10350185; DOI:10.1007/S002040050588",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Minor nicotine N-demethylation route"
-      },
       "NNK": {
         "source_node_id": "NNK",
         "km_source": "no_direct_reference_available; proxy anchored to PMID:11774366; DOI:10.1002/EM.10036",
@@ -696,39 +518,6 @@
     },
 
     "CYP2D6": {
-      "dextromethorphan": {
-        "source_node_id": "dextromethorphan",
-        "km_source": "PMID:8452558; DOI:10.1016/0006-2952(93)90166-T",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8452558; DOI:10.1016/0006-2952(93)90166-T",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 1.0,
-        "ki_reference": "PMID:8452558; DOI:10.1016/0006-2952(93)90166-T \u2014 Ki for dextromethorphan O-demethylation",
-        "notes": "Primary CYP2D6 phenotyping probe"
-      },
-      "debrisoquine": {
-        "source_node_id": "debrisoquine",
-        "km_source": "PMID:6594694; DOI:10.1073/PNAS.81.23.7348",
-        "km_confidence": "high",
-        "vmax_source": "PMID:6594694; DOI:10.1073/PNAS.81.23.7348",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Classical CYP2D6 metabolic ratio"
-      },
-      "bufuralol": {
-        "source_node_id": "bufuralol",
-        "km_source": "PMID:3689440; DOI:10.1016/0006-2952(87)90573-9",
-        "km_confidence": "high",
-        "vmax_source": "PMID:3689440; DOI:10.1016/0006-2952(87)90573-9",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Alternative CYP2D6 probe"
-      },
       "NNK": {
         "source_node_id": "NNK",
         "km_source": "PMID:2070484; DOI:10.1093/CARCIN/12.7.1197",
@@ -775,50 +564,6 @@
         "ki_value_uM": 62.0,
         "ki_reference": "PMID:10594474; DOI:10.1046/J.1365-2125.1999.00073.X \u2014 Ki for testosterone 6\u03b2-hydroxylation competitive",
         "notes": "Endogenous CYP3A4 probe; genotype-independent reference"
-      },
-      "midazolam": {
-        "source_node_id": "midazolam",
-        "km_source": "PMID:10681383; DOI:10.1016/S0090-9556(24)15374-3",
-        "km_confidence": "high",
-        "vmax_source": "PMID:10681383; DOI:10.1016/S0090-9556(24)15374-3",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 2.7,
-        "ki_reference": "PMID:10681383; DOI:10.1016/S0090-9556(24)15374-3 \u2014 substrate-dependent CYP3A4 interaction profile including midazolam",
-        "notes": "Clinical reference CYP3A4 activity probe"
-      },
-      "nifedipine": {
-        "source_node_id": "nifedipine",
-        "km_source": "PMID:3514607; DOI:10.1016/S0021-9258(19)89213-X",
-        "km_confidence": "high",
-        "vmax_source": "PMID:3514607; DOI:10.1016/S0021-9258(19)89213-X",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 28.0,
-        "ki_reference": "PMID:3514607; DOI:10.1016/S0021-9258(19)89213-X \u2014 nifedipine oxidation by human liver microsomal P450 forms",
-        "notes": "Dihydropyridine calcium-channel blocker"
-      },
-      "erythromycin": {
-        "source_node_id": "erythromycin",
-        "km_source": "PMID:9566442; DOI:10.1016/S1056-8719(97)00103-2",
-        "km_confidence": "high",
-        "vmax_source": "PMID:9566442; DOI:10.1016/S1056-8719(97)00103-2",
-        "vmax_confidence": "medium",
-        "ki_status": "curated",
-        "ki_value_uM": 17.0,
-        "ki_reference": "PMID:9566442; DOI:10.1016/S1056-8719(97)00103-2 \u2014 erythromycin-based in vitro CYP3A4 activity assay",
-        "notes": "Clinical CYP3A4 inducer and probe"
-      },
-      "cyclosporine": {
-        "source_node_id": "cyclosporine",
-        "km_source": "PMID:3378384; DOI:10.1038/CLPT.1988.87",
-        "km_confidence": "high",
-        "vmax_source": "PMID:3378384; DOI:10.1038/CLPT.1988.87",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 1.3,
-        "ki_reference": "PMID:3378384; DOI:10.1038/CLPT.1988.87 \u2014 Ki for cyclosporine metabolism",
-        "notes": "Immunosuppressant; saturates CYP3A4 at clinical doses"
       },
       "1_nitropyrene": {
         "source_node_id": "1_nitropyrene",
@@ -914,28 +659,6 @@
         "ki_reference": null,
         "notes": "Primary PAH detoxification; GSTM1-null is major cancer risk factor"
       },
-      "trans_stilbene_oxide": {
-        "source_node_id": "trans_stilbene_oxide",
-        "km_source": "PMID:4017189; DOI:10.1093/CARCIN/6.8.1211",
-        "km_confidence": "high",
-        "vmax_source": "PMID:4017189; DOI:10.1093/CARCIN/6.8.1211",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "GSTM1-preferential probe substrate"
-      },
-      "CDNB": {
-        "source_node_id": "CDNB",
-        "km_source": "PMID:4436300",
-        "km_confidence": "high",
-        "vmax_source": "PMID:4436300",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Generic GST activity probe"
-      },
       "styrene_oxide": {
         "source_node_id": "styrene_oxide",
         "km_source": "PMID:3692493; DOI:10.1177/096032718700600606",
@@ -1008,17 +731,6 @@
         "ki_reference": null,
         "notes": "Cigarette-smoke aldehyde conjugation"
       },
-      "ethacrynic_acid": {
-        "source_node_id": "ethacrynic_acid",
-        "km_source": "PMID:2222516; DOI:10.1016/0006-2952(90)90465-W",
-        "km_confidence": "high",
-        "vmax_source": "PMID:2222516; DOI:10.1016/0006-2952(90)90465-W",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 0.14,
-        "ki_reference": "PMID:2222516; DOI:10.1016/0006-2952(90)90465-W \u2014 Ki=0.14 uM for ethacrynic acid competitive inhibition of GSTP1",
-        "notes": "Dual substrate/inhibitor; potent GSTP1 modulator"
-      },
       "chlorambucil": {
         "source_node_id": "Chlorambucil_aziridinium",
         "km_source": "DOI:10.3727/095535490820874263",
@@ -1033,17 +745,6 @@
     },
 
     "NAT1": {
-      "p_aminobenzoic_acid": {
-        "source_node_id": "p_aminobenzoic_acid",
-        "km_source": "PMID:8220441; DOI:10.1097/00008571-199308000-00006",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8220441; DOI:10.1097/00008571-199308000-00006",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Canonical NAT1 probe substrate"
-      },
       "4_aminobiphenyl": {
         "source_node_id": "4ABP",
         "km_source": "PMID:7585581",
@@ -1058,28 +759,6 @@
     },
 
     "NAT2": {
-      "isoniazid": {
-        "source_node_id": "isoniazid",
-        "km_source": "PMID:7669073; DOI:10.1016/0006-2952(95)00182-Y",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:7669073; DOI:10.1016/0006-2952(95)00182-Y",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Canonical NAT2 probe; recombinant human NAT2 allotype kinetics support substrate assignment, while slow-acetylator status remains the key clinical interpretation."
-      },
-      "sulfamethazine": {
-        "source_node_id": "sulfamethazine",
-        "km_source": "PMID:1996083; DOI:10.1016/S0026-895X(25)10988-7",
-        "km_confidence": "high",
-        "vmax_source": "PMID:1996083; DOI:10.1016/S0026-895X(25)10988-7",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Classical NAT2 phenotyping probe"
-      }
     },
 
     "SULT1A1": {
@@ -1097,17 +776,6 @@
     },
 
     "UGT1A1": {
-      "bilirubin": {
-        "source_node_id": "bilirubin",
-        "km_source": "PMID:8027054; DOI:10.1016/S0021-9258(17)32403-1",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8027054; DOI:10.1016/S0021-9258(17)32403-1",
-        "vmax_confidence": "high",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "UGT1A1*28 polymorphism reduces activity; Gilbert syndrome"
-      }
     }
   }
 }

@@ -5496,15 +5496,6 @@
       "provenance": []
     },
     {
-      "id": "7_ethoxyresorufin",
-      "label": "7-Ethoxyresorufin",
-      "type": "Substrate",
-      "detail": "Synthetic resorufin ether widely used as a laboratory probe substrate for CYP1 O-dealkylase activity (EROD assay).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "AalphaC",
       "label": "AαC",
       "type": "Carcinogen",
@@ -5528,15 +5519,6 @@
           "url": "https://monographs.iarc.who.int/list-of-classifications"
         }
       ]
-    },
-    {
-      "id": "CDNB",
-      "label": "CDNB",
-      "type": "Substrate",
-      "detail": "1-Chloro-2,4-dinitrobenzene; a synthetic electrophile used as a generic laboratory substrate for glutathione S-transferase activity assays.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "IQ",
@@ -5586,64 +5568,10 @@
       ]
     },
     {
-      "id": "S_mephenytoin",
-      "label": "S-Mephenytoin",
-      "type": "Substrate",
-      "detail": "Anticonvulsant drug enantiomer used clinically to phenotype CYP2C19 activity.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "S_warfarin",
-      "label": "S-Warfarin",
-      "type": "Substrate",
-      "detail": "Anticoagulant drug enantiomer whose clearance is highly CYP2C9-genotype dependent.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "acetaminophen",
       "label": "Acetaminophen",
       "type": "Substrate",
       "detail": "Widely used analgesic/antipyretic drug; forms the reactive metabolite NAPQI at high doses.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "bilirubin",
-      "label": "Bilirubin",
-      "type": "Substrate",
-      "detail": "Endogenous heme breakdown product cleared primarily by hepatic glucuronidation.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "bufuralol",
-      "label": "Bufuralol",
-      "type": "Substrate",
-      "detail": "Beta-adrenergic blocking drug used as an alternative clinical probe for CYP2D6 activity.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "bupropion",
-      "label": "Bupropion",
-      "type": "Substrate",
-      "detail": "Antidepressant/smoking-cessation drug used clinically as a selective CYP2B6 probe substrate.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "caffeine",
-      "label": "Caffeine",
-      "type": "Substrate",
-      "detail": "Widely consumed methylxanthine stimulant; a standard clinical phenotyping probe for CYP1A2 activity.",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -5672,96 +5600,6 @@
           "url": "https://monographs.iarc.who.int/list-of-classifications"
         }
       ]
-    },
-    {
-      "id": "cotinine",
-      "label": "Cotinine",
-      "type": "Substrate",
-      "detail": "Primary proximate metabolite of nicotine; the standard biomarker of tobacco/nicotine exposure.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "coumarin",
-      "label": "Coumarin",
-      "type": "Substrate",
-      "detail": "Naturally occurring benzopyrone compound; the canonical clinical phenotyping probe for CYP2A6 activity.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "cyclosporine",
-      "label": "Cyclosporine",
-      "type": "Substrate",
-      "detail": "Calcineurin-inhibitor immunosuppressant drug with saturable CYP3A4-mediated clearance.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "debrisoquine",
-      "label": "Debrisoquine",
-      "type": "Substrate",
-      "detail": "Antihypertensive drug whose metabolism defined the original CYP2D6 (debrisoquine hydroxylase) polymorphism.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "dextromethorphan",
-      "label": "Dextromethorphan",
-      "type": "Substrate",
-      "detail": "Over-the-counter antitussive drug used as a standard clinical CYP2D6 phenotyping probe.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "diclofenac",
-      "label": "Diclofenac",
-      "type": "Substrate",
-      "detail": "Nonsteroidal anti-inflammatory drug metabolized by CYP2C9 to a reactive acyl-glucuronide.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "erythromycin",
-      "label": "Erythromycin",
-      "type": "Substrate",
-      "detail": "Macrolide antibiotic used clinically as a CYP3A4 activity probe (erythromycin breath test).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "ethacrynic_acid",
-      "label": "Ethacrynic acid",
-      "type": "Substrate",
-      "detail": "Loop diuretic drug that also acts as a glutathione S-transferase substrate/inhibitor.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "isoniazid",
-      "label": "Isoniazid",
-      "type": "Substrate",
-      "detail": "First-line antituberculosis drug and the canonical clinical probe for NAT2 acetylator phenotyping.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "methoxsalen",
-      "label": "Methoxsalen",
-      "type": "Substrate",
-      "detail": "Furocoumarin (psoralen) phototherapy agent and potent mechanism-based CYP2A inhibitor.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "methyl_chloride",
@@ -5798,51 +5636,6 @@
       ]
     },
     {
-      "id": "midazolam",
-      "label": "Midazolam",
-      "type": "Substrate",
-      "detail": "Benzodiazepine sedative widely used as the reference clinical CYP3A4 activity probe.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "nicotine",
-      "label": "Nicotine",
-      "type": "Substrate",
-      "detail": "Primary psychoactive alkaloid of tobacco, metabolized through several minor CYP-mediated pathways.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "nifedipine",
-      "label": "Nifedipine",
-      "type": "Substrate",
-      "detail": "Dihydropyridine calcium-channel blocker with well-characterized CYP3A4-mediated oxidation.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "omeprazole",
-      "label": "Omeprazole",
-      "type": "Substrate",
-      "detail": "Proton-pump inhibitor drug with clinically significant CYP2C19-dependent metabolism.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "p_aminobenzoic_acid",
-      "label": "p-Aminobenzoic acid",
-      "type": "Substrate",
-      "detail": "Aromatic amine compound used as the canonical clinical probe substrate for NAT1 acetylation activity.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "p_nitrophenol",
       "label": "p-Nitrophenol",
       "type": "Substrate",
@@ -5873,15 +5666,6 @@
           "url": "https://monographs.iarc.who.int/list-of-classifications"
         }
       ]
-    },
-    {
-      "id": "resveratrol",
-      "label": "Resveratrol",
-      "type": "Substrate",
-      "detail": "Dietary stilbene polyphenol found in grapes and red wine with CYP1B1-inhibitory activity.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "sterigmatocystin",
@@ -5953,42 +5737,6 @@
           "url": "https://monographs.iarc.who.int/list-of-classifications"
         }
       ]
-    },
-    {
-      "id": "sulfamethazine",
-      "label": "Sulfamethazine",
-      "type": "Substrate",
-      "detail": "Sulfonamide antibiotic historically used to define the NAT2 acetylator phenotype ratio test.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "theophylline",
-      "label": "Theophylline",
-      "type": "Substrate",
-      "detail": "Methylxanthine bronchodilator drug metabolized in part by CYP1A2.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "tolbutamide",
-      "label": "Tolbutamide",
-      "type": "Substrate",
-      "detail": "First-generation sulfonylurea antidiabetic drug and the canonical clinical CYP2C9 probe substrate.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "trans_stilbene_oxide",
-      "label": "trans-Stilbene oxide",
-      "type": "Substrate",
-      "detail": "Synthetic epoxide compound used as a laboratory probe substrate preferentially conjugated by GSTM1.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "PhIP_OAc",
@@ -12790,16 +12538,6 @@
       ]
     },
     {
-      "source": "caffeine",
-      "target": "CYP1A2",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP1A2 metabolism of Caffeine",
-      "carcinogen": "caffeine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "BaP",
       "target": "CYP1A2",
       "type": "SUBSTRATE_OF",
@@ -12850,16 +12588,6 @@
       ]
     },
     {
-      "source": "theophylline",
-      "target": "CYP1A2",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP1A2 metabolism of Theophylline",
-      "carcinogen": "theophylline",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "PhIP",
       "target": "CYP1A1",
       "type": "SUBSTRATE_OF",
@@ -12879,16 +12607,6 @@
       "evidence": "PhIP is a metabolic substrate of CYP1A1."
     },
     {
-      "source": "7_ethoxyresorufin",
-      "target": "CYP1A1",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP1A1 metabolism of 7-Ethoxyresorufin",
-      "carcinogen": "7_ethoxyresorufin",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "4ABP",
       "target": "CYP1B1",
       "type": "SUBSTRATE_OF",
@@ -12897,46 +12615,6 @@
       "match_status": "unmatched",
       "provenance": [],
       "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP1B1."
-    },
-    {
-      "source": "resveratrol",
-      "target": "CYP1B1",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP1B1 metabolism of Resveratrol",
-      "carcinogen": "resveratrol",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "nicotine",
-      "target": "CYP2A6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2A6 metabolism of Nicotine",
-      "carcinogen": "nicotine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "cotinine",
-      "target": "CYP2A6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2A6 metabolism of Cotinine",
-      "carcinogen": "cotinine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "coumarin",
-      "target": "CYP2A6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2A6 metabolism of Coumarin",
-      "carcinogen": "coumarin",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "NDEA",
@@ -12993,36 +12671,6 @@
       ]
     },
     {
-      "source": "methoxsalen",
-      "target": "CYP2A13",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2A13 metabolism of Methoxsalen",
-      "carcinogen": "methoxsalen",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "bupropion",
-      "target": "CYP2B6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2B6 metabolism of Bupropion",
-      "carcinogen": "bupropion",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "nicotine",
-      "target": "CYP2B6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2B6 metabolism of Nicotine",
-      "carcinogen": "nicotine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "NNK",
       "target": "CYP2B6",
       "type": "SUBSTRATE_OF",
@@ -13031,36 +12679,6 @@
       "match_status": "unmatched",
       "provenance": [],
       "evidence": "NNK is a metabolic substrate of CYP2B6."
-    },
-    {
-      "source": "tolbutamide",
-      "target": "CYP2C9",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2C9 metabolism of Tolbutamide",
-      "carcinogen": "tolbutamide",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "S_warfarin",
-      "target": "CYP2C9",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2C9 metabolism of S-Warfarin",
-      "carcinogen": "S_warfarin",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "diclofenac",
-      "target": "CYP2C9",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2C9 metabolism of Diclofenac",
-      "carcinogen": "diclofenac",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "NNK",
@@ -13083,36 +12701,6 @@
       "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP2C9."
     },
     {
-      "source": "S_mephenytoin",
-      "target": "CYP2C19",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2C19 metabolism of S-Mephenytoin",
-      "carcinogen": "S_mephenytoin",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "omeprazole",
-      "target": "CYP2C19",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2C19 metabolism of Omeprazole",
-      "carcinogen": "omeprazole",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "nicotine",
-      "target": "CYP2C19",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2C19 metabolism of Nicotine",
-      "carcinogen": "nicotine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "NNK",
       "target": "CYP2C19",
       "type": "SUBSTRATE_OF",
@@ -13121,36 +12709,6 @@
       "match_status": "unmatched",
       "provenance": [],
       "evidence": "NNK is a metabolic substrate of CYP2C19."
-    },
-    {
-      "source": "dextromethorphan",
-      "target": "CYP2D6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2D6 metabolism of Dextromethorphan",
-      "carcinogen": "dextromethorphan",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "debrisoquine",
-      "target": "CYP2D6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2D6 metabolism of Debrisoquine",
-      "carcinogen": "debrisoquine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "bufuralol",
-      "target": "CYP2D6",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP2D6 metabolism of Bufuralol",
-      "carcinogen": "bufuralol",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "NNK",
@@ -13169,46 +12727,6 @@
       "label": "Sterigmatocystin is a substrate of CYP3A4",
       "carcinogen": "sterigmatocystin",
       "evidence": "CYP3A4 epoxidates sterigmatocystin. The chemical is the substrate, not the product.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "midazolam",
-      "target": "CYP3A4",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP3A4 metabolism of Midazolam",
-      "carcinogen": "midazolam",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "nifedipine",
-      "target": "CYP3A4",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP3A4 metabolism of Nifedipine",
-      "carcinogen": "nifedipine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "erythromycin",
-      "target": "CYP3A4",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP3A4 metabolism of Erythromycin",
-      "carcinogen": "erythromycin",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "cyclosporine",
-      "target": "CYP3A4",
-      "type": "DETOXIFIED_BY",
-      "label": "CYP3A4 metabolism of Cyclosporine",
-      "carcinogen": "cyclosporine",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -13286,26 +12804,6 @@
       ]
     },
     {
-      "source": "trans_stilbene_oxide",
-      "target": "GSTM1",
-      "type": "DETOXIFIED_BY",
-      "label": "GSTM1 glutathione conjugation of trans-Stilbene oxide",
-      "carcinogen": "trans_stilbene_oxide",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "CDNB",
-      "target": "GSTM1",
-      "type": "DETOXIFIED_BY",
-      "label": "GSTM1 glutathione conjugation of CDNB",
-      "carcinogen": "CDNB",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "styrene_oxide",
       "target": "GSTM1",
       "type": "DETOXIFIED_BY",
@@ -13362,56 +12860,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/11511186/"
         }
       ]
-    },
-    {
-      "source": "ethacrynic_acid",
-      "target": "GSTP1",
-      "type": "DETOXIFIED_BY",
-      "label": "GSTP1 glutathione conjugation of Ethacrynic acid",
-      "carcinogen": "ethacrynic_acid",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "p_aminobenzoic_acid",
-      "target": "NAT1",
-      "type": "DETOXIFIED_BY",
-      "label": "NAT1 N-acetylation of p-Aminobenzoic acid",
-      "carcinogen": "p_aminobenzoic_acid",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "isoniazid",
-      "target": "NAT2",
-      "type": "DETOXIFIED_BY",
-      "label": "NAT2 N-acetylation of Isoniazid",
-      "carcinogen": "isoniazid",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "sulfamethazine",
-      "target": "NAT2",
-      "type": "DETOXIFIED_BY",
-      "label": "NAT2 N-acetylation of Sulfamethazine",
-      "carcinogen": "sulfamethazine",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "bilirubin",
-      "target": "UGT1A1",
-      "type": "DETOXIFIED_BY",
-      "label": "UGT1A1 glucuronidation of Bilirubin",
-      "carcinogen": "bilirubin",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "CYP2E1",
