@@ -9930,66 +9930,6 @@
       "provenance": []
     },
     {
-      "source": "BPDE_dG",
-      "target": "MLH1",
-      "type": "REPAIRED_BY",
-      "label": "MMR",
-      "source_db": "Curated showcase",
-      "evidence": "MMR",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "MLH1->BPDE_dG",
-          "evidence": "MMR",
-          "citation": "MMR"
-        }
-      ]
-    },
-    {
-      "source": "PhIP_dG",
-      "target": "MLH1",
-      "type": "REPAIRED_BY",
-      "label": "MMR",
-      "source_db": "Curated showcase",
-      "evidence": "MMR",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "MLH1->PhIP_dG",
-          "evidence": "MMR",
-          "citation": "MMR"
-        }
-      ]
-    },
-    {
-      "source": "ABP_dG",
-      "target": "MLH1",
-      "type": "REPAIRED_BY",
-      "label": "MMR",
-      "source_db": "Curated showcase",
-      "evidence": "MMR",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "MLH1->ABP_dG",
-          "evidence": "MMR",
-          "citation": "MMR"
-        }
-      ]
-    },
-    {
       "source": "8_OHdG",
       "target": "MLH1",
       "type": "REPAIRED_BY",
@@ -10004,66 +9944,6 @@
         {
           "source_db": "Curated showcase",
           "record_id": "MLH1->8_OHdG",
-          "evidence": "MMR",
-          "citation": "MMR"
-        }
-      ]
-    },
-    {
-      "source": "BPDE_dG",
-      "target": "MSH2",
-      "type": "REPAIRED_BY",
-      "label": "MMR",
-      "source_db": "Curated showcase",
-      "evidence": "MMR",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "MSH2->BPDE_dG",
-          "evidence": "MMR",
-          "citation": "MMR"
-        }
-      ]
-    },
-    {
-      "source": "PhIP_dG",
-      "target": "MSH2",
-      "type": "REPAIRED_BY",
-      "label": "MMR",
-      "source_db": "Curated showcase",
-      "evidence": "MMR",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "MSH2->PhIP_dG",
-          "evidence": "MMR",
-          "citation": "MMR"
-        }
-      ]
-    },
-    {
-      "source": "ABP_dG",
-      "target": "MSH2",
-      "type": "REPAIRED_BY",
-      "label": "MMR",
-      "source_db": "Curated showcase",
-      "evidence": "MMR",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "MSH2->ABP_dG",
           "evidence": "MMR",
           "citation": "MMR"
         }
