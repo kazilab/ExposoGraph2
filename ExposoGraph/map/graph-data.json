@@ -7545,18 +7545,6 @@
       "provenance": []
     },
     {
-      "source": "NNK_hydroxyl",
-      "target": "UGT2B7",
-      "type": "DETOXIFIED_BY",
-      "label": "glucuronidation",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "DETOXIFIED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
       "source": "E2_quinone",
       "target": "NQO1",
       "type": "DETOXIFIED_BY",
