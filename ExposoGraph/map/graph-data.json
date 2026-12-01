@@ -5972,6 +5972,31 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10385124/"
         }
       ]
+    },
+    {
+      "id": "MPG",
+      "label": "MPG",
+      "type": "Enzyme",
+      "detail": "N-methylpurine DNA glycosylase, also called alkyladenine DNA glycosylase. Excises 1,N6-ethenoadenine in base-excision repair (PMID:10626225).",
+      "group": "DNA Repair (BER)",
+      "role": "Repair",
+      "source_db": "NCBI Gene",
+      "evidence": "Human 3-methyladenine DNA glycosylase; NCBI Gene 4350.",
+      "tier": 2,
+      "origin": "seeded",
+      "match_status": "canonical",
+      "canonical_id": "MPG",
+      "canonical_label": "MPG",
+      "canonical_namespace": "ncbi_gene",
+      "provenance": [
+        {
+          "source_db": "NCBI Gene",
+          "record_id": "4350",
+          "evidence": "Human N-methylpurine DNA glycosylase, also called alkyladenine DNA glycosylase.",
+          "citation": "NCBI Gene record for MPG (Homo sapiens)",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/4350"
+        }
+      ]
     }
   ],
   "edges": [
@@ -7687,24 +7712,6 @@
       "provenance": [
         {
           "evidence": "ScienceDirect 2016"
-        }
-      ]
-    },
-    {
-      "source": "etheno_dA",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "carcinogen": "VinylChloride",
-      "evidence": "1,N6-Etheno-deoxyadenosine formed from chloroethylene oxide is excised by human alkyladenine DNA glycosylase in base-excision repair (PMID:10626225).",
-      "origin": "seeded",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "10626225",
-          "pmid": "10626225",
-          "evidence": "1,N6-Etheno-deoxyadenosine formed from chloroethylene oxide is excised by human alkyladenine DNA glycosylase in base-excision repair (PMID:10626225).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
     },
@@ -13522,6 +13529,25 @@
           "pmid": "21764772",
           "evidence": "C8-dG-PhIP in a fully paired duplex is an excellent substrate of nucleotide excision repair in human HeLa cell extracts. Recognition is attributed to insertion of the XPC beta-hairpin.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/21764772/"
+        }
+      ]
+    },
+    {
+      "source": "etheno_dA",
+      "target": "MPG",
+      "type": "REPAIRED_BY",
+      "label": "Base-excision repair",
+      "carcinogen": "VinylChloride",
+      "evidence": "Human 3-methyladenine DNA glycosylase excises 1,N6-ethenoadenine (PMID:10626225).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10626225",
+          "pmid": "10626225",
+          "evidence": "Human 3-methyladenine DNA glycosylase excises 1,N6-ethenoadenine.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
     }

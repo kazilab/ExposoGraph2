@@ -235,12 +235,11 @@
           }
         },
         "repair": {
-          "ERCC2": {
+          "MPG": {
             "sources": [
-              "example_graphs.py:EthenoG",
-              "reference_data.py:ERCC2"
+              "PMID:10626225"
             ],
-            "parameter_basis": "1,N6-Etheno-deoxyadenosine formed from chloroethylene oxide is excised by human alkyladenine DNA glycosylase in base-excision repair (PMID:10626225).",
+            "parameter_basis": "Human 3-methyladenine DNA glycosylase excises 1,N6-ethenoadenine (PMID:10626225).",
             "confidence": "estimated"
           }
         }
