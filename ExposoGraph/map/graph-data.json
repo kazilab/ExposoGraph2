@@ -13439,6 +13439,25 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/21550982/"
         }
       ]
+    },
+    {
+      "source": "MMA_III",
+      "target": "PARP1",
+      "type": "INHIBITS",
+      "label": "Zinc-finger binding",
+      "carcinogen": "ArsenicInorganic",
+      "evidence": "MMA(III) binds a synthetic PARP-1 zinc-finger peptide and displaces zinc. In UROtsa cells continuously exposed to 50 nM MMA(III), PARP-1 activity does not rise despite increased DNA single-strand breaks (PMID:21925530).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "21925530",
+          "pmid": "21925530",
+          "evidence": "MMA(III) binds a PARP-1 zinc-finger peptide, displaces zinc, and is associated with failure of PARP-1 activity to rise in continuously exposed UROtsa cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21925530/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
