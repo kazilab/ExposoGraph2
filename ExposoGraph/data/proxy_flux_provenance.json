@@ -40,14 +40,6 @@
             "parameter_basis": "Protective acetylation scale chosen to oppose NAT1-mediated activation and reflect slow-acetylator risk enrichment.",
             "confidence": "estimated"
           },
-          "GSTM1": {
-            "sources": [
-              "reference_data.py:GSTM1",
-              "exposure_database.json:genotype_multipliers"
-            ],
-            "parameter_basis": "GSH-conjugation attenuation proxy for aromatic-amine electrophiles.",
-            "confidence": "estimated"
-          },
           "GSTP1": {
             "sources": [
               "reference_data.py:GSTP1"

@@ -7072,18 +7072,6 @@
       ]
     },
     {
-      "source": "NOH_4ABP",
-      "target": "GSTM1",
-      "type": "DETOXIFIED_BY",
-      "label": "GSH conjugation",
-      "carcinogen": "4ABP",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "DETOXIFIED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
       "source": "GSTM1",
       "target": "AFB1_GSH",
       "type": "PRODUCES",

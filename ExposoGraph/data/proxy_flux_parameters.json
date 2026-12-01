@@ -57,18 +57,6 @@
             "provenance_ref": "classes.group_aromatic_amines.pathways.detoxification.NAT2",
             "rate_law": "michaelis_menten"
           },
-          "GSTM1": {
-            "source_node_id": "NOH_4ABP",
-            "target_node_id": "GSTM1",
-            "gene": "GSTM1",
-            "vmax": 9.0,
-            "km": 0.02,
-            "confidence": "estimated",
-            "note": "GST conjugation proxy attenuating aromatic-amine electrophiles.",
-            "supported_tissues": ["bladder", "breast", "kidney", "liver"],
-            "provenance_ref": "classes.group_aromatic_amines.pathways.detoxification.GSTM1",
-            "rate_law": "michaelis_menten"
-          },
           "GSTP1": {
             "source_node_id": "NOH_4ABP",
             "target_node_id": "GSTP1",
@@ -76,7 +64,7 @@
             "vmax": 7.0,
             "km": 0.02,
             "confidence": "estimated",
-            "note": "Secondary GST proxy for bladder- and lung-relevant aromatic-amine handling. Affiliated with NOH_4ABP to GSTP1, parallel to the existing GSTM1 edge. Not a new measurement.",
+            "note": "Secondary GST proxy for bladder- and lung-relevant aromatic-amine handling.",
             "provenance_ref": "classes.group_aromatic_amines.pathways.detoxification.GSTP1",
             "rate_law": "michaelis_menten"
           }
