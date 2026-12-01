@@ -5947,7 +5947,7 @@
       "label": "POLH",
       "type": "Enzyme",
       "detail": "DNA polymerase eta; Y-family translesion synthesis polymerase that bypasses UV-induced cyclobutane pyrimidine (thymine) dimers error-free. Germline defects cause xeroderma pigmentosum variant (XP-V).",
-      "role": "Repair",
+      "role": "Translesion synthesis",
       "tier": 2,
       "source_db": "NCBI Gene; PubMed",
       "evidence": "XPV gene product; bypasses UV-induced thymine dimers (Masutani et al. 1999, PMID:10385124).",
