@@ -69,28 +69,27 @@
             ],
             "parameter_basis": "Primary catalytic burden term for catechol-estrogen formation.",
             "confidence": "estimated"
-          },
+          }        },
+        "detoxification": {
           "CYP1A1": {
             "sources": [
               "reference_data.py:CYP1A1"
             ],
-            "parameter_basis": "Secondary estrogen hydroxylation proxy.",
+            "parameter_basis": "Estradiol 2-hydroxylation to 2-hydroxyestradiol, a less genotoxic catechol than 4-hydroxyestradiol.",
             "confidence": "estimated"
           },
           "CYP1A2": {
             "sources": [
               "reference_data.py:CYP1A2"
             ],
-            "parameter_basis": "Minor hepatic estrogen hydroxylation proxy.",
+            "parameter_basis": "Hepatic estradiol 2-hydroxylation to 2-hydroxyestradiol.",
             "confidence": "estimated"
-          }
-        },
-        "detoxification": {
+          },
           "COMT": {
             "sources": [
               "reference_data.py:COMT"
             ],
-            "parameter_basis": "Primary catechol-estrogen detoxification term.",
+            "parameter_basis": "O-methylation of 4-hydroxyestradiol, the catechol that oxidizes to estradiol-3,4-quinone.",
             "confidence": "estimated"
           },
           "SULT1E1": {
@@ -104,7 +103,7 @@
             "sources": [
               "reference_data.py:UGT2B7"
             ],
-            "parameter_basis": "Glucuronidation attenuation term for estrogen metabolites.",
+            "parameter_basis": "UGT2B7 glucuronidation of 4-hydroxyestradiol.",
             "confidence": "estimated"
           },
           "GSTP1": {

@@ -13257,7 +13257,28 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
+    },
+    {
+      "source": "HydroxyE2",
+      "target": "UGT2B7",
+      "type": "DETOXIFIED_BY",
+      "label": "glucuronidation",
+      "carcinogen": "E2",
+      "evidence": "Expressed human UGT2B7 glucuronidates 4-hydroxyestrogenic catechols with higher efficiency than UGT1A1 or UGT1A3 (Cheng et al. 1998, PMID:9848110).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9848110",
+          "pmid": "9848110",
+          "evidence": "Expressed human UGT2B7 glucuronidates catechol estrogens, with higher efficiency toward 4-hydroxyestrogenic catechols than UGT1A1 or UGT1A3.",
+          "citation": "Cheng Z, Rios GR, King CD, Coffman BL, Green MD, Mojarrabi B, Mackenzie PI, Tephly TR. Glucuronidation of catechol estrogens by expressed human UDP-glucuronosyltransferases (UGTs) 1A1, 1A3, and 2B7. Toxicol Sci. 1998;45(1):52-57.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9848110/"
+        }
+      ]
     }
+
   ],
   "tissue_vocabulary": {
     "liver": "Liver",

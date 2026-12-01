@@ -106,7 +106,8 @@
             "note": "Primary catechol-estrogen activation proxy for 4-hydroxyestradiol formation.",
             "provenance_ref": "classes.group_estrogen.pathways.activation.CYP1B1",
             "rate_law": "michaelis_menten"
-          },
+          }        },
+        "detoxification": {
           "CYP1A1": {
             "source_node_id": "E2",
             "target_node_id": "CYP1A1",
@@ -114,8 +115,8 @@
             "vmax": 8.0,
             "km": 0.02,
             "confidence": "estimated",
-            "note": "Secondary estrogen bioactivation proxy.",
-            "provenance_ref": "classes.group_estrogen.pathways.activation.CYP1A1",
+            "note": "Estradiol 2-hydroxylation to 2-hydroxyestradiol, a less genotoxic catechol than 4-hydroxyestradiol.",
+            "provenance_ref": "classes.group_estrogen.pathways.detoxification.CYP1A1",
             "rate_law": "michaelis_menten"
           },
           "CYP1A2": {
@@ -125,20 +126,18 @@
             "vmax": 4.0,
             "km": 0.025,
             "confidence": "estimated",
-            "note": "Minor hepatic estrogen hydroxylation proxy.",
-            "provenance_ref": "classes.group_estrogen.pathways.activation.CYP1A2",
+            "note": "Hepatic estradiol 2-hydroxylation to 2-hydroxyestradiol.",
+            "provenance_ref": "classes.group_estrogen.pathways.detoxification.CYP1A2",
             "rate_law": "michaelis_menten"
-          }
-        },
-        "detoxification": {
+          },
           "COMT": {
-            "source_node_id": "2OHE2",
+            "source_node_id": "HydroxyE2",
             "target_node_id": "COMT",
             "gene": "COMT",
             "vmax": 16.0,
             "km": 0.01,
             "confidence": "estimated",
-            "note": "Catechol-estrogen O-methylation proxy limiting quinone formation.",
+            "note": "O-methylation of 4-hydroxyestradiol, the catechol that oxidizes to estradiol-3,4-quinone.",
             "supported_tissues": ["breast", "brain", "endometrium", "liver"],
             "provenance_ref": "classes.group_estrogen.pathways.detoxification.COMT",
             "rate_law": "michaelis_menten"
@@ -156,13 +155,13 @@
             "rate_law": "michaelis_menten"
           },
           "UGT2B7": {
-            "source_node_id": "2OHE2",
+            "source_node_id": "HydroxyE2",
             "target_node_id": "UGT2B7",
             "gene": "UGT2B7",
             "vmax": 10.0,
             "km": 0.02,
             "confidence": "estimated",
-            "note": "Glucuronidation proxy for estrogen-metabolite disposal.",
+            "note": "UGT2B7 glucuronidation of 4-hydroxyestradiol.",
             "supported_tissues": ["liver", "kidney", "gi_tract", "mammary"],
             "provenance_ref": "classes.group_estrogen.pathways.detoxification.UGT2B7",
             "rate_law": "michaelis_menten"
@@ -198,7 +197,7 @@
         "scenario_id": "group_estrogen_premenopausal_no_exogenous",
         "field": "estimated_tissue_conc_uM"
       },
-      "unit_note": "Semi-quantitative estrogen-quinone burden proxy using CYP1B1-centered activation and COMT/SULT1E1/UGT detoxification."
+      "unit_note": "Semi-quantitative estrogen-quinone burden using CYP1B1 4-hydroxylation, with 2-hydroxylation and COMT, SULT1E1, and UGT clearance."
     },
     "NDEA": {
       "class_kind": "single_carcinogen",
