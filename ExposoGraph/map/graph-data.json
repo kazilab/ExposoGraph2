@@ -8727,7 +8727,16 @@
       "match_status": "canonical",
       "canonical_predicate": "FORMS_ADDUCT",
       "canonical_namespace": "schema",
-      "provenance": []
+      "evidence": "Human H358 cells treated with benzo[a]pyrene diol-epoxide form (+)-anti-trans-B[a]PDE-dGuo as the major adduct (PMID:16557497).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16557497",
+          "pmid": "16557497",
+          "evidence": "Human H358 cells treated with benzo[a]pyrene diol-epoxide form (+)-anti-trans-B[a]PDE-dGuo as the major adduct (PMID:16557497).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16557497/"
+        }
+      ]
     },
     {
       "source": "BPDE",
@@ -8847,7 +8856,16 @@
       "match_status": "canonical",
       "canonical_predicate": "FORMS_ADDUCT",
       "canonical_namespace": "schema",
-      "provenance": []
+      "evidence": "Aflatoxin B1 exo-8,9-epoxide reacts with DNA at the guanine N7 atom (PMID:9675258).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9675258",
+          "pmid": "9675258",
+          "evidence": "Aflatoxin B1 exo-8,9-epoxide reacts with DNA at the guanine N7 atom (PMID:9675258).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9675258/"
+        }
+      ]
     },
     {
       "source": "AFB1_epoxide",
@@ -8917,7 +8935,16 @@
       "label": "depurinating adduct",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "Estradiol-3,4-quinone reacts with DNA to form the depurinating adducts 4-OHE2-1-N3Ade and 4-OHE2-1-N7Gua (PMID:16411670).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16411670",
+          "pmid": "16411670",
+          "evidence": "Estradiol-3,4-quinone reacts with DNA to form the depurinating adducts 4-OHE2-1-N3Ade and 4-OHE2-1-N7Gua (PMID:16411670).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16411670/"
+        }
+      ]
     },
     {
       "source": "E2_depurin",
@@ -9022,7 +9049,16 @@
       "label": "εdA formation",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "1,N6-Etheno-deoxyadenosine and 3,N4-etheno-deoxycytidine are formed in vitro by reaction of DNA with chloroethylene oxide (PMID:2783395).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "2783395",
+          "pmid": "2783395",
+          "evidence": "1,N6-Etheno-deoxyadenosine and 3,N4-etheno-deoxycytidine are formed in vitro by reaction of DNA with chloroethylene oxide (PMID:2783395).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2783395/"
+        }
+      ]
     },
     {
       "source": "Chloroethylene_oxide",
@@ -9031,7 +9067,16 @@
       "label": "εdC formation",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "1,N6-Etheno-deoxyadenosine and 3,N4-etheno-deoxycytidine are formed in vitro by reaction of DNA with chloroethylene oxide (PMID:2783395).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "2783395",
+          "pmid": "2783395",
+          "evidence": "1,N6-Etheno-deoxyadenosine and 3,N4-etheno-deoxycytidine are formed in vitro by reaction of DNA with chloroethylene oxide (PMID:2783395).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2783395/"
+        }
+      ]
     },
     {
       "source": "Chloroethylene_oxide",
@@ -10870,7 +10915,16 @@
       "match_status": "canonical",
       "canonical_predicate": "FORMS_ADDUCT",
       "canonical_namespace": "schema",
-      "provenance": []
+      "evidence": "Reductive activation of aristolochic acid I produces a cyclic nitrenium ion that forms 7-(deoxyadenosin-N6-yl)aristolactam I (PMID:16125300).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16125300",
+          "pmid": "16125300",
+          "evidence": "Reductive activation of aristolochic acid I produces a cyclic nitrenium ion that forms 7-(deoxyadenosin-N6-yl)aristolactam I (PMID:16125300).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16125300/"
+        }
+      ]
     },
     {
       "source": "AristolochicAcid",
