@@ -2131,16 +2131,6 @@
       ]
     },
     {
-      "id": "PhIP_NAc",
-      "label": "PhIP-N-acetyl",
-      "type": "Metabolite",
-      "detail": "N-acetylated PhIP; detoxified conjugate",
-      "reactivity": "Low",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "BPDE_GSH",
       "label": "BPDE-GSH conjugate",
       "type": "Metabolite",
@@ -7430,17 +7420,6 @@
           "citation": "PMID:11158715"
         }
       ]
-    },
-    {
-      "source": "NAT2",
-      "target": "PhIP_NAc",
-      "type": "PRODUCES",
-      "label": "N-acetylation",
-      "carcinogen": "PhIP",
-      "substrate_node_id": "PhIP",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "4ABP",
