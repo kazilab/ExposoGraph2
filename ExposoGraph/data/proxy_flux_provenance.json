@@ -21,7 +21,8 @@
             ],
             "parameter_basis": "Proxy Km aligned to local aromatic-amine/HCA CYP1A2 context; Vmax chosen as a comparative activation scale for 4-ABP N-hydroxylation.",
             "confidence": "estimated"
-          }        },
+          }
+        },
         "detoxification": {
           "NAT2": {
             "sources": [
@@ -69,7 +70,8 @@
             ],
             "parameter_basis": "Primary catalytic burden term for catechol-estrogen formation.",
             "confidence": "estimated"
-          }        },
+          }
+        },
         "detoxification": {
           "CYP1A1": {
             "sources": [
@@ -162,7 +164,8 @@
             "parameter_basis": "Direct-reversal repair share used as the main alkyl-adduct attenuation term.",
             "confidence": "estimated"
           }
-        }      }
+        }
+      }
     },
     "VinylChloride": {
       "pathways": {
@@ -264,7 +267,8 @@
             "parameter_basis": "Proxy absolute conjugation scale paired with bundled qualitative CLint label.",
             "confidence": "low"
           }
-        }      }
+        }
+      }
     },
     "group_dioxins": {
       "signal": {

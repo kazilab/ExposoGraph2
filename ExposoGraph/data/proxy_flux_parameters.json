@@ -30,7 +30,8 @@
             "note": "4-ABP N-hydroxylation proxy anchored to local CYP1A2 aromatic-amine/HCA context.",
             "provenance_ref": "classes.group_aromatic_amines.pathways.activation.CYP1A2",
             "rate_law": "michaelis_menten"
-          }        },
+          }
+        },
         "detoxification": {
           "NAT2": {
             "source_node_id": "4ABP",
@@ -106,7 +107,8 @@
             "note": "Primary catechol-estrogen activation proxy for 4-hydroxyestradiol formation.",
             "provenance_ref": "classes.group_estrogen.pathways.activation.CYP1B1",
             "rate_law": "michaelis_menten"
-          }        },
+          }
+        },
         "detoxification": {
           "CYP1A1": {
             "source_node_id": "E2",
@@ -257,7 +259,8 @@
             "supported_tissues": ["liver", "esophagus", "stomach", "colon", "kidney"],
             "provenance_ref": "classes.NDEA.pathways.repair.MGMT"
           }
-        }      },
+        }
+      },
       "exposure_default": {
         "source": "exposure_database",
         "scenario_id": "group_nitrosamines_dietary_general_population",
@@ -443,7 +446,8 @@
             "provenance_ref": "classes.group_chlorinated_solvents.pathways.activation.GSTT1",
             "rate_law": "michaelis_menten"
           }
-        }      },
+        }
+      },
       "exposure_default": {
         "source": "kinetic_parameters",
         "field": "TCE"

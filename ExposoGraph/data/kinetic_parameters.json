@@ -151,7 +151,8 @@
             "notes": "Vmax approximate (~5.0); lower efficiency than CYP1A1 in this scaling table. Numeric constants are CYP1B1 scaling proxies anchored to recombinant human CYP1B1 BaP metabolism literature.",
             "sources": ["PMID:9806168; DOI:10.1093/CARCIN/19.10.1847", "Chaudhary & Willett 2006 CYP1 probe kinetics"],
             "tissue_expression": ["lung", "prostate", "breast", "colon"]
-          }        },
+          }
+        },
         "detoxification": {
           "GSTM1": {
             "source_node_id": "BPDE",
