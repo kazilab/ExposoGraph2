@@ -10096,14 +10096,14 @@
     {
       "source": "PFOA",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via PPARα-independent ROS",
       "carcinogen": "PFOA",
       "source_db": "IARC Monographs Vol. 135",
       "evidence": "PFOA induces oxidative stress leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10213,14 +10213,14 @@
     {
       "source": "UVRadiation",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via UV-generated ROS",
       "carcinogen": "UVRadiation",
       "source_db": "IARC Monographs Vol. 100D",
       "evidence": "UVA generates ROS via photosensitization leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10384,14 +10384,14 @@
     {
       "source": "IonizingRadiation",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via radiolysis",
       "carcinogen": "IonizingRadiation",
       "source_db": "IARC Monographs Vol. 100D",
       "evidence": "Hydroxyl radicals from water radiolysis generate 8-oxo-dG; major oxidative lesion in irradiated cells",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10534,14 +10534,14 @@
     {
       "source": "Radon",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via alpha-induced ROS",
       "carcinogen": "Radon",
       "source_db": "IARC Monographs Vol. 100D",
       "evidence": "Alpha particle tracks generate ROS in bronchial epithelium leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10671,14 +10671,14 @@
     {
       "source": "PCB_non_dioxin",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via PCB metabolism",
       "carcinogen": "PCB_non_dioxin",
       "source_db": "Curated showcase",
       "evidence": "Non-dioxin-like PCB metabolism generates ROS leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10713,14 +10713,14 @@
     {
       "source": "DDT",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via DDT metabolism",
       "carcinogen": "DDT",
       "source_db": "Curated showcase",
       "evidence": "DDT metabolism generates ROS leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10734,14 +10734,14 @@
     {
       "source": "Chlordane",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via chlordane metabolism",
       "carcinogen": "Chlordane",
       "source_db": "Curated showcase",
       "evidence": "Chlordane metabolism generates ROS leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10755,14 +10755,14 @@
     {
       "source": "Heptachlor",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via heptachlor metabolism",
       "carcinogen": "Heptachlor",
       "source_db": "Curated showcase",
       "evidence": "Heptachlor metabolism generates ROS leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10776,14 +10776,14 @@
     {
       "source": "Lindane",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via lindane metabolism",
       "carcinogen": "Lindane",
       "source_db": "Curated showcase",
       "evidence": "Lindane metabolism generates ROS leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10797,14 +10797,14 @@
     {
       "source": "Toxaphene",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via toxaphene metabolism",
       "carcinogen": "Toxaphene",
       "source_db": "Curated showcase",
       "evidence": "Toxaphene metabolism generates ROS leading to 8-oxo-dG formation",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -10839,14 +10839,14 @@
     {
       "source": "DHT",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "ROS via AR signaling",
       "carcinogen": "DHT",
       "source_db": "Curated showcase",
       "evidence": "Androgen receptor signaling generates ROS leading to 8-oxo-dG formation in prostate cells",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -11017,7 +11017,7 @@
     {
       "source": "PFOS",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "PFOS",
       "evidence": "PFOS induces oxidative DNA damage via PPARα-mediated peroxisome proliferation; 8-oxo-dG elevated in liver of exposed rodents (IARC Vol 135, 2024)",
       "origin": "imported",
@@ -11031,7 +11031,7 @@
     {
       "source": "CobaltMetal",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "CobaltMetal",
       "evidence": "Co2+ ion release inhibits EGLN1 prolyl hydroxylase, stabilizing HIF-1α and generating ROS; 8-OHdG elevated in cobalt-exposed human lung cells (IARC Vol 131, 2023)",
       "origin": "imported",
@@ -11054,7 +11054,7 @@
     {
       "source": "MethylmercuryCompounds",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "MethylmercuryCompounds",
       "evidence": "Methylmercury causes mitochondrial ROS and oxidative DNA damage; 8-OHdG elevated in brain and kidney of MeHg-exposed animals (IARC Vol 58, 1993)",
       "origin": "imported",
@@ -11077,7 +11077,7 @@
     {
       "source": "Be",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "Be",
       "evidence": "Beryllium-induced chronic inflammation (berylliosis) generates ROS via activated macrophages; 8-OHdG elevated in beryllium-exposed lung tissue (IARC Vol 100C, 2012)",
       "origin": "imported",
@@ -11114,7 +11114,7 @@
     {
       "source": "CobaltOxide",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "CobaltOxide",
       "evidence": "Co2+ release from CoO generates ROS via HIF-1α stabilization; oxidative DNA damage in CoO-exposed cells (IARC Vol 131, 2023)",
       "origin": "imported",
@@ -11174,7 +11174,7 @@
     {
       "source": "NickelMetallic",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "NickelMetallic",
       "evidence": "Metallic nickel induces oxidative DNA damage via chronic inflammation and epigenetic alterations; 8-OHdG elevated in metallic Ni-exposed lung tissue (IARC Vol 49, 1990)",
       "origin": "imported",
@@ -11251,23 +11251,9 @@
       ]
     },
     {
-      "source": "MMA_III",
-      "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "ArsenicInorganic",
-      "evidence": "MMA(III) generates ROS via mitochondrial disruption and inhibits DNA repair via PARP1; 8-OHdG elevated in arsenic-exposed cells (IARC Vol 100C, 2012)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "MMA(III) generates ROS via mitochondrial disruption and inhibits DNA repair via PARP1; 8-OHdG elevated in arsenic-exposed cells (IARC Vol 100C, 2012)"
-        }
-      ]
-    },
-    {
       "source": "AntimonyTrivalent",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "AntimonyTrivalent",
       "evidence": "Trivalent antimony [Sb(III)] generates ROS via mitochondrial disruption and inhibits DNA repair; 8-OHdG elevated in Sb(III)-exposed cells (IARC Vol 131, 2023, Group 2A)",
       "origin": "imported",
@@ -11281,7 +11267,7 @@
     {
       "source": "PCE",
       "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "PCE",
       "evidence": "PCE causes oxidative DNA damage via PPARα-mediated peroxisome proliferation and CYP2E1 metabolism; 8-oxo-dG elevated in PCE-exposed rodent liver and kidney (IARC Group 2A)",
       "origin": "imported",
