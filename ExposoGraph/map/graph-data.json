@@ -13505,6 +13505,25 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/12360102/"
         }
       ]
+    },
+    {
+      "source": "PhIP_dG",
+      "target": "XPC",
+      "type": "REPAIRED_BY",
+      "label": "NER recognition",
+      "carcinogen": "PhIP",
+      "evidence": "C8-dG-PhIP in a fully paired duplex is an excellent substrate of nucleotide excision repair in human HeLa cell extracts. The authors identify insertion of the XPC beta-hairpin as the recognition step (PMID:21764772).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "21764772",
+          "pmid": "21764772",
+          "evidence": "C8-dG-PhIP in a fully paired duplex is an excellent substrate of nucleotide excision repair in human HeLa cell extracts. Recognition is attributed to insertion of the XPC beta-hairpin.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21764772/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
