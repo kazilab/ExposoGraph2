@@ -13486,6 +13486,25 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/20036328/"
         }
       ]
+    },
+    {
+      "source": "HydroxyE2",
+      "target": "COMT",
+      "type": "DETOXIFIED_BY",
+      "label": "O-methylation",
+      "carcinogen": "E2",
+      "evidence": "Purified human soluble COMT methylates 4-hydroxyestradiol (PMID:12360102).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12360102",
+          "pmid": "12360102",
+          "evidence": "Purified human soluble COMT methylates 4-hydroxyestradiol.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12360102/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
