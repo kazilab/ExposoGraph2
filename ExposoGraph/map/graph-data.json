@@ -9191,9 +9191,8 @@
     {
       "source": "AHR",
       "target": "AhR_ARNT_complex",
-      "type": "PRODUCES",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "TCDD",
-      "substrate_node_id": "ARNT",
       "evidence": "AhR-ARNT heterodimerization forming active transcription factor",
       "origin": "imported",
       "match_status": "unmatched",
@@ -9255,9 +9254,8 @@
     {
       "source": "ARNT",
       "target": "AhR_ARNT_complex",
-      "type": "PRODUCES",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "TCDD",
-      "substrate_node_id": "AHR",
       "evidence": "Obligate co-factor for AhR transcriptional complex",
       "origin": "imported",
       "match_status": "unmatched",
