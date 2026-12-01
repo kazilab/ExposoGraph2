@@ -102,18 +102,6 @@
       "skin_not_sun_exposed": 0.8,
       "skin_sun_exposed": 0.9
     },
-    "ABCG2": {
-      "liver": 7.9,
-      "lung": 1.9,
-      "prostate": 4.5,
-      "bladder": 2.1,
-      "colon": 3.75,
-      "breast": 2.6,
-      "kidney": 1.5,
-      "esophagus": 1.3,
-      "skin_not_sun_exposed": 0.4,
-      "skin_sun_exposed": 0.5
-    },
     "ADH1B": {
       "liver": 1599.6,
       "lung": 348.0,

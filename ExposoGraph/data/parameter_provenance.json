@@ -186,17 +186,6 @@
         "ki_reference": null,
         "notes": "Human CYP2E1 oxidizes trichloroethylene within a low-molecular-weight carcinogen panel; competitive Ki versus p-nitrophenol was not validated in this provenance pass."
       },
-      "NNK": {
-        "source_node_id": "NNK",
-        "km_source": "no_direct_reference_available; pathway support anchored to PMID:1423839; DOI:10.1093/CARCIN/13.10.1789; PMID:9029045",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; pathway support anchored to PMID:1423839; DOI:10.1093/CARCIN/13.10.1789; PMID:9029045",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Microsomal correlation and inhibitor studies support only a minor hepatic CYP2E1 contribution to NNK activation; direct purified CYP2E1 kinetic constants are not validated here."
-      },
       "p_nitrophenol": {
         "source_node_id": "p_nitrophenol",
         "km_source": "PMID:3702859; DOI:10.1016/S0026-895X(25)10267-8; PMC3933162",
@@ -244,17 +233,6 @@
         "ki_reference": null,
         "notes": "Human CYP1A2 contributes to benzo[a]pyrene oxidation in liver, whereas CYP1A1 dominates inducible extrahepatic activation."
       },
-      "NNK": {
-        "source_node_id": "NNK",
-        "km_source": "no_direct_reference_available; proxy anchored to PMID:10469628 and PMID:9029045",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; proxy anchored to PMID:10469628 and PMID:9029045",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Indirect lung-cell and hepatic-microsome support only; direct CYP1A2-specific NNK kinetic constants are not validated here."
-      },
       "MeIQx": {
         "source_node_id": "MeIQx",
         "km_source": "PMID:9705755; DOI:10.1021/TX980022N",
@@ -265,17 +243,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "2-amino-3,8-dimethylimidazo[4,5-f]quinoxaline"
-      },
-      "AalphaC": {
-        "source_node_id": "AalphaC",
-        "km_source": "PMID:8801053; DOI:10.1016/S0090-9556(25)07365-9",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:8801053; DOI:10.1016/S0090-9556(25)07365-9",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Pyrolysis HCA; CYP1A2-preferential activation"
       },
       "phenacetin": {
         "source_node_id": "phenacetin",
@@ -369,17 +336,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "Cyp1b1-null mice are protected from DMBA-induced mammary tumors"
-      },
-      "4_aminobiphenyl": {
-        "source_node_id": "4ABP",
-        "km_source": "no_direct_reference_available; pathway support anchored to PMID:19274671; DOI:10.1002/MC.20530",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; pathway support anchored to PMID:19274671; DOI:10.1002/MC.20530",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Potential CYP1B1 contribution to 4-aminobiphenyl activation in extrahepatic tissues; direct purified-enzyme kinetic constants are not validated here."
       }    },
 
     "CYP2A6": {
@@ -408,17 +364,6 @@
     },
 
     "CYP2A13": {
-      "benzene": {
-        "source_node_id": "Benzene",
-        "km_source": "no_direct_reference_available; proxy anchored to PMID:11718959; DOI:10.1016/S0300-483X(01)00519-4 and PMID:15122651; DOI:10.1002/JBT.20010",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; proxy anchored to PMID:11718959; DOI:10.1016/S0300-483X(01)00519-4 and PMID:15122651; DOI:10.1002/JBT.20010",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Pulmonary benzene activation anchor derived from lung-focused benzene metabolism studies. These sources do not provide a clean CYP2A13-specific kinetic measurement, so this entry should be treated as a low-confidence proxy rather than a validated CYP2A13 constant."
-      },
       "NNK": {
         "source_node_id": "NNK",
         "km_source": "PMID:12975327; DOI:10.1124/DMD.31.10.1199",
@@ -464,71 +409,15 @@
         "ki_value_uM": 65.0,
         "ki_reference": "PMID:10348794; DOI:10.1016/S0090-9556(24)15302-0 \u2014 cyclophosphamide activation profile in cDNA-expressed human P450s and liver microsomes",
         "notes": "Bioactivation of oxazaphosphorine prodrug"
-      },
-      "NNK": {
-        "source_node_id": "NNK",
-        "km_source": "PMID:16174803; DOI:10.1124/DMD.105.006718",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:16174803; DOI:10.1124/DMD.105.006718",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Secondary hepatic NNK pathway"
-      }
-    },
+      }    },
 
     "CYP2C9": {
-      "NNK": {
-        "source_node_id": "NNK",
-        "km_source": "no_direct_reference_available; proxy anchored to PMID:11774366; DOI:10.1002/EM.10036",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; proxy anchored to PMID:11774366; DOI:10.1002/EM.10036",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Minor hepatic NNK activation inferred from mutagenicity screens using human P450-coexpressing Salmonella strains; direct CYP2C9 kinetic constants were not validated here."
-      },
-      "4_aminobiphenyl": {
-        "source_node_id": "4ABP",
-        "km_source": "no_direct_reference_available; assumed based on Phase I aromatic amine screens",
-        "km_confidence": "assumed",
-        "vmax_source": "no_direct_reference_available; assumed",
-        "vmax_confidence": "assumed",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Alternative ABP N-hydroxylation pathway"
-      }
     },
 
     "CYP2C19": {
-      "NNK": {
-        "source_node_id": "NNK",
-        "km_source": "no_direct_reference_available; proxy anchored to PMID:11774366; DOI:10.1002/EM.10036",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; proxy anchored to PMID:11774366; DOI:10.1002/EM.10036",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Minor hepatic NNK pathway inferred from mutagenicity screens using human P450-coexpressing Salmonella strains; direct CYP2C19 kinetic constants were not validated here."
-      }
     },
 
     "CYP2D6": {
-      "NNK": {
-        "source_node_id": "NNK",
-        "km_source": "PMID:2070484; DOI:10.1093/CARCIN/12.7.1197",
-        "km_confidence": "low",
-        "vmax_source": "PMID:2070484; DOI:10.1093/CARCIN/12.7.1197",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Minor hepatic NNK pathway"
-      }
     },
 
     "CYP3A4": {
@@ -543,17 +432,6 @@
         "ki_reference": null,
         "notes": "AFB1 8,9-exo-epoxide formation is primary activation step"
       },
-      "sterigmatocystin": {
-        "source_node_id": "sterigmatocystin",
-        "km_source": "PMID:20929267; DOI:10.1021/TX100127B",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:20929267; DOI:10.1021/TX100127B",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "AFB1 precursor mycotoxin; shares CYP3A4 pocket"
-      },
       "testosterone": {
         "source_node_id": "Testosterone",
         "km_source": "PMID:10594474; DOI:10.1046/J.1365-2125.1999.00073.X",
@@ -564,54 +442,9 @@
         "ki_value_uM": 62.0,
         "ki_reference": "PMID:10594474; DOI:10.1046/J.1365-2125.1999.00073.X \u2014 Ki for testosterone 6\u03b2-hydroxylation competitive",
         "notes": "Endogenous CYP3A4 probe; genotype-independent reference"
-      },
-      "1_nitropyrene": {
-        "source_node_id": "1_nitropyrene",
-        "km_source": "PMID:9354593; DOI:10.1016/S0006-2952(97)00268-2",
-        "km_confidence": "low",
-        "vmax_source": "PMID:9354593; DOI:10.1016/S0006-2952(97)00268-2",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Diesel-exhaust nitro-PAH. The cited HepG2 study emphasized nitroreductase-dominant activation rather than a clear CYP3A4-mediated pathway, so this entry is provisional and should not be treated as a validated CYP3A4 kinetic constant."
-      },
-      "6_aminochrysene": {
-        "source_node_id": "6_aminochrysene",
-        "km_source": "no_direct_reference_available; pathway support anchored to PMID:2655891",
-        "km_confidence": "low",
-        "vmax_source": "no_direct_reference_available; pathway support anchored to PMID:2655891",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Arylamine PAH; human liver microsomal umu-response studies support bioactivation with CYP3A-linked participation, but direct recombinant CYP3A4 kinetic constants were not validated here."
-      },
-      "NNK": {
-        "source_node_id": "NNK",
-        "km_source": "PMID:8806763; DOI:10.1006/ABBI.1996.0373",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:8806763; DOI:10.1006/ABBI.1996.0373",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Secondary hepatic NNK pathway"
-      }
-    },
+      }    },
 
     "CYP2F1": {
-      "benzene": {
-        "source_node_id": "Benzene",
-        "km_source": "PMID:15122651; DOI:10.1002/JBT.20010; PMID:11718959; DOI:10.1016/S0300-483X(01)00519-4",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:15122651; DOI:10.1002/JBT.20010",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Lung-specific benzene hydroxylation; co-dominant with CYP2A13 at low air concentrations"
-      },
       "naphthalene": {
         "source_node_id": "Naphthalene",
         "km_source": "PMID:10383923; DOI:10.1016/S0090-9556(24)15228-2",
@@ -622,17 +455,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "Classic CYP2F1 substrate; basis for pulmonary Clara-cell toxicity"
-      },
-      "3_methylindole": {
-        "source_node_id": "3_methylindole",
-        "km_source": "PMID:10383923; DOI:10.1016/S0090-9556(24)15228-2",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:10383923; DOI:10.1016/S0090-9556(24)15228-2",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Pneumotoxic electrophile generation"
       },
       "styrene": {
         "source_node_id": "styrene",
@@ -683,17 +505,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "GSTT1 activates to genotoxic intermediate; null individuals are protected"
-      },
-      "ethylene_oxide": {
-        "source_node_id": "EthyleneOxide",
-        "km_source": "PMID:8494496; DOI:10.1007/BF01973304",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:8494496; DOI:10.1007/BF01973304",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Industrial sterilant; direct alkylator"
       },
       "methyl_chloride": {
         "source_node_id": "methyl_chloride",

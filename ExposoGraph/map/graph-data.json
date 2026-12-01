@@ -1649,47 +1649,6 @@
       ]
     },
     {
-      "id": "ABCG2",
-      "label": "ABCG2",
-      "type": "Enzyme",
-      "detail": "BCRP; efflux of PAHs, PhIP, porphyrins",
-      "phase": "III",
-      "role": "Transport",
-      "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "intestine, liver, placenta, mammary, BBB",
-      "tier": 2,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "ABCG2",
-      "canonical_label": "ABCG2",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
-        {
-          "source_db": "NCBI Gene",
-          "record_id": "9429",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for ABCG2 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/9429"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "ABCG2",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "intestine, liver, placenta, mammary, BBB",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for ABCG2",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "ClinPGx",
-          "record_id": "PA390",
-          "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
-          "citation": "ClinPGx gene resource for ABCG2",
-          "url": "https://www.clinpgx.org/gene/PA390"
-        }
-      ]
-    },
-    {
       "id": "XRCC1",
       "label": "XRCC1",
       "type": "Enzyme",
@@ -5478,24 +5437,6 @@
       ]
     },
     {
-      "id": "3_methylindole",
-      "label": "3-Methylindole",
-      "type": "Substrate",
-      "detail": "Indole derivative (skatole) formed from tryptophan degradation in the gut; a known pulmonary toxicant.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "6_aminochrysene",
-      "label": "6-Aminochrysene",
-      "type": "Substrate",
-      "detail": "Aromatic amine derivative of the polycyclic aromatic hydrocarbon chrysene.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "AalphaC",
       "label": "AαC",
       "type": "Carcinogen",
@@ -6366,17 +6307,6 @@
     },
     {
       "source": "BaP",
-      "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
-      "label": "ROS generation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "BaP",
       "target": "hsa05204",
       "type": "PATHWAY",
       "label": "Pathway membership: Chemical carcinogenesis - DNA adducts",
@@ -6531,17 +6461,6 @@
           "url": "https://www.kegg.jp/entry/hsa05208"
         }
       ]
-    },
-    {
-      "source": "Testosterone",
-      "target": "8_OHdG",
-      "type": "FORMS_ADDUCT",
-      "label": "ROS via AR signaling",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
-      "canonical_namespace": "schema",
-      "provenance": []
     },
     {
       "source": "Testosterone",
@@ -7465,34 +7384,11 @@
       ]
     },
     {
-      "source": "GSTT1",
-      "target": "AFB1_GSH",
-      "type": "PRODUCES",
-      "label": "GSH conjugation",
-      "carcinogen": "AFB1",
-      "substrate_node_id": "AFB1_epoxide",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "Benzene_oxide",
       "target": "GSTT1",
       "type": "DETOXIFIED_BY",
       "label": "GSH conjugation",
       "carcinogen": "Benzene",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "DETOXIFIED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "Chloroethylene_oxide",
-      "target": "GSTT1",
-      "type": "DETOXIFIED_BY",
-      "label": "GSH conjugation",
-      "carcinogen": "VinylChloride",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "DETOXIFIED_BY",
@@ -7900,18 +7796,6 @@
       "provenance": []
     },
     {
-      "source": "Benzoquinone",
-      "target": "NQO1",
-      "type": "DETOXIFIED_BY",
-      "label": "quinone reduction",
-      "carcinogen": "Benzene",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "DETOXIFIED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
       "source": "COMT",
       "target": "E2_methyl",
       "type": "PRODUCES",
@@ -8012,59 +7896,6 @@
       "provenance": []
     },
     {
-      "source": "BPDE_GSH",
-      "target": "ABCB1",
-      "type": "TRANSPORTED_BY",
-      "label": "efflux",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSPORTED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "NNK_hydroxyl",
-      "target": "ABCB1",
-      "type": "TRANSPORTED_BY",
-      "label": "efflux",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSPORTED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "DHT_gluc",
-      "target": "ABCB1",
-      "type": "TRANSPORTED_BY",
-      "label": "efflux",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSPORTED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "BPDE_GSH",
-      "target": "ABCC2",
-      "type": "TRANSPORTED_BY",
-      "label": "biliary efflux",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSPORTED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "AFB1_GSH",
-      "target": "ABCC2",
-      "type": "TRANSPORTED_BY",
-      "label": "biliary efflux",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "DMA_V",
       "target": "ABCC2",
       "type": "TRANSPORTED_BY",
@@ -8077,66 +7908,6 @@
           "evidence": "ScienceDirect 2016"
         }
       ]
-    },
-    {
-      "source": "PhIP_gluc",
-      "target": "ABCG2",
-      "type": "TRANSPORTED_BY",
-      "label": "efflux",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Testosterone_gluc",
-      "target": "ABCG2",
-      "type": "TRANSPORTED_BY",
-      "label": "efflux",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSPORTED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "PhIP_dG",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "label": "BER",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "ABP_dG",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "label": "BER",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "BQ_dG",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "label": "BER",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "etheno_dA",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "label": "BER",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "etheno_dA",
@@ -8239,28 +8010,6 @@
           "evidence": "M1-dG mutagenesis in human cells implicates nucleotide excision repair involvement, with BER cross-talk commonly invoked for lesion handling (PMID:12775726)"
         }
       ]
-    },
-    {
-      "source": "BPDE_dG",
-      "target": "XPC",
-      "type": "REPAIRED_BY",
-      "label": "NER recognition",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "AFB1_Gua",
-      "target": "XPC",
-      "type": "REPAIRED_BY",
-      "label": "NER",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
     },
     {
       "source": "Cr_DNA_ternary",
@@ -8369,17 +8118,6 @@
           "evidence": "BRCA2 directly loads RAD51 onto resected DNA for HR repair of DSBs from ionizing radiation and radon alpha particles (IARC Vol. 100D)"
         }
       ]
-    },
-    {
-      "source": "BPDE_dG",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "label": "NER helicase",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
     },
     {
       "source": "Cr_DNA_binary",
@@ -8593,28 +8331,6 @@
       "provenance": []
     },
     {
-      "source": "NNK_hydroxyl",
-      "target": "O6_methyl_dG",
-      "type": "FORMS_ADDUCT",
-      "label": "methylation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "NNK_hydroxyl",
-      "target": "POB_dG",
-      "type": "FORMS_ADDUCT",
-      "label": "POB adduction",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
       "source": "AFB1_epoxide",
       "target": "AFB1_Gua",
       "type": "FORMS_ADDUCT",
@@ -8754,15 +8470,6 @@
       ]
     },
     {
-      "source": "Benzene_oxide",
-      "target": "HQ",
-      "type": "SCHEMATIC_LINKAGE",
-      "label": "rearrangement/hydroxylation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "HQ",
       "target": "Benzoquinone",
       "type": "TRANSFORMS_SPONTANEOUSLY",
@@ -8778,15 +8485,6 @@
           "citation": "Role of hydroquinone-thiol conjugates in benzene-mediated toxicity, Chem Biol Interact 2010;188(1):1-10, doi:10.1016/j.cbi.2009.12.016"
         }
       ]
-    },
-    {
-      "source": "Benzoquinone",
-      "target": "BQ_dG",
-      "type": "FORMS_ADDUCT",
-      "label": "quinone adducts",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "Benzoquinone",
@@ -8886,17 +8584,6 @@
           "url": "https://www.kegg.jp/entry/hsa00980"
         }
       ]
-    },
-    {
-      "source": "NDMA_hydroxyl",
-      "target": "O6_methyl_dG",
-      "type": "FORMS_ADDUCT",
-      "label": "methylation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
-      "canonical_namespace": "schema",
-      "provenance": []
     },
     {
       "source": "Testosterone_gluc",
@@ -10758,28 +10445,6 @@
       ]
     },
     {
-      "source": "dA_AL_I",
-      "target": "XPC",
-      "type": "REPAIRED_BY",
-      "label": "NER recognition",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "dA_AL_I",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "label": "NER excision",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
       "source": "PFOA",
       "target": "PPARA",
       "type": "AGONIZES",
@@ -11059,50 +10724,6 @@
       ]
     },
     {
-      "source": "CPD",
-      "target": "XPC",
-      "type": "REPAIRED_BY",
-      "label": "NER recognition",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "SixFour_PP",
-      "target": "XPC",
-      "type": "REPAIRED_BY",
-      "label": "NER recognition",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "CPD",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "label": "NER excision",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "SixFour_PP",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "label": "NER excision",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
       "source": "IonizingRadiation",
       "target": "DSB",
       "type": "FORMS_ADDUCT",
@@ -11274,28 +10895,6 @@
       ]
     },
     {
-      "source": "DSB",
-      "target": "FANCD2",
-      "type": "REPAIRED_BY",
-      "label": "HR-mediated DSB repair (Fanconi anemia pathway)",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "SSB",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "label": "SSB repair scaffold (BER pathway)",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
       "source": "Radon",
       "target": "Radon_decay_products",
       "type": "TRANSFORMS_SPONTANEOUSLY",
@@ -11410,17 +11009,6 @@
           "citation": "Acetaldehyde forms N2-ethylidene-dG DNA adduct directly"
         }
       ]
-    },
-    {
-      "source": "AFB1_Gua",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "label": "NER excision",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
     },
     {
       "source": "ABP_dG",
@@ -12499,16 +12087,6 @@
       ]
     },
     {
-      "source": "NNK",
-      "target": "CYP2E1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2E1."
-    },
-    {
       "source": "p_nitrophenol",
       "target": "CYP2E1",
       "type": "DETOXIFIED_BY",
@@ -12546,27 +12124,6 @@
       "match_status": "unmatched",
       "provenance": [],
       "evidence": "Benzo[a]pyrene is a metabolic substrate of CYP1A2."
-    },
-    {
-      "source": "NNK",
-      "target": "CYP1A2",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP1A2."
-    },
-    {
-      "source": "AalphaC",
-      "target": "CYP1A2",
-      "type": "SUBSTRATE_OF",
-      "label": "AαC is a substrate of CYP1A2",
-      "carcinogen": "AalphaC",
-      "evidence": "CYP1A2 N-hydroxylates AαC. The chemical is the substrate, not the product.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "phenacetin",
@@ -12607,16 +12164,6 @@
       "evidence": "PhIP is a metabolic substrate of CYP1A1."
     },
     {
-      "source": "4ABP",
-      "target": "CYP1B1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "4ABP",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP1B1."
-    },
-    {
       "source": "NDEA",
       "target": "CYP2A6",
       "type": "SUBSTRATE_OF",
@@ -12642,16 +12189,6 @@
       ]
     },
     {
-      "source": "Benzene",
-      "target": "CYP2A13",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benzene",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "Benzene is a metabolic substrate of CYP2A13."
-    },
-    {
       "source": "NNAL",
       "target": "CYP2A13",
       "type": "SUBSTRATE_OF",
@@ -12669,120 +12206,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/"
         }
       ]
-    },
-    {
-      "source": "NNK",
-      "target": "CYP2B6",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2B6."
-    },
-    {
-      "source": "NNK",
-      "target": "CYP2C9",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2C9."
-    },
-    {
-      "source": "4ABP",
-      "target": "CYP2C9",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "4ABP",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "4-Aminobiphenyl is a metabolic substrate of CYP2C9."
-    },
-    {
-      "source": "NNK",
-      "target": "CYP2C19",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2C19."
-    },
-    {
-      "source": "NNK",
-      "target": "CYP2D6",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP2D6."
-    },
-    {
-      "source": "sterigmatocystin",
-      "target": "CYP3A4",
-      "type": "SUBSTRATE_OF",
-      "label": "Sterigmatocystin is a substrate of CYP3A4",
-      "carcinogen": "sterigmatocystin",
-      "evidence": "CYP3A4 epoxidates sterigmatocystin. The chemical is the substrate, not the product.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "1_nitropyrene",
-      "target": "CYP3A4",
-      "type": "SUBSTRATE_OF",
-      "label": "1-Nitropyrene is a substrate of CYP3A4",
-      "carcinogen": "1_nitropyrene",
-      "evidence": "CYP3A4 ring-hydroxylates 1-nitropyrene. The chemical is the substrate, not the product.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "6_aminochrysene",
-      "target": "CYP3A4",
-      "type": "SUBSTRATE_OF",
-      "label": "6-Aminochrysene is a substrate of CYP3A4",
-      "carcinogen": "6_aminochrysene",
-      "evidence": "CYP3A4 N-hydroxylates 6-aminochrysene. The chemical is the substrate, not the product.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "NNK",
-      "target": "CYP3A4",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "NNK",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "NNK is a metabolic substrate of CYP3A4."
-    },
-    {
-      "source": "Benzene",
-      "target": "CYP2F1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benzene",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [],
-      "evidence": "Benzene is a metabolic substrate of CYP2F1."
-    },
-    {
-      "source": "3_methylindole",
-      "target": "CYP2F1",
-      "type": "SUBSTRATE_OF",
-      "label": "3-Methylindole is a substrate of CYP2F1",
-      "carcinogen": "3_methylindole",
-      "evidence": "CYP2F1 bioactivates 3-methylindole to 3-methyleneindolenine. The chemical is the substrate, not the product.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "styrene",
@@ -12831,16 +12254,6 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/11511186/"
         }
       ]
-    },
-    {
-      "source": "EthyleneOxide",
-      "target": "GSTT1",
-      "type": "DETOXIFIED_BY",
-      "label": "GSTT1 glutathione conjugation of Ethylene Oxide",
-      "carcinogen": "EthyleneOxide",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "methyl_chloride",
