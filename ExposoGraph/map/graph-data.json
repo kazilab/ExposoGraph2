@@ -13420,6 +13420,25 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10385124/"
         }
       ]
+    },
+    {
+      "source": "ArsenicInorganic",
+      "target": "PARP1",
+      "type": "INHIBITS",
+      "label": "Zinc-finger binding",
+      "carcinogen": "ArsenicInorganic",
+      "evidence": "Arsenite binds both CCHC zinc fingers of PARP-1. PARP-1 immunoprecipitated from arsenite-exposed cells had 76% less zinc and 80% less DNA binding than protein from untreated cells (PMID:21550982).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "21550982",
+          "pmid": "21550982",
+          "evidence": "Arsenite binds both CCHC zinc fingers of PARP-1 and lowers its zinc content and DNA binding in arsenite-exposed cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21550982/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
