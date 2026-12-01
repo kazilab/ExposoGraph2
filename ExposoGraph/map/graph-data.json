@@ -6997,18 +6997,19 @@
       "label": "Catechol estrogen formation",
       "carcinogen": "E2",
       "substrate_node_id": "E2",
-      "source_db": "Curated showcase",
-      "evidence": "Catechol estrogen formation",
+      "source_db": "PubMed",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_predicate": "PRODUCES",
       "canonical_namespace": "schema",
+      "evidence": "Recombinant human CYP1B1 forms 4-hydroxyestradiol from 17beta-estradiol (PMID:15142886).",
       "provenance": [
         {
-          "source_db": "Curated showcase",
-          "record_id": "CYP1B1->HydroxyE2",
-          "evidence": "Catechol estrogen formation",
-          "citation": "Catechol estrogen formation"
+          "source_db": "PubMed",
+          "record_id": "15142886",
+          "pmid": "15142886",
+          "evidence": "Recombinant human CYP1B1 forms 4-hydroxyestradiol from 17beta-estradiol (PMID:15142886).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15142886/"
         }
       ]
     },
@@ -7610,7 +7611,16 @@
       "substrate_node_id": "AFB1_epoxide",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "Among human glutathione transferases, GSTM1-1 has the highest activity for conjugating aflatoxin B1 exo-8,9-epoxide (PMID:9675258).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9675258",
+          "pmid": "9675258",
+          "evidence": "Among human glutathione transferases, GSTM1-1 has the highest activity for conjugating aflatoxin B1 exo-8,9-epoxide (PMID:9675258).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9675258/"
+        }
+      ]
     },
     {
       "source": "GSTM1",
@@ -8695,7 +8705,16 @@
       "match_status": "canonical",
       "canonical_predicate": "REPAIRED_BY",
       "canonical_namespace": "schema",
-      "provenance": []
+      "evidence": "Purified recombinant human MGMT reacted stoichiometrically with methylated DNA, and DNA binding was rate-determining in the repair process (PMID:8424652).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8424652",
+          "pmid": "8424652",
+          "evidence": "Purified recombinant human MGMT reacted stoichiometrically with methylated DNA, and DNA binding was rate-determining in the repair process (PMID:8424652).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8424652/"
+        }
+      ]
     },
     {
       "source": "MGMT",
@@ -12647,10 +12666,18 @@
       "type": "SUBSTRATE_OF",
       "label": "Chloroform is a substrate of CYP2E1",
       "carcinogen": "chloroform",
-      "evidence": "CYP2E1 oxidatively dehalogenates chloroform to phosgene. The chemical is the substrate, not the product.",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "CYP2E1 catalyzes the high-affinity oxidation of chloroform in human liver (PMID:12584152).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12584152",
+          "pmid": "12584152",
+          "evidence": "CYP2E1 catalyzes the high-affinity oxidation of chloroform in human liver (PMID:12584152).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12584152/"
+        }
+      ]
     },
     {
       "source": "styrene",
@@ -12658,10 +12685,18 @@
       "type": "SUBSTRATE_OF",
       "label": "Styrene is a substrate of CYP2E1",
       "carcinogen": "styrene",
-      "evidence": "CYP2E1 oxidizes styrene to styrene-7,8-oxide. The chemical is the substrate, not the product.",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "CYP2E1 is the main isoform for styrene metabolism at low concentration in human liver microsomes (PMID:9253143).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9253143",
+          "pmid": "9253143",
+          "evidence": "CYP2E1 is the main isoform for styrene metabolism at low concentration in human liver microsomes (PMID:9253143).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9253143/"
+        }
+      ]
     },
     {
       "source": "NNK",
@@ -12741,10 +12776,18 @@
       "type": "SUBSTRATE_OF",
       "label": "IQ is a substrate of CYP1A2",
       "carcinogen": "IQ",
-      "evidence": "CYP1A2 N-hydroxylates IQ. The chemical is the substrate, not the product.",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "Recombinant human CYP1A2 N-hydroxylates IQ (PMID:9111224).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9111224",
+          "pmid": "9111224",
+          "evidence": "Recombinant human CYP1A2 N-hydroxylates IQ (PMID:9111224).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
+        }
+      ]
     },
     {
       "source": "caffeine",
@@ -12936,10 +12979,18 @@
       "type": "SUBSTRATE_OF",
       "label": "NNAL is a substrate of CYP2A13",
       "carcinogen": "NNAL",
-      "evidence": "CYP2A13 alpha-hydroxylates NNAL. This is not NNK carbonyl reduction; NNK already has its own SUBSTRATE_OF edge to CYP2A13.",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "Human CYP2A13 catalyzes alpha-hydroxylation and N-oxidation of NNAL (PMID:12975327).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12975327",
+          "pmid": "12975327",
+          "evidence": "Human CYP2A13 catalyzes alpha-hydroxylation and N-oxidation of NNAL (PMID:12975327).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/"
+        }
+      ]
     },
     {
       "source": "methoxsalen",
@@ -13221,10 +13272,18 @@
       "type": "SUBSTRATE_OF",
       "label": "Styrene is a substrate of CYP2F1",
       "carcinogen": "styrene",
-      "evidence": "CYP2F1 oxidizes styrene to styrene-7,8-oxide in lung. The chemical is the substrate, not the product.",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "cDNA-expressed human lung CYP2F1 forms styrene glycol from styrene (PMID:7696548).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "7696548",
+          "pmid": "7696548",
+          "evidence": "cDNA-expressed human lung CYP2F1 forms styrene glycol from styrene (PMID:7696548).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7696548/"
+        }
+      ]
     },
     {
       "source": "trans_stilbene_oxide",
@@ -13262,10 +13321,18 @@
       "type": "SUBSTRATE_OF",
       "label": "Methylene chloride is a substrate of GSTT1",
       "carcinogen": "methylene_chloride",
-      "evidence": "GSTT1 conjugates dichloromethane to a genotoxic intermediate. The chemical is the substrate. SUBSTRATE_OF, not DETOXIFIED_BY, because the conjugation activates.",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "Human GST T1 conjugates dichloromethane in vitro (PMID:11511186).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11511186",
+          "pmid": "11511186",
+          "evidence": "Human GST T1 conjugates dichloromethane in vitro (PMID:11511186).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11511186/"
+        }
+      ]
     },
     {
       "source": "EthyleneOxide",
@@ -13406,10 +13473,18 @@
       "target": "CYP1B1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "E2",
-      "evidence": "CYP1B1 4-hydroxylates 17β-estradiol to 4-hydroxyestradiol (PMID:10426814).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "Recombinant human CYP1B1 forms 4-hydroxyestradiol from 17beta-estradiol (PMID:15142886).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "15142886",
+          "pmid": "15142886",
+          "evidence": "Recombinant human CYP1B1 forms 4-hydroxyestradiol from 17beta-estradiol (PMID:15142886).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15142886/"
+        }
+      ]
     },
     {
       "source": "VinylChloride",
@@ -13434,10 +13509,18 @@
       "target": "CYP1B1",
       "type": "SUBSTRATE_OF",
       "carcinogen": "E2_from_T",
-      "evidence": "CYP1B1 4-hydroxylates estradiol to 4-hydroxyestradiol (PMID:10426814).",
       "origin": "imported",
       "match_status": "unmatched",
-      "provenance": []
+      "evidence": "Recombinant human CYP1B1 forms 4-hydroxyestradiol from 17beta-estradiol (PMID:15142886).",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "15142886",
+          "pmid": "15142886",
+          "evidence": "Recombinant human CYP1B1 forms 4-hydroxyestradiol from 17beta-estradiol (PMID:15142886).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15142886/"
+        }
+      ]
     },
     {
       "source": "ArsenicInorganic",
