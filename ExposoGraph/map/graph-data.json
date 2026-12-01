@@ -8615,7 +8615,7 @@
     {
       "source": "Be",
       "target": "HLA_DPB1",
-      "type": "AGONIZES",
+      "type": "SCHEMATIC_LINKAGE",
       "carcinogen": "Be",
       "evidence": "Science 1993; PMC4685955",
       "origin": "imported",
