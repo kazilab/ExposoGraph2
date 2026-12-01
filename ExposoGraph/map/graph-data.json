@@ -7758,48 +7758,6 @@
       ]
     },
     {
-      "source": "Acr_dG",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "carcinogen": "Acrolein",
-      "evidence": "BER scaffold response to ring-opened Acr-dG adducts with NER backup for bulky ring-closed forms (PMID:19397281)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "BER scaffold response to ring-opened Acr-dG adducts with NER backup for bulky ring-closed forms (PMID:19397281)"
-        }
-      ]
-    },
-    {
-      "source": "Cr_dG",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "carcinogen": "Crotonaldehyde",
-      "evidence": "NER/BER handling of exocyclic propano-dG adducts (IARC Monograph 63)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "NER/BER handling of exocyclic propano-dG adducts (IARC Monograph 63)"
-        }
-      ]
-    },
-    {
-      "source": "M1_dG",
-      "target": "XRCC1",
-      "type": "REPAIRED_BY",
-      "carcinogen": "MDA",
-      "evidence": "M1-dG mutagenesis in human cells implicates nucleotide excision repair involvement, with BER cross-talk commonly invoked for lesion handling (PMID:12775726)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "M1-dG mutagenesis in human cells implicates nucleotide excision repair involvement, with BER cross-talk commonly invoked for lesion handling (PMID:12775726)"
-        }
-      ]
-    },
-    {
       "source": "Cr_DNA_ternary",
       "target": "XPC",
       "type": "REPAIRED_BY",
