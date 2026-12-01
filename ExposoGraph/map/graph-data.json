@@ -2220,28 +2220,6 @@
       ]
     },
     {
-      "id": "MeIQx_acetoxy",
-      "label": "MeIQx-N-acetoxy ester",
-      "type": "Metabolite",
-      "detail": "Reactive ester representing MeIQx activation.",
-      "reactivity": "High",
-      "source_db": "Curated showcase",
-      "evidence": "Reactive ester representing MeIQx activation.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MeIQx_acetoxy",
-      "canonical_label": "MeIQx-N-acetoxy ester",
-      "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "MeIQx_acetoxy",
-          "evidence": "Reactive ester representing MeIQx activation.",
-          "citation": "Curated metabolite entry for MeIQx-N-acetoxy ester"
-        }
-      ]
-    },
-    {
       "id": "DHEA",
       "label": "DHEA",
       "type": "Metabolite",
@@ -7408,28 +7386,6 @@
       "canonical_predicate": "DETOXIFIED_BY",
       "canonical_namespace": "schema",
       "provenance": []
-    },
-    {
-      "source": "NAT1",
-      "target": "MeIQx_acetoxy",
-      "type": "PRODUCES",
-      "label": "Reactive acetoxy ester formation",
-      "carcinogen": "MeIQx",
-      "substrate_node_id": "NOH_MeIQx",
-      "source_db": "Curated showcase",
-      "evidence": "Reactive acetoxy ester formation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "NAT1->MeIQx_acetoxy",
-          "evidence": "Reactive acetoxy ester formation",
-          "citation": "Reactive acetoxy ester formation"
-        }
-      ]
     },
     {
       "source": "SULT1A1",
