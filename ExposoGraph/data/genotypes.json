@@ -196,51 +196,6 @@
         }
       }
     },
-    "CYP2D6": {
-      "contains": [
-        {
-          "token": "x2",
-          "activity_fraction": 2.0
-        }
-      ],
-      "phenotypes": {
-        "reference": {
-          "aliases": [
-            "*1/*1",
-            "*1/*2",
-            "*2/*2"
-          ],
-          "activity_fraction": 1.0
-        },
-        "intermediate": {
-          "aliases": [
-            "*1/*4",
-            "*1/*5",
-            "*2/*4",
-            "*10/*10",
-            "im"
-          ],
-          "activity_fraction": 0.5
-        },
-        "poor": {
-          "aliases": [
-            "*4/*4",
-            "*5/*5",
-            "*4/*5",
-            "pm",
-            "poor"
-          ],
-          "activity_fraction": 0.0
-        },
-        "ultrarapid": {
-          "aliases": [
-            "um",
-            "ultrarapid"
-          ],
-          "activity_fraction": 2.0
-        }
-      }
-    },
     "ALDH2": {
       "phenotypes": {
         "heterozygote": {

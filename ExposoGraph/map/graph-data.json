@@ -598,132 +598,6 @@
       "provenance": []
     },
     {
-      "id": "CYP2C9",
-      "label": "CYP2C9",
-      "type": "Enzyme",
-      "detail": "Oxidation of some PAH metabolites; major drug-metabolizing CYP",
-      "phase": "I",
-      "role": "Mixed",
-      "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "liver, intestine",
-      "activity_score": 1.0,
-      "tier": 2,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "CYP2C9",
-      "canonical_label": "CYP2C9",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
-        {
-          "source_db": "NCBI Gene",
-          "record_id": "1559",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for CYP2C9 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/1559"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "CYP2C9",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "liver, intestine",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for CYP2C9",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "ClinPGx",
-          "record_id": "PA126",
-          "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
-          "citation": "ClinPGx gene resource for CYP2C9",
-          "url": "https://www.clinpgx.org/gene/PA126"
-        }
-      ]
-    },
-    {
-      "id": "CYP2C19",
-      "label": "CYP2C19",
-      "type": "Enzyme",
-      "detail": "Minor procarcinogen activation; possible nitrosamine metabolism",
-      "phase": "I",
-      "role": "Mixed",
-      "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "liver, intestine",
-      "activity_score": 1.5,
-      "tier": 2,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "CYP2C19",
-      "canonical_label": "CYP2C19",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
-        {
-          "source_db": "NCBI Gene",
-          "record_id": "1557",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for CYP2C19 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/1557"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "CYP2C19",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "liver, intestine",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for CYP2C19",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "ClinPGx",
-          "record_id": "PA124",
-          "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
-          "citation": "ClinPGx gene resource for CYP2C19",
-          "url": "https://www.clinpgx.org/gene/PA124"
-        }
-      ]
-    },
-    {
-      "id": "CYP2D6",
-      "label": "CYP2D6",
-      "type": "Enzyme",
-      "detail": "Minor NNK activation; important for dual PGx/carcinogen-risk reporting",
-      "phase": "I",
-      "role": "Mixed",
-      "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "liver, brain, lung, GI tract",
-      "activity_score": 2.0,
-      "tier": 2,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "CYP2D6",
-      "canonical_label": "CYP2D6",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
-        {
-          "source_db": "NCBI Gene",
-          "record_id": "1565",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for CYP2D6 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/1565"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "CYP2D6",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "liver, brain, lung, GI tract",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for CYP2D6",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "ClinPGx",
-          "record_id": "PA128",
-          "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
-          "citation": "ClinPGx gene resource for CYP2D6",
-          "url": "https://www.clinpgx.org/gene/PA128"
-        }
-      ]
-    },
-    {
       "id": "CYP2E1",
       "label": "CYP2E1",
       "type": "Enzyme",
@@ -2566,27 +2440,6 @@
       ]
     },
     {
-      "id": "POB_dG",
-      "label": "O6-POB-dG",
-      "type": "DNA_Adduct",
-      "detail": "Representative NNK-derived pyridyloxobutyl DNA adduct.",
-      "source_db": "Curated showcase",
-      "evidence": "Representative NNK-derived pyridyloxobutyl DNA adduct.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "POB_dG",
-      "canonical_label": "O6-POB-dG",
-      "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "POB_dG",
-          "evidence": "Representative NNK-derived pyridyloxobutyl DNA adduct.",
-          "citation": "Curated DNA adduct entry for O6-POB-dG"
-        }
-      ]
-    },
-    {
       "id": "AFB1_Gua",
       "label": "AFB1-N7-Gua",
       "type": "DNA_Adduct",
@@ -2630,15 +2483,6 @@
       "label": "E2-depurinating",
       "type": "DNA_Adduct",
       "detail": "4-OHE2 depurinating adducts; apurinic sites → mutations",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "BQ_dG",
-      "label": "BQ-DNA",
-      "type": "DNA_Adduct",
-      "detail": "Benzoquinone-DNA adducts; hematotoxic lesions",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -6861,33 +6705,6 @@
       ]
     },
     {
-      "source": "CYP2C9",
-      "target": "hsa00982",
-      "type": "PATHWAY",
-      "label": "member",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "CYP2C19",
-      "target": "hsa00982",
-      "type": "PATHWAY",
-      "label": "member",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "CYP2D6",
-      "target": "hsa00982",
-      "type": "PATHWAY",
-      "label": "member",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "CYP2E1",
       "target": "hsa00980",
       "type": "PATHWAY",
@@ -11012,48 +10829,6 @@
     },
     {
       "source": "ABP_dG",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "label": "Pathway membership: Chemical carcinogenesis - DNA adducts",
-      "source_db": "KEGG",
-      "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "KEGG",
-          "record_id": "hsa05204",
-          "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-          "citation": "KEGG pathway record for Chemical carcinogenesis - DNA adducts",
-          "url": "https://www.kegg.jp/entry/hsa05204"
-        }
-      ]
-    },
-    {
-      "source": "POB_dG",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "label": "Pathway membership: Chemical carcinogenesis - DNA adducts",
-      "source_db": "KEGG",
-      "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "KEGG",
-          "record_id": "hsa05204",
-          "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-          "citation": "KEGG pathway record for Chemical carcinogenesis - DNA adducts",
-          "url": "https://www.kegg.jp/entry/hsa05204"
-        }
-      ]
-    },
-    {
-      "source": "BQ_dG",
       "target": "hsa05204",
       "type": "PATHWAY",
       "label": "Pathway membership: Chemical carcinogenesis - DNA adducts",

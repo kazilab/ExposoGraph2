@@ -366,42 +366,6 @@
       "skin_not_sun_exposed": 0.0,
       "skin_sun_exposed": 0.0
     },
-    "CYP2C19": {
-      "liver": 58.9,
-      "lung": 0.0,
-      "prostate": 0.0,
-      "bladder": 0.0,
-      "colon": 0.15,
-      "breast": 0.0,
-      "kidney": 0.0,
-      "esophagus": 2.2,
-      "skin_not_sun_exposed": 0.2,
-      "skin_sun_exposed": 0.1
-    },
-    "CYP2C9": {
-      "liver": 675.4,
-      "lung": 0.1,
-      "prostate": 0.0,
-      "bladder": 0.0,
-      "colon": 0.7,
-      "breast": 0.0,
-      "kidney": 2.1,
-      "esophagus": 3.5,
-      "skin_not_sun_exposed": 0.6,
-      "skin_sun_exposed": 0.3
-    },
-    "CYP2D6": {
-      "liver": 386.2,
-      "lung": 0.1,
-      "prostate": 0.3,
-      "bladder": 0.1,
-      "colon": 0.3,
-      "breast": 0.1,
-      "kidney": 0.3,
-      "esophagus": 0.2,
-      "skin_not_sun_exposed": 0.2,
-      "skin_sun_exposed": 0.2
-    },
     "CYP2E1": {
       "liver": 5442.1,
       "lung": 2.4,
