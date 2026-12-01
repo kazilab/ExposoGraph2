@@ -11642,7 +11642,7 @@
     {
       "source": "p_nitrophenol",
       "target": "CYP2E1",
-      "type": "DETOXIFIED_BY",
+      "type": "SUBSTRATE_OF",
       "label": "CYP2E1 metabolism of p-Nitrophenol",
       "carcinogen": "p_nitrophenol",
       "origin": "imported",
@@ -11811,7 +11811,7 @@
     {
       "source": "methyl_chloride",
       "target": "GSTT1",
-      "type": "DETOXIFIED_BY",
+      "type": "SUBSTRATE_OF",
       "label": "GSTT1 glutathione conjugation of Methyl chloride",
       "carcinogen": "methyl_chloride",
       "evidence": "Human GST T1 conjugates methyl chloride in vitro (PMID:11511186).",
