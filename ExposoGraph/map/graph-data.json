@@ -6889,18 +6889,6 @@
     },
     {
       "source": "AFB1_epoxide",
-      "target": "EPHX1",
-      "type": "DETOXIFIED_BY",
-      "label": "hydrolysis",
-      "carcinogen": "AFB1",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "DETOXIFIED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "AFB1_epoxide",
       "target": "GSTA1",
       "type": "DETOXIFIED_BY",
       "carcinogen": "AFB1",
