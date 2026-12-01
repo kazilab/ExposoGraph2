@@ -151,21 +151,7 @@
             "notes": "Vmax approximate (~5.0); lower efficiency than CYP1A1 in this scaling table. Numeric constants are CYP1B1 scaling proxies anchored to recombinant human CYP1B1 BaP metabolism literature.",
             "sources": ["PMID:9806168; DOI:10.1093/CARCIN/19.10.1847", "Chaudhary & Willett 2006 CYP1 probe kinetics"],
             "tissue_expression": ["lung", "prostate", "breast", "colon"]
-          },
-          "EPHX1": {
-            "source_node_id": "BaP_epoxide",
-            "target_node_id": "EPHX1",
-            "rate_law": "clint_ceiling",
-            "reaction": "BaP-7,8-oxide → BaP-7,8-diol",
-            "Km_uM": 5.0,
-            "Vmax_nmol_min_mg": 200.0,
-            "CLint": 40.0,
-            "confidence": "low",
-            "notes": "Required intermediate step toward ultimate carcinogen BPDE; Vmax in nmol/min/mg microsomal protein. Current values are literature-derived estimates pending direct pair-specific source validation.",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["liver", "lung", "intestine"]
-          }
-        },
+          }        },
         "detoxification": {
           "GSTM1": {
             "source_node_id": "BPDE",
