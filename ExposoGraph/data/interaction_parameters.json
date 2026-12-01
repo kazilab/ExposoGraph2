@@ -441,14 +441,6 @@
             "current_status": "product_not_substrate",
             "recommended_action": "exclude_from_competition_matrix",
             "rationale": "EPHX1 hydrolyzes the epoxide to the diol; the diol is the product, not the substrate."
-          },
-          {
-            "enzyme": "GSTT1",
-            "requested_substrate": "DCVG",
-            "canonical_substrate": "DCVG",
-            "current_status": "downstream_conjugate_not_substrate",
-            "recommended_action": "exclude_from_competition_matrix",
-            "rationale": "GSTT1 forms DCVG during trichloroethylene conjugation; DCVG is downstream of GSTT1 rather than a competing substrate for it."
           }
         ]
       }

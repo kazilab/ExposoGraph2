@@ -850,7 +850,7 @@
       "member_carcinogen_ids": ["PCE", "TCE"],
       "graph_group": "Chlorinated Solvents",
       "index_carcinogen": "Trichloroethylene (TCE)",
-      "description": "TCE oxidized by CYP2E1/CYP1A2 to trichloroethylene oxide → trichloroacetaldehyde → trichloroacetic acid and other metabolites. Also conjugated to GSH via GSTT1.",
+      "description": "Human liver CYP2E1 oxidizes trichloroethylene to chloral hydrate (PMID:9070354).",
       "kinetics_model": "michaelis_menten",
       "pathways": {
         "oxidation": {
@@ -865,20 +865,7 @@
             "sources": ["Literature estimates; TCE toxicokinetics reviews"],
             "tissue_expression": ["liver", "kidney"]
           }
-        },
-        "GSH_conjugation": {
-          "GSTT1_TCE": {
-            "source_node_id": "TCE",
-            "target_node_id": "GSTT1",
-            "reaction": "TCE → TCE-GSH (GSTT1-mediated) → reactive kidney metabolites",
-            "CLint_relative": "low_to_moderate",
-            "confidence": "low",
-            "notes": "GSTT1-mediated pathway generates nephrotoxic/genotoxic metabolites (S-dichlorovinyl-L-cysteine). GSTT1-null may be paradoxically protective.",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["kidney", "liver"]
-          }
-        }
-      },
+        }      },
       "confidence_overall": "low",
       "notes": "TCE kinetics are reasonably understood in animal models; human-specific quantitative parameters are limited. Confidence low for quantitative flux."
     }
