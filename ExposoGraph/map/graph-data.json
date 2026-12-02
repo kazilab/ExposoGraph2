@@ -12987,6 +12987,44 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/37097310/"
         }
       ]
+    },
+    {
+      "source": "Dibenz_ah_anthracene",
+      "target": "CYP1A2",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Dibenz_ah_anthracene",
+      "evidence": "Recombinant human CYP1A2 oxidizes dibenz[a,h]anthracene and forms the trans-3,4-dihydrodiol (PMID:8638931).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8638931",
+          "pmid": "8638931",
+          "evidence": "Recombinant human CYP1A2 oxidizes dibenz[a,h]anthracene and forms the trans-3,4-dihydrodiol (PMID:8638931).",
+          "citation": "Shou et al., Arch Biochem Biophys 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
+        }
+      ]
+    },
+    {
+      "source": "Dibenz_ah_anthracene",
+      "target": "CYP2B6",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Dibenz_ah_anthracene",
+      "evidence": "Recombinant human CYP2B6 oxidizes dibenz[a,h]anthracene and forms the trans-3,4-dihydrodiol (PMID:8638931).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8638931",
+          "pmid": "8638931",
+          "evidence": "Recombinant human CYP2B6 oxidizes dibenz[a,h]anthracene and forms the trans-3,4-dihydrodiol (PMID:8638931).",
+          "citation": "Shou et al., Arch Biochem Biophys 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
