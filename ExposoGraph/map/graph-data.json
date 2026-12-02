@@ -13063,6 +13063,44 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/11502724/"
         }
       ]
+    },
+    {
+      "source": "1_nitropyrene",
+      "target": "AKR1C2",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "1_nitropyrene",
+      "evidence": "Human AKR1C2 reduces 1-nitropyrene to 1-aminopyrene (PMID:36399404).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "Human AKR1C2 reduces 1-nitropyrene to 1-aminopyrene (PMID:36399404).",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
+    },
+    {
+      "source": "1_nitropyrene",
+      "target": "AKR1C3",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "1_nitropyrene",
+      "evidence": "Human AKR1C3 reduces 1-nitropyrene to 1-aminopyrene (PMID:36399404).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "Human AKR1C3 reduces 1-nitropyrene to 1-aminopyrene (PMID:36399404).",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
