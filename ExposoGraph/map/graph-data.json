@@ -5770,6 +5770,35 @@
           "url": "https://www.ncbi.nlm.nih.gov/gene/4350"
         }
       ]
+    },
+    {
+      "id": "NOH_AalphaC",
+      "label": "N-hydroxy-AαC",
+      "type": "Metabolite",
+      "detail": "2-Hydroxyamino-9H-pyrido[2,3-b]indole formed by CYP1A2 N-oxidation of AαC (PMID:8801053).",
+      "reactivity": "Intermediate",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP1A2 oxidizes AαC to N-hydroxy-AαC (PMID:8801053).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8801053",
+          "pmid": "8801053",
+          "evidence": "Recombinant human CYP1A2 oxidizes AαC to N-hydroxy-AαC.",
+          "citation": "Raza et al., Drug Metab Dispos 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8801053/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "19243127",
+          "pmid": "19243127",
+          "evidence": "CYP1A2 N-oxidation of AαC forms 2-hydroxyamino-9H-pyrido[2,3-b]indole.",
+          "citation": "Turesky et al., Chem Res Toxicol 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19243127/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -13099,6 +13128,54 @@
           "evidence": "Human AKR1C3 reduces 1-nitropyrene to 1-aminopyrene (PMID:36399404).",
           "citation": "Su et al., Chem Res Toxicol 2022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
+    },
+    {
+      "source": "AalphaC",
+      "target": "CYP1A2",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "AalphaC",
+      "evidence": "Recombinant human CYP1A2 oxidizes AαC (PMID:8801053).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8801053",
+          "pmid": "8801053",
+          "evidence": "Recombinant human CYP1A2 oxidizes AαC (PMID:8801053).",
+          "citation": "Raza et al., Drug Metab Dispos 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8801053/"
+        }
+      ]
+    },
+    {
+      "source": "CYP1A2",
+      "target": "NOH_AalphaC",
+      "type": "PRODUCES",
+      "label": "N-hydroxylation",
+      "carcinogen": "AalphaC",
+      "substrate_node_id": "AalphaC",
+      "evidence": "Recombinant human CYP1A2 forms N-hydroxy-AαC from AαC (PMID:8801053).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8801053",
+          "pmid": "8801053",
+          "evidence": "Recombinant human CYP1A2 forms N-hydroxy-AαC from AαC (PMID:8801053).",
+          "citation": "Raza et al., Drug Metab Dispos 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8801053/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "19243127",
+          "pmid": "19243127",
+          "evidence": "CYP1A2 N-oxidation of AαC forms 2-hydroxyamino-9H-pyrido[2,3-b]indole.",
+          "citation": "Turesky et al., Chem Res Toxicol 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19243127/"
         }
       ]
     }
