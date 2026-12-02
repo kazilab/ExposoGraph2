@@ -12949,6 +12949,44 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/9848110/"
         }
       ]
+    },
+    {
+      "source": "Benzidine",
+      "target": "CYP1A2",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Benzidine",
+      "evidence": "Human CYP1A2 N-hydroxylates benzidine (PMID:37097310).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "37097310",
+          "pmid": "37097310",
+          "evidence": "Human CYP1A2 N-hydroxylates benzidine (PMID:37097310).",
+          "citation": "Habil et al., Arch Toxicol 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37097310/"
+        }
+      ]
+    },
+    {
+      "source": "Benzidine",
+      "target": "NAT1",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Benzidine",
+      "evidence": "Human NAT1 N-acetylates benzidine (PMID:37097310).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "37097310",
+          "pmid": "37097310",
+          "evidence": "Human NAT1 N-acetylates benzidine (PMID:37097310).",
+          "citation": "Habil et al., Arch Toxicol 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37097310/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
