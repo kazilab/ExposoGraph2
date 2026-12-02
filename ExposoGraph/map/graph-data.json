@@ -13216,6 +13216,25 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/23285706/"
         }
       ]
+    },
+    {
+      "source": "AndrogenicAnabolicSteroids",
+      "target": "Testosterone",
+      "type": "SCHEMATIC_LINKAGE",
+      "label": "Testosterone supply",
+      "carcinogen": "AndrogenicAnabolicSteroids",
+      "source_db": "IARC Monographs Vol. 100A",
+      "evidence": "Exogenous androgenic anabolic steroids include testosterone and its esters and supply testosterone to the intracellular androgen pathway.",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC Monographs Vol. 100A",
+          "record_id": "AndrogenicAnabolicSteroids",
+          "evidence": "Androgenic (anabolic) steroids are a Group 2A pharmaceutical exposure. Testosterone and its esters are members of that class and enter the intracellular androgen pathway.",
+          "citation": "IARC Monographs Vol. 100A, Pharmaceuticals (2012)"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
