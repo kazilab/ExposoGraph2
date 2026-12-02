@@ -1829,28 +1829,6 @@
       ]
     },
     {
-      "id": "BaP_diol",
-      "label": "BaP-7,8-diol",
-      "type": "Metabolite",
-      "detail": "Hydrolysis product of the BaP epoxide intermediate.",
-      "reactivity": "Intermediate",
-      "source_db": "Curated showcase",
-      "evidence": "Hydrolysis product of the BaP epoxide intermediate.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "BaP_diol",
-      "canonical_label": "BaP-7,8-diol",
-      "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "BaP_diol",
-          "evidence": "Hydrolysis product of the BaP epoxide intermediate.",
-          "citation": "Curated metabolite entry for BaP-7,8-diol"
-        }
-      ]
-    },
-    {
       "id": "NOH_PhIP",
       "label": "N-hydroxy-PhIP",
       "type": "Metabolite",
@@ -6391,29 +6369,6 @@
           "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
           "citation": "KEGG pathway record for Xenobiotic metabolism by cytochrome P450",
           "url": "https://www.kegg.jp/entry/hsa00980"
-        }
-      ]
-    },
-    {
-      "source": "CYP1A1",
-      "target": "BPDE",
-      "type": "PRODUCES",
-      "label": "Second epoxidation to BPDE",
-      "carcinogen": "BaP",
-      "substrate_node_id": "BaP_diol",
-      "source_db": "PubMed",
-      "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "14633740",
-          "pmid": "14633740",
-          "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/14633740/"
         }
       ]
     },
@@ -12223,24 +12178,6 @@
           "pmid": "10409402",
           "evidence": "Recombinant human CYP1B1 oxidizes benzo[a]pyrene; the 7,8-dihydrodiol is formed when epoxide hydrolase is present (PMID:10409402).",
           "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
-        }
-      ]
-    },
-    {
-      "source": "BaP_diol",
-      "target": "CYP1A1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "BaP_diol",
-      "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "14633740",
-          "pmid": "14633740",
-          "evidence": "Human CYP1A1 epoxidizes benzo[a]pyrene-7,8-dihydrodiol to the diol-epoxide (PMID:14633740).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/14633740/"
         }
       ]
     },
