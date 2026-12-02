@@ -4935,54 +4935,6 @@
       ]
     },
     {
-      "id": "Chrysene",
-      "label": "Chrysene",
-      "type": "Carcinogen",
-      "detail": "Polycyclic aromatic hydrocarbon; IARC Group 2B. Environmental PAH found in tobacco smoke, vehicle exhaust, and grilled foods. Metabolically activated via CYP1A1/CYP1B1 to 1,2-diol-3,4-epoxide.",
-      "group": "PAHs",
-      "carcinogen_group_id": "group_pahs",
-      "iarc": "Group 2B",
-      "source_db": "IARC Monographs Vol. 92",
-      "evidence": "IARC Group 2B; CAS 218-01-9.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "218-01-9",
-      "canonical_label": "Chrysene",
-      "canonical_namespace": "iarc",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs",
-          "record_id": "218-01-9",
-          "evidence": "IARC Group 2B; Vol. 92",
-          "citation": "IARC Monographs Vol. 92"
-        }
-      ]
-    },
-    {
-      "id": "Benzo_b_fluoranthene",
-      "label": "Benzo[b]fluoranthene",
-      "type": "Carcinogen",
-      "detail": "Polycyclic aromatic hydrocarbon; IARC Group 2B. Environmental PAH found in tobacco smoke, vehicle exhaust, and biomass combustion. Metabolically activated via CYP1A1/CYP1B1 to diol-epoxide intermediates.",
-      "group": "PAHs",
-      "carcinogen_group_id": "group_pahs",
-      "iarc": "Group 2B",
-      "source_db": "IARC Monographs Vol. 92",
-      "evidence": "IARC Group 2B; CAS 205-99-2.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "205-99-2",
-      "canonical_label": "Benzo[b]fluoranthene",
-      "canonical_namespace": "iarc",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs",
-          "record_id": "205-99-2",
-          "evidence": "IARC Group 2B; Vol. 92",
-          "citation": "IARC Monographs Vol. 92"
-        }
-      ]
-    },
-    {
       "id": "Naphthalene",
       "label": "Naphthalene",
       "type": "Carcinogen",
@@ -11012,22 +10964,6 @@
       "provenance": []
     },
     {
-      "source": "Chrysene",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "Benzo_b_fluoranthene",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "CYP2F1",
       "target": "Naphthalene_1_2_oxide",
       "type": "PRODUCES",
@@ -12611,20 +12547,6 @@
     {
       "source": "group_pahs",
       "target": "Benz_a_anthracene",
-      "type": "INCLUDES",
-      "label": "Group membership: PAHs",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_pahs",
-      "target": "Benzo_b_fluoranthene",
-      "type": "INCLUDES",
-      "label": "Group membership: PAHs",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_pahs",
-      "target": "Chrysene",
       "type": "INCLUDES",
       "label": "Group membership: PAHs",
       "evidence": "Carcinogen group membership derived from the member node's group value."

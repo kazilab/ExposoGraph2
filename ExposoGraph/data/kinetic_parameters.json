@@ -107,7 +107,7 @@
     "group_pahs": {
       "class_kind": "carcinogen_group",
       "carcinogen_group_id": "group_pahs",
-      "member_carcinogen_ids": ["BaP", "Benz_a_anthracene", "Benzo_b_fluoranthene", "Chrysene", "Dibenz_ah_anthracene", "Naphthalene"],
+      "member_carcinogen_ids": ["BaP", "Benz_a_anthracene", "Dibenz_ah_anthracene", "Naphthalene"],
       "graph_group": "PAHs",
       "index_carcinogen": "Benzo[a]pyrene",
       "description": "Polycyclic aromatic hydrocarbons — require metabolic activation to reactive diol-epoxide intermediates",

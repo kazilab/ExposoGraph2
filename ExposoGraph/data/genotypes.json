@@ -353,8 +353,6 @@
           "risk_folds": {
             "BaP": 1.8,
             "Benz_a_anthracene": 1.8,
-            "Benzo_b_fluoranthene": 1.8,
-            "Chrysene": 1.8,
             "Dibenz_ah_anthracene": 1.8,
             "PhIP": 1.5
           }
