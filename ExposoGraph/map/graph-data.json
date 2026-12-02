@@ -13368,6 +13368,26 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/8910947/"
         }
       ]
+    },
+    {
+      "source": "NDEA",
+      "target": "CYP2E1",
+      "type": "SUBSTRATE_OF",
+      "label": "Activation",
+      "carcinogen": "NDEA",
+      "evidence": "Human CYP2E1 activates N-nitrosodiethylamine to mutagenic products (PMID:10837014).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10837014",
+          "pmid": "10837014",
+          "evidence": "Human CYP2E1 expressed in YG7108 cells activates NDEA.",
+          "citation": "Kushida et al., Carcinogenesis 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10837014/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
