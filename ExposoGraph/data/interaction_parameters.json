@@ -504,18 +504,6 @@
           "provenance_ref": "parameter_provenance.json#pairs/CYP2E1/chloroform",
           "Ki_uM": 400.0
         },
-        "styrene": {
-          "source_node_id": "styrene",
-          "Km_uM": 70,
-          "Vmax_relative": 0.7,
-          "relative_priority": 3,
-          "product": "styrene_7_8_oxide",
-          "product_carcinogenic": true,
-          "notes": "Km ~70 uM; activates to styrene-7,8-oxide genotoxic metabolite",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2E1/styrene",
-          "Ki_uM": 120.0
-        },
         "trichloroethylene": {
           "source_node_id": "TCE",
           "Km_uM": 12,
@@ -614,18 +602,6 @@
           "notes": "Heterocyclic amine from cooked beef; N-hydroxylation is activation step",
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/CYP1A2/MeIQx"
-        },
-        "phenacetin": {
-          "source_node_id": "phenacetin",
-          "Km_uM": 50,
-          "Vmax_relative": 0.9,
-          "relative_priority": 2,
-          "product": "acetaminophen",
-          "product_carcinogenic": false,
-          "notes": "Classic CYP1A2 O-deethylation probe substrate",
-          "assumed_ki": false,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP1A2/phenacetin",
-          "Ki_uM": 50.0
         },
         "4_aminobiphenyl": {
           "source_node_id": "4ABP",
@@ -939,17 +915,6 @@
           "notes": "Classic pulmonary CYP2F1 substrate; relevant for inhaled fuels and PAH mixtures.",
           "assumed_ki": true,
           "provenance_ref": "parameter_provenance.json#pairs/CYP2F1/naphthalene"
-        },
-        "styrene": {
-          "source_node_id": "styrene",
-          "Km_uM": 25.0,
-          "Vmax_relative": 0.45,
-          "relative_priority": 3,
-          "product": "styrene_7_8_oxide",
-          "product_carcinogenic": true,
-          "notes": "Pulmonary styrene activation; relevant for occupational inhalation",
-          "assumed_ki": true,
-          "provenance_ref": "parameter_provenance.json#pairs/CYP2F1/styrene"
         }
       }
     }

@@ -163,17 +163,6 @@
         "ki_reference": null,
         "notes": "Human liver chloroform oxidation is attributed primarily to CYP2E1; competitive Ki versus p-nitrophenol was not validated in this provenance pass."
       },
-      "styrene": {
-        "source_node_id": "styrene",
-        "km_source": "PMID:8452475; DOI:10.1007/BF02072030",
-        "km_confidence": "high",
-        "vmax_source": "PMID:8452475; DOI:10.1007/BF02072030",
-        "vmax_confidence": "medium",
-        "ki_status": "curated",
-        "ki_value_uM": 120.0,
-        "ki_reference": "PMID:8452475; DOI:10.1007/BF02072030 \u2014 Ki estimated from competitive styrene/benzene data",
-        "notes": "Primary CYP2E1 styrene-7,8-oxide pathway"
-      },
       "trichloroethylene": {
         "source_node_id": "TCE",
         "km_source": "PMID:1664256; DOI:10.1021/TX00020A008",
@@ -242,17 +231,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "2-amino-3,8-dimethylimidazo[4,5-f]quinoxaline"
-      },
-      "phenacetin": {
-        "source_node_id": "phenacetin",
-        "km_source": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696",
-        "km_confidence": "high",
-        "vmax_source": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696",
-        "vmax_confidence": "high",
-        "ki_status": "curated",
-        "ki_value_uM": 50.0,
-        "ki_reference": "PMID:2813353; DOI:10.1073/PNAS.86.20.7696 \u2014 self-inhibition Ki equivalent to Km for N-deethylation",
-        "notes": "Historic CYP1A2 probe; withdrawn clinically"
       },
       "4_aminobiphenyl": {
         "source_node_id": "4ABP",
@@ -448,17 +426,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "Classic CYP2F1 substrate; basis for pulmonary Clara-cell toxicity"
-      },
-      "styrene": {
-        "source_node_id": "styrene",
-        "km_source": "PMID:7696548; DOI:10.1021/TX00042A026",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:7696548; DOI:10.1021/TX00042A026",
-        "vmax_confidence": "low",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Pulmonary styrene-7,8-oxide pathway"
       }
     },
 

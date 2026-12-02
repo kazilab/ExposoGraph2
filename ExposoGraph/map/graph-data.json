@@ -3668,18 +3668,6 @@
       "provenance": []
     },
     {
-      "id": "Urethane",
-      "label": "Urethane (ethyl carbamate)",
-      "type": "Carcinogen",
-      "detail": "Ethyl carbamate; natural contaminant of fermented foods and alcoholic beverages, especially stone-fruit brandies, sake, sherry, and bread crust. In mice, CYP2E1 oxidizes ethyl carbamate to vinyl carbamate and vinyl carbamate to the epoxide (PMID:20205516). IARC Monograph Vol 96 (2010).",
-
-      "iarc": "Group 2A",
-      "exposure": "alcoholic beverages (stone-fruit brandies, sake, sherry), fermented foods, bread crust",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "Acrolein",
       "label": "Acrolein",
       "type": "Carcinogen",
@@ -3761,26 +3749,6 @@
       "detail": "(E)-4-Hydroxy-2-nonenal; the most reactive major product of omega-6 polyunsaturated fatty-acid peroxidation. Not IARC-evaluated; endogenous lipid peroxidation product. Bifunctional Michael acceptor that forms exocyclic 1,N2-propano-dG (HNE-dG) adducts, preferentially at methylated CpG sites (a molecular link between oxidative stress and TP53 hotspot mutations). Detoxified by GSTP1 glutathione conjugation and ALDH2 oxidation. References: Esterbauer, Schaur & Zollner, Free Radic Biol Med 1991 (PMID:1937131); Hu et al., Carcinogenesis 2002 (PMID:12419825).",
       "iarc": "Not IARC-evaluated (endogenous lipid peroxidation product)",
       "exposure": "endogenous omega-6 lipid peroxidation, oxidative stress, alcoholic steatohepatitis",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Vinyl_carbamate",
-      "label": "Vinyl carbamate",
-      "type": "Metabolite",
-      "detail": "In mice, CYP2E1 oxidizes ethyl carbamate to vinyl carbamate, then oxidizes vinyl carbamate to the epoxide (PMID:20205516).",
-      "reactivity": "Intermediate",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Vinyl_carbamate_epoxide",
-      "label": "Vinyl carbamate epoxide",
-      "type": "Metabolite",
-      "detail": "Ultimate mutagenic metabolite of urethane; alkylates dA and dC to yield etheno-DNA adducts equivalent to those formed by vinyl chloride (PMID:20205516).",
-      "reactivity": "Very High",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -5136,29 +5104,6 @@
       "provenance": []
     },
     {
-      "id": "phenacetin",
-      "label": "Phenacetin",
-      "type": "Carcinogen",
-      "detail": "Analgesic pharmaceutical, withdrawn from the market, and the classic CYP1A2 O-deethylation probe. IARC Group 1.",
-      "iarc": "Group 1",
-      "source_db": "IARC Monographs",
-      "evidence": "IARC Group 1; Vol. 24, Suppl. 7, Vol. 100A; CAS 62-44-2.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "62-44-2",
-      "canonical_label": "Phenacetin",
-      "canonical_namespace": "iarc",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs",
-          "record_id": "62-44-2",
-          "evidence": "IARC Group 1; Vol. 24, Suppl. 7, Vol. 100A; CAS 62-44-2.",
-          "citation": "IARC Monographs Vol. 24, Suppl. 7, Vol. 100A",
-          "url": "https://monographs.iarc.who.int/list-of-classifications"
-        }
-      ]
-    },
-    {
       "id": "sterigmatocystin",
       "label": "Sterigmatocystin",
       "type": "Carcinogen",
@@ -5179,29 +5124,6 @@
           "record_id": "10048-13-2",
           "evidence": "IARC Group 2B; Vol. 10, Suppl. 7; CAS 10048-13-2.",
           "citation": "IARC Monographs Vol. 10, Suppl. 7",
-          "url": "https://monographs.iarc.who.int/list-of-classifications"
-        }
-      ]
-    },
-    {
-      "id": "styrene",
-      "label": "Styrene",
-      "type": "Carcinogen",
-      "detail": "Aromatic vinyl monomer used in plastics and rubber manufacturing, bioactivated to a genotoxic epoxide. IARC Group 2A.",
-      "iarc": "Group 2A",
-      "source_db": "IARC Monographs",
-      "evidence": "IARC Group 2A; Vol. 60, Vol. 82, Vol. 121; CAS 100-42-5.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "100-42-5",
-      "canonical_label": "Styrene",
-      "canonical_namespace": "iarc",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs",
-          "record_id": "100-42-5",
-          "evidence": "IARC Group 2A; Vol. 60, Vol. 82, Vol. 121; CAS 100-42-5.",
-          "citation": "IARC Monographs Vol. 60, Vol. 82, Vol. 121",
           "url": "https://monographs.iarc.who.int/list-of-classifications"
         }
       ]
@@ -6501,25 +6423,6 @@
       ]
     },
     {
-      "source": "CYP2E1",
-      "target": "Vinyl_carbamate",
-      "type": "PRODUCES",
-      "carcinogen": "Urethane",
-      "substrate_node_id": "Urethane",
-      "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "20205516",
-          "pmid": "20205516",
-          "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
-        }
-      ]
-    },
-    {
       "source": "CYP2F1",
       "target": "hsa00980",
       "type": "PATHWAY",
@@ -6963,20 +6866,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "Vinyl_carbamate_epoxide",
-      "target": "GSTT1",
-      "type": "DETOXIFIED_BY",
-      "carcinogen": "Urethane",
-      "evidence": "GSH conjugation of vinyl-carbamate epoxide; GSTT1-null allele elevates etheno-adduct burden (IARC Monograph 96)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "GSH conjugation of vinyl-carbamate epoxide; GSTT1-null allele elevates etheno-adduct burden (IARC Monograph 96)"
-        }
-      ]
     },
     {
       "source": "GSTP1",
@@ -9364,34 +9253,6 @@
       "provenance": []
     },
     {
-      "source": "Vinyl_carbamate_epoxide",
-      "target": "etheno_dA",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "Urethane",
-      "evidence": "Forms 1,N6-etheno-dA adducts mechanistically identical to vinyl-chloride chemistry (PMID:20205516; IARC Monograph 96)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Forms 1,N6-etheno-dA adducts mechanistically identical to vinyl-chloride chemistry (PMID:20205516; IARC Monograph 96)"
-        }
-      ]
-    },
-    {
-      "source": "Vinyl_carbamate_epoxide",
-      "target": "etheno_dC",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "Urethane",
-      "evidence": "Forms 3,N4-etheno-dC adducts detected in liver and lung of urethane-exposed rodents (PMID:20205516)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Forms 3,N4-etheno-dC adducts detected in liver and lung of urethane-exposed rodents (PMID:20205516)"
-        }
-      ]
-    },
-    {
       "source": "PCB_non_dioxin",
       "target": "CAR",
       "type": "AGONIZES",
@@ -11096,25 +10957,6 @@
       ]
     },
     {
-      "source": "styrene",
-      "target": "CYP2E1",
-      "type": "SUBSTRATE_OF",
-      "label": "Styrene is a substrate of CYP2E1",
-      "carcinogen": "styrene",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "evidence": "CYP2E1 is the main isoform for styrene metabolism at low concentration in human liver microsomes (PMID:9253143).",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "9253143",
-          "pmid": "9253143",
-          "evidence": "CYP2E1 is the main isoform for styrene metabolism at low concentration in human liver microsomes (PMID:9253143).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/9253143/"
-        }
-      ]
-    },
-    {
       "source": "NNK",
       "target": "AKR1C2",
       "type": "SUBSTRATE_OF",
@@ -11206,25 +11048,6 @@
       "evidence": "Benzo[a]pyrene is a metabolic substrate of CYP1A2."
     },
     {
-      "source": "phenacetin",
-      "target": "CYP1A2",
-      "type": "SUBSTRATE_OF",
-      "label": "O-deethylation to acetaminophen",
-      "carcinogen": "phenacetin",
-      "evidence": "CYP1A2 O-deethylates phenacetin to acetaminophen, the index reaction for this enzyme (PMID:8986010).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "8986010",
-          "pmid": "8986010",
-          "evidence": "CYP1A2 O-deethylates phenacetin to acetaminophen, the index reaction for this enzyme (PMID:8986010).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/8986010/"
-        }
-      ]
-    },
-    {
       "source": "PhIP",
       "target": "CYP1A1",
       "type": "SUBSTRATE_OF",
@@ -11288,25 +11111,6 @@
       ]
     },
     {
-      "source": "styrene",
-      "target": "CYP2F1",
-      "type": "SUBSTRATE_OF",
-      "label": "Styrene is a substrate of CYP2F1",
-      "carcinogen": "styrene",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "evidence": "cDNA-expressed human lung CYP2F1 forms styrene glycol from styrene (PMID:7696548).",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "7696548",
-          "pmid": "7696548",
-          "evidence": "cDNA-expressed human lung CYP2F1 forms styrene glycol from styrene (PMID:7696548).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/7696548/"
-        }
-      ]
-    },
-    {
       "source": "methylene_chloride",
       "target": "GSTT1",
       "type": "SUBSTRATE_OF",
@@ -11341,25 +11145,6 @@
           "pmid": "11511186",
           "evidence": "Human GST T1 conjugates methyl chloride in vitro (PMID:11511186).",
           "url": "https://pubmed.ncbi.nlm.nih.gov/11511186/"
-        }
-      ]
-    },
-    {
-      "source": "CYP2E1",
-      "target": "Vinyl_carbamate_epoxide",
-      "type": "PRODUCES",
-      "carcinogen": "Urethane",
-      "substrate_node_id": "Vinyl_carbamate",
-      "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "20205516",
-          "pmid": "20205516",
-          "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
         }
       ]
     },
@@ -11594,24 +11379,6 @@
       ]
     },
     {
-      "source": "Urethane",
-      "target": "CYP2E1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Urethane",
-      "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "20205516",
-          "pmid": "20205516",
-          "evidence": "In mice, CYP2E1 mediates oxidation of ethyl carbamate to vinyl carbamate (PMID:20205516).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
-        }
-      ]
-    },
-    {
       "source": "HMF",
       "target": "SULT1A1",
       "type": "SUBSTRATE_OF",
@@ -11626,24 +11393,6 @@
           "evidence": "Sulfo conjugation of the benzylic alcohol of 5-hydroxymethylfurfural yields 5-sulfoxymethylfurfural.",
           "citation": "Monien et al., Chem Res Toxicol 2012",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22563731/"
-        }
-      ]
-    },
-    {
-      "source": "Vinyl_carbamate",
-      "target": "CYP2E1",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Vinyl_carbamate",
-      "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "20205516",
-          "pmid": "20205516",
-          "evidence": "In mice, CYP2E1 mediates oxidation of vinyl carbamate to the epoxide (PMID:20205516).",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20205516/"
         }
       ]
     },
