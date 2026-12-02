@@ -13274,6 +13274,26 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/21764772/"
         }
       ]
+    },
+    {
+      "source": "AFB1_Gua",
+      "target": "XPA",
+      "type": "REPAIRED_BY",
+      "label": "NER removal",
+      "carcinogen": "AFB1",
+      "evidence": "AFB1-N7-guanine is removed enzymatically in normal human fibroblasts but only spontaneously in xeroderma pigmentosum group A cells, which the authors interpret as nucleotide excision repair (PMID:6796265).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "6796265",
+          "pmid": "6796265",
+          "evidence": "Enzymatic removal of AFB1-N7-Gua in normal fibroblasts is absent in XPA cells.",
+          "citation": "Leadon et al., 1981",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6796265/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
