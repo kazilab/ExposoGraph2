@@ -13197,6 +13197,25 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/7554070/"
         }
       ]
+    },
+    {
+      "source": "Furfural",
+      "target": "ALDH1A1",
+      "type": "DETOXIFIED_BY",
+      "carcinogen": "Furfural",
+      "evidence": "Recombinant ALDH1A1 oxidizes furfural (PMID:23285706).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "23285706",
+          "pmid": "23285706",
+          "evidence": "Recombinant ALDH1A1 oxidizes furfural (PMID:23285706).",
+          "citation": "Sołobodowska et al., Acta Pol Pharm 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23285706/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
