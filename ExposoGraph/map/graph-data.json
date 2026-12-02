@@ -4953,33 +4953,6 @@
       ]
     },
     {
-      "id": "DBA_diol_epoxide",
-      "label": "Dibenz[a,h]anthracene bis-diol-epoxide",
-      "type": "Metabolite",
-      "detail": "Ultimate carcinogenic metabolite; 3,4,10,11-bis-diol-epoxide forming DNA adducts. PMID:8439967",
-      "reactivity": "High",
-      "source_db": "PubMed",
-      "evidence": "Bis-diol-epoxide pathway; Cancer Res 1993",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "8439967",
-          "evidence": "Bis-diol-epoxide pathway; Cancer Res 1993"
-        }
-      ]
-    },
-    {
-      "id": "DBA_dG",
-      "label": "DBA-DNA adduct",
-      "type": "DNA_Adduct",
-      "detail": "DNA adduct formed by dibenz[a,h]anthracene bis-diol-epoxide; major adduct from bay-region activation.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "Benz_a_anthracene",
       "label": "Benz[a]anthracene",
       "type": "Carcinogen",
@@ -5002,33 +4975,6 @@
           "citation": "IARC Monographs Vol. 92, Suppl. 7"
         }
       ]
-    },
-    {
-      "id": "BaA_diol_epoxide",
-      "label": "Benz[a]anthracene diol-epoxide",
-      "type": "Metabolite",
-      "detail": "Bay-region diol-epoxide formed by epoxidation of benz[a]anthracene 3,4-dihydrodiol. The 3,4-diol-1,2-epoxides are the highly mutagenic bay-region derivatives (PMID:331315).",
-      "reactivity": "High",
-      "source_db": "PubMed",
-      "evidence": "The 1,2-epoxides of benz[a]anthracene trans-3,4-dihydrodiol are the highly mutagenic bay-region derivatives (PMID:331315).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "331315",
-          "evidence": "The 1,2-epoxides of benz[a]anthracene trans-3,4-dihydrodiol are the highly mutagenic bay-region derivatives (PMID:331315)."
-        }
-      ]
-    },
-    {
-      "id": "BaA_dG",
-      "label": "BaA-DNA adduct",
-      "type": "DNA_Adduct",
-      "detail": "DNA adduct formed by benz[a]anthracene diol-epoxide.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "Chrysene",
@@ -5055,33 +5001,6 @@
       ]
     },
     {
-      "id": "Chrysene_diol_epoxide",
-      "label": "Chrysene-1,2-diol-3,4-epoxide",
-      "type": "Metabolite",
-      "detail": "Ultimate carcinogenic diol-epoxide metabolite; also forms triol-epoxide pathway. PMID:6652874",
-      "reactivity": "High",
-      "source_db": "PubMed",
-      "evidence": "Triol-epoxide pathway; Carcinogenesis 1983",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "6652874",
-          "evidence": "Triol-epoxide pathway; Carcinogenesis 1983"
-        }
-      ]
-    },
-    {
-      "id": "Chrysene_dG",
-      "label": "Chrysene-DNA adduct",
-      "type": "DNA_Adduct",
-      "detail": "DNA adduct formed by chrysene diol-epoxide.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "Benzo_b_fluoranthene",
       "label": "Benzo[b]fluoranthene",
       "type": "Carcinogen",
@@ -5104,33 +5023,6 @@
           "citation": "IARC Monographs Vol. 92"
         }
       ]
-    },
-    {
-      "id": "BbF_diol_epoxide",
-      "label": "Benzo[b]fluoranthene diol-epoxide",
-      "type": "Metabolite",
-      "detail": "11,12-Epoxy-9,10,11,12-tetrahydro-5,9,10-trihydroxybenzo[b]fluoranthene (Polycyclic Aromatic Compounds, Vol 6, 1994).",
-      "reactivity": "High",
-      "source_db": "Polycyclic Aromatic Compounds",
-      "evidence": "11,12-Epoxy-9,10,11,12-tetrahydro-5,9,10-trihydroxybenzo[b]fluoranthene; Vol 6, 1994",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "Polycyclic Aromatic Compounds",
-          "record_id": "BbF_epoxide",
-          "evidence": "11,12-Epoxy-9,10,11,12-tetrahydro-5,9,10-trihydroxybenzo[b]fluoranthene; Vol 6, 1994"
-        }
-      ]
-    },
-    {
-      "id": "BbF_dG",
-      "label": "BbF-DNA adduct",
-      "type": "DNA_Adduct",
-      "detail": "DNA adduct formed by benzo[b]fluoranthene diol-epoxide; primarily guanine adducts.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "id": "Naphthalene",
@@ -11133,40 +11025,12 @@
       ]
     },
     {
-      "source": "DBA_diol_epoxide",
-      "target": "DBA_dG",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "Dibenz_ah_anthracene",
-      "evidence": "Bis-diol-epoxide forms DNA adducts; PMID:8439967",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Bis-diol-epoxide forms DNA adducts; PMID:8439967"
-        }
-      ]
-    },
-    {
       "source": "Dibenz_ah_anthracene",
       "target": "hsa05204",
       "type": "PATHWAY",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "BaA_diol_epoxide",
-      "target": "BaA_dG",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "Benz_a_anthracene",
-      "evidence": "Diol-epoxide forms DNA adducts; PMID:22282977",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Diol-epoxide forms DNA adducts; PMID:22282977"
-        }
-      ]
     },
     {
       "source": "Benz_a_anthracene",
@@ -11177,40 +11041,12 @@
       "provenance": []
     },
     {
-      "source": "Chrysene_diol_epoxide",
-      "target": "Chrysene_dG",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "Chrysene",
-      "evidence": "Diol-epoxide and triol-epoxide form DNA adducts; PMID:6652874",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Diol-epoxide and triol-epoxide form DNA adducts; PMID:6652874"
-        }
-      ]
-    },
-    {
       "source": "Chrysene",
       "target": "hsa05204",
       "type": "PATHWAY",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "BbF_diol_epoxide",
-      "target": "BbF_dG",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "Benzo_b_fluoranthene",
-      "evidence": "Diol-epoxide forms DNA adducts; Polycyclic Aromatic Compounds 1994",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Diol-epoxide forms DNA adducts; Polycyclic Aromatic Compounds 1994"
-        }
-      ]
     },
     {
       "source": "Benzo_b_fluoranthene",
