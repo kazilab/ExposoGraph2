@@ -3429,16 +3429,6 @@
       ]
     },
     {
-      "id": "DCVC",
-      "label": "DCVC",
-      "type": "Metabolite",
-      "detail": "S-(1,2-dichlorovinyl)-L-cysteine. Beta-elimination yields a thiol that forms renal DNA damage; VHL mutations occur in the associated kidney cancers (PMID:20663906).",
-      "reactivity": "High",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "Chloral_hydrate",
       "label": "Chloral hydrate",
       "type": "Metabolite",
@@ -3473,16 +3463,6 @@
       "label": "N2-ethylidene-dG",
       "type": "DNA_Adduct",
       "detail": "Acetaldehyde-DNA adduct; forms interstrand crosslinks (ICLs) requiring Fanconi anemia pathway repair.",
-      "reactivity": "High",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Renal_DNA_damage",
-      "label": "Renal DNA damage",
-      "type": "DNA_Adduct",
-      "detail": "DCVC-derived DCVT thiol forms DNA adducts in renal proximal tubule; associated with VHL tumor suppressor mutations in renal cell carcinoma.",
       "reactivity": "High",
       "origin": "imported",
       "match_status": "unmatched",
@@ -9057,20 +9037,6 @@
       "provenance": [
         {
           "evidence": "Dominant guanine methylation product from MNU; repaired by BER after spontaneous depurination (PMID:1912317)"
-        }
-      ]
-    },
-    {
-      "source": "DCVC",
-      "target": "Renal_DNA_damage",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "TCE",
-      "evidence": "DCVT thiol forms DNA adducts; VHL mutations in RCC (PMID:20663906)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "DCVT thiol forms DNA adducts; VHL mutations in RCC (PMID:20663906)"
         }
       ]
     },
