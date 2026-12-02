@@ -13178,6 +13178,25 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/19243127/"
         }
       ]
+    },
+    {
+      "source": "sterigmatocystin",
+      "target": "CYP3A4",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "sterigmatocystin",
+      "evidence": "Human CYP3A4 activates sterigmatocystin (PMID:7554070).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "7554070",
+          "pmid": "7554070",
+          "evidence": "Human CYP3A4 activates sterigmatocystin (PMID:7554070).",
+          "citation": "Yamazaki et al., Carcinogenesis 1995",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7554070/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
