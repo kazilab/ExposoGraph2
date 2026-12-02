@@ -13235,6 +13235,26 @@
           "citation": "IARC Monographs Vol. 100A, Pharmaceuticals (2012)"
         }
       ]
+    },
+    {
+      "source": "Testosterone",
+      "target": "SRD5A2",
+      "type": "SUBSTRATE_OF",
+      "label": "5alpha-reduction",
+      "carcinogen": "AndrogenicAnabolicSteroids",
+      "evidence": "Human SRD5A2 reduces testosterone to 5α-dihydrotestosterone (PMID:33110062).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "33110062",
+          "pmid": "33110062",
+          "evidence": "Human SRD5A2 catalyzes reduction of testosterone to dihydrotestosterone.",
+          "citation": "Xiao et al., Nat Commun 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33110062/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
