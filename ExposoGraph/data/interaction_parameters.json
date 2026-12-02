@@ -80,8 +80,8 @@
           "requested_pair_count_estimate": 16,
           "already_parameterized_enzymes": ["CYP1B1", "CYP2A6"],
           "already_parameterized_pair_count": 10,
-          "pending_enzymes": ["CYP3A5", "EPHX1"],
-          "notes": "CYP1B1 and CYP2A6 are already in the competitive inhibition matrix; CYP3A5 and EPHX1 remain to be curated."
+          "pending_enzymes": ["CYP3A5"],
+          "notes": "CYP1B1 and CYP2A6 are already in the competitive inhibition matrix; CYP3A5 remains to be curated."
         },
         "alcohol_aldehyde": {
           "requested_pair_count_estimate": 7,
@@ -295,14 +295,6 @@
             "rationale": "Direct CYP3A4 mycotoxin substrate already present in the competition layer."
           },
           {
-            "enzyme": "EPHX1",
-            "requested_substrate": "BaP-7,8-epoxide",
-            "canonical_substrate": "BaP_7_8_epoxide",
-            "current_status": "missing",
-            "recommended_action": "add_as_direct_substrate",
-            "rationale": "EPHX1 hydrolyzes the reactive epoxide, so the epoxide is the direct competition substrate."
-          },
-          {
             "enzyme": "GSTM1",
             "requested_substrate": "BPDE",
             "canonical_substrate": "BPDE",
@@ -433,14 +425,6 @@
             "current_status": "missing",
             "recommended_action": "exclude_from_competition_matrix",
             "rationale": "CYP2E1 produces acetaldehyde from ethanol; acetaldehyde belongs in aldehyde-detoxification layers rather than as a CYP2E1 competition substrate."
-          },
-          {
-            "enzyme": "EPHX1",
-            "requested_substrate": "BaP-7,8-diol",
-            "canonical_substrate": "BaP_7_8_diol",
-            "current_status": "product_not_substrate",
-            "recommended_action": "exclude_from_competition_matrix",
-            "rationale": "EPHX1 hydrolyzes the epoxide to the diol; the diol is the product, not the substrate."
           }
         ]
       }

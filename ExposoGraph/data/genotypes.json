@@ -359,37 +359,6 @@
         }
       }
     },
-    "EPHX1": {
-      "phenotypes": {
-        "slow": {
-          "aliases": [
-            "pm",
-            "slow"
-          ],
-          "activity_fraction": 0.4,
-          "exposure_match": "EPHX1_low_activity_Y113H",
-          "risk_folds": {
-            "BaP": 1.7
-          },
-          "note": "Y113H slow retains about 40% activity. Hassett 1994; Smith 1997."
-        },
-        "intermediate": {
-          "aliases": [
-            "im",
-            "intermediate"
-          ],
-          "activity_fraction": 0.7
-        },
-        "rapid": {
-          "aliases": [
-            "rm",
-            "rapid",
-            "fast"
-          ],
-          "activity_fraction": 1.3
-        }
-      }
-    },
     "NQO1": {
       "phenotypes": {
         "reference": {

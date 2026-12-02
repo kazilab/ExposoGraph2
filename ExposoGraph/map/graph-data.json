@@ -693,48 +693,6 @@
       ]
     },
     {
-      "id": "EPHX1",
-      "label": "EPHX1",
-      "type": "Enzyme",
-      "detail": "Microsomal epoxide hydrolase; hydrolyzes arene oxides and aliphatic epoxides, on both activation and detoxification paths",
-      "phase": "I",
-      "role": "Mixed",
-      "source_db": "NCBI Gene; GTEx via HPA; ClinPGx",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "liver, lung",
-      "activity_score": 1.25,
-      "tier": 1,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "EPHX1",
-      "canonical_label": "EPHX1",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
-        {
-          "source_db": "NCBI Gene",
-          "record_id": "2052",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for EPHX1 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/2052"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "EPHX1",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "liver, lung",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for EPHX1",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "ClinPGx",
-          "record_id": "PA27829",
-          "evidence": "Pharmacogenomics and xenobiotic-response gene resource.",
-          "citation": "ClinPGx gene resource for EPHX1",
-          "url": "https://www.clinpgx.org/gene/PA27829"
-        }
-      ]
-    },
-    {
       "id": "CYP17A1",
       "label": "CYP17A1",
       "type": "Enzyme",
