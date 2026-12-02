@@ -2013,28 +2013,6 @@
       ]
     },
     {
-      "id": "Benzene_oxide",
-      "label": "Benzene oxide",
-      "type": "Metabolite",
-      "detail": "Early benzene oxidation product linked to downstream quinone chemistry.",
-      "reactivity": "Intermediate",
-      "source_db": "Curated showcase",
-      "evidence": "Early benzene oxidation product linked to downstream quinone chemistry.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "Benzene_oxide",
-      "canonical_label": "Benzene oxide",
-      "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "Benzene_oxide",
-          "evidence": "Early benzene oxidation product linked to downstream quinone chemistry.",
-          "citation": "Curated metabolite entry for Benzene oxide"
-        }
-      ]
-    },
-    {
       "id": "HQ",
       "label": "Hydroquinone",
       "type": "Metabolite",
@@ -6989,18 +6967,6 @@
           "evidence": "GSH conjugation; GSTM1-null correlates with elevated mustard-adduct burden in exposed veterans (IARC Monograph 100F)"
         }
       ]
-    },
-    {
-      "source": "Benzene_oxide",
-      "target": "GSTT1",
-      "type": "DETOXIFIED_BY",
-      "label": "GSH conjugation",
-      "carcinogen": "Benzene",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "DETOXIFIED_BY",
-      "canonical_namespace": "schema",
-      "provenance": []
     },
     {
       "source": "Chloroethylene_oxide",

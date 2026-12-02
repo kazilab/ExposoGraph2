@@ -741,17 +741,6 @@
             "notes": "NQO1 (NAD(P)H quinone oxidoreductase) reduces benzoquinone to less reactive hydroquinone. NQO1*2 null variant associated with increased benzene toxicity. Quantitative kinetics not in provided data.",
             "sources": ["Literature estimates"],
             "tissue_expression": ["liver", "bone_marrow", "lung"]
-          },
-          "GSTT1": {
-            "source_node_id": "Benzene_oxide",
-            "target_node_id": "GSTT1",
-            "dormant": true,
-            "reaction": "Benzene oxide → Benzene-GSH (detoxification)",
-            "CLint_relative": "low_to_moderate",
-            "confidence": "low",
-            "notes": "GSTT1-null associated with benzene hematotoxicity. Quantitative kinetics not provided.",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["liver", "erythrocyte"]
           }
         }
       }
