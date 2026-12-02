@@ -13025,6 +13025,44 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
         }
       ]
+    },
+    {
+      "source": "Benz_a_anthracene",
+      "target": "CYP1A1",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Benz_a_anthracene",
+      "evidence": "Human CYP1A1 activates benz[a]anthracene to genotoxic products (PMID:11502724).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11502724",
+          "pmid": "11502724",
+          "evidence": "Human CYP1A1 activates benz[a]anthracene to genotoxic products (PMID:11502724).",
+          "citation": "Shimada et al., Drug Metab Dispos 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11502724/"
+        }
+      ]
+    },
+    {
+      "source": "Benz_a_anthracene",
+      "target": "CYP1B1",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Benz_a_anthracene",
+      "evidence": "Human CYP1B1 activates benz[a]anthracene to genotoxic products (PMID:11502724).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11502724",
+          "pmid": "11502724",
+          "evidence": "Human CYP1B1 activates benz[a]anthracene to genotoxic products (PMID:11502724).",
+          "citation": "Shimada et al., Drug Metab Dispos 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11502724/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
