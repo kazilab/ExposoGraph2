@@ -13347,6 +13347,27 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
+    },
+    {
+      "source": "CYP2E1",
+      "target": "Chloroethylene_oxide",
+      "type": "PRODUCES",
+      "label": "Oxidation",
+      "carcinogen": "VinylChloride",
+      "substrate_node_id": "VinylChloride",
+      "evidence": "CYP2E1 biotransforms vinyl chloride to DNA-reactive chloroethylene oxide (PMID:8910947).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8910947",
+          "pmid": "8910947",
+          "evidence": "Vinyl chloride is biotransformed by CYP2E1 to DNA-reactive chloroethylene oxide.",
+          "citation": "Whysner et al., Pharmacol Ther 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8910947/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
