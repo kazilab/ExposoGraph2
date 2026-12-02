@@ -5799,6 +5799,39 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/19243127/"
         }
       ]
+    },
+    {
+      "id": "TDG",
+      "label": "TDG",
+      "type": "Enzyme",
+      "detail": "Mismatch-specific thymine-DNA glycosylase. Excises 3,N4-ethenocytosine in base-excision repair (PMID:10626225).",
+      "group": "DNA Repair (BER)",
+      "role": "Repair",
+      "source_db": "NCBI Gene",
+      "evidence": "Human thymine-DNA glycosylase; NCBI Gene 6996. Excises 3,N4-ethenocytosine (PMID:10626225).",
+      "tier": 2,
+      "origin": "seeded",
+      "match_status": "canonical",
+      "canonical_id": "TDG",
+      "canonical_label": "TDG",
+      "canonical_namespace": "ncbi_gene",
+      "provenance": [
+        {
+          "source_db": "NCBI Gene",
+          "record_id": "6996",
+          "evidence": "Human thymine DNA glycosylase.",
+          "citation": "NCBI Gene record for TDG (Homo sapiens)",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/6996"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10626225",
+          "pmid": "10626225",
+          "evidence": "Human mismatch-specific thymine-DNA glycosylase excises 3,N4-ethenocytosine.",
+          "citation": "Saparbaev and Laval, IARC Sci Publ 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -13292,6 +13325,26 @@
           "evidence": "Enzymatic removal of AFB1-N7-Gua in normal fibroblasts is absent in XPA cells.",
           "citation": "Leadon et al., 1981",
           "url": "https://pubmed.ncbi.nlm.nih.gov/6796265/"
+        }
+      ]
+    },
+    {
+      "source": "etheno_dC",
+      "target": "TDG",
+      "type": "REPAIRED_BY",
+      "label": "Base-excision repair",
+      "carcinogen": "VinylChloride",
+      "evidence": "Human mismatch-specific thymine-DNA glycosylase excises 3,N4-ethenocytosine (PMID:10626225).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10626225",
+          "pmid": "10626225",
+          "evidence": "The human enzyme that removes 3,N4-ethenocytosine is mismatch-specific thymine-DNA glycosylase.",
+          "citation": "Saparbaev and Laval, IARC Sci Publ 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
     }
