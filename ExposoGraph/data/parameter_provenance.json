@@ -474,17 +474,6 @@
         "ki_value_uM": null,
         "ki_reference": null,
         "notes": "Primary PAH detoxification; GSTM1-null is major cancer risk factor"
-      },
-      "styrene_oxide": {
-        "source_node_id": "styrene_oxide",
-        "km_source": "PMID:3692493; DOI:10.1177/096032718700600606",
-        "km_confidence": "medium",
-        "vmax_source": "PMID:3692493; DOI:10.1177/096032718700600606",
-        "vmax_confidence": "medium",
-        "ki_status": "assumed_equal_km",
-        "ki_value_uM": null,
-        "ki_reference": null,
-        "notes": "Detoxifies CYP2E1/CYP2F1-generated styrene oxide"
       }
     },
 
