@@ -6897,15 +6897,20 @@
     },
     {
       "source": "Phosphoramide_mustard",
-      "target": "GSTP1",
+      "target": "GSTA1",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Cyclophosphamide",
-      "evidence": "GSH conjugation of aziridinium intermediates; GSTP1 Ile105Val (rs1695) influences cyclophosphamide and 4-hydroxycyclophosphamide pharmacokinetics (PMID:18496131)",
-      "origin": "imported",
+      "evidence": "Purified human GSTA1-1 increases glutathione conjugation of phosphoramide mustard; GSTA2-2, GSTM1a-1a, and GSTP1-1 did not (Dirven et al. 1994, PMID 7954469).",
+      "origin": "seeded",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "GSH conjugation of aziridinium intermediates; GSTP1 Ile105Val (rs1695) influences cyclophosphamide and 4-hydroxycyclophosphamide pharmacokinetics (PMID:18496131)"
+          "source_db": "PubMed",
+          "record_id": "7954469",
+          "pmid": "7954469",
+          "evidence": "GSTA1-1 catalyzes glutathione conjugation of phosphoramide mustard. The other human isoenzymes tested did not.",
+          "citation": "Dirven HA, van Ommen B, van Bladeren PJ. Involvement of human glutathione S-transferase isoenzymes in the conjugation of cyclophosphamide metabolites with glutathione. Cancer Res. 1994;54(23):6215-6220.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7954469/"
         }
       ]
     },
