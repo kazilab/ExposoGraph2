@@ -5707,21 +5707,6 @@
       ]
     },
     {
-      "source": "delta_ALA",
-      "target": "ROS_metal",
-      "type": "TRANSFORMS_SPONTANEOUSLY",
-      "carcinogen": "LeadInorganicCompounds",
-      "evidence": "Auto-oxidation of ALA generates ROS",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSFORMS_SPONTANEOUSLY",
-      "provenance": [
-        {
-          "evidence": "Auto-oxidation of ALA generates ROS"
-        }
-      ]
-    },
-    {
       "source": "LeadInorganicCompounds",
       "target": "DMT1_Pb",
       "type": "TRANSPORTED_BY",
