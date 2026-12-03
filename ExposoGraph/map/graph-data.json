@@ -3135,7 +3135,7 @@
       "id": "GSTA1",
       "label": "GSTA1",
       "type": "Enzyme",
-      "detail": "Cytosolic glutathione S-transferase alpha 1; alpha-class GSTs are the most abundantly expressed GSTs in human liver. GSTA1-1 conjugates electrophilic carcinogen epoxides -- including aflatoxin B1 exo-8,9-epoxide -- with glutathione; the alpha class also carries glutathione peroxidase activity.",
+      "detail": "Cytosolic glutathione S-transferase alpha 1, the most abundant glutathione transferase in human liver. GSTA1-1 is the major isoform conjugating busulfan (Czerwinski et al. 1996, PMID 8886613) and catalyzes glutathione conjugation of phosphoramide mustard (Dirven et al. 1994, PMID 7954469).",
       "phase": "II",
       "role": "Detoxification",
       "tissue": "liver, kidney",
@@ -3149,7 +3149,7 @@
           "url": "https://www.ncbi.nlm.nih.gov/gene/2938"
         },
         {
-          "evidence": "Recombinant human GSTA1-1 catalyzes GSH conjugation of aflatoxin B1 exo-8,9-epoxide; among human GSTs the catalytic efficiency ranks M1-1 > T1-1 > A1-1 > P1-1 > A2-2 (PMID 9115980). NCBI Gene 2938 expression is biased toward liver (RPKM 342.4) and kidney (RPKM 288.3)."
+          "evidence": "GSTA1-1 is the major human isoform conjugating busulfan (PMID 8886613) and catalyzes glutathione conjugation of phosphoramide mustard (PMID 7954469)."
         }
       ]
     },
