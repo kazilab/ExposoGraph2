@@ -12329,46 +12329,6 @@
       "evidence": "Carcinogen group membership derived from the member node's group value."
     },
     {
-      "source": "Benzidine_dG",
-      "target": "XPC",
-      "type": "REPAIRED_BY",
-      "label": "NER recognition",
-      "carcinogen": "Benzidine",
-      "evidence": "XPC is the global-genome NER damage sensor that recognizes helix-distorting bulky DNA adducts, the lesion class covering arylamine-dG adducts such as the benzidine-derived dG-C8 lesion (Kim et al. 2023, PMID:37076618).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "37076618",
-          "pmid": "37076618",
-          "evidence": "XPC initiates global-genome nucleotide excision repair by recognizing bulky DNA adducts.",
-          "citation": "Kim J, Li CL, Chen X, Cui Y, Golebiowski FM, Wang H, Hanaoka F, Sugasawa K, Yang W. Lesion recognition by XPC, TFIIH and XPA in DNA excision repair. Nature. 2023;617(7959):170-175. doi:10.1038/s41586-023-05959-z",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/37076618/"
-        }
-      ]
-    },
-    {
-      "source": "Benzidine_dG",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "label": "NER lesion verification",
-      "carcinogen": "Benzidine",
-      "evidence": "ERCC2/XPD is the TFIIH 5'-to-3' helicase that verifies XPC-recognized bulky adducts, including arylamine-dG lesions, during nucleotide excision repair (Kim et al. 2023, PMID:37076618).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "37076618",
-          "pmid": "37076618",
-          "evidence": "TFIIH, containing the ERCC2/XPD helicase, verifies lesions recognized by XPC in nucleotide excision repair.",
-          "citation": "Kim J, Li CL, Chen X, Cui Y, Golebiowski FM, Wang H, Hanaoka F, Sugasawa K, Yang W. Lesion recognition by XPC, TFIIH and XPA in DNA excision repair. Nature. 2023;617(7959):170-175. doi:10.1038/s41586-023-05959-z",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/37076618/"
-        }
-      ]
-    },
-    {
       "source": "E2_quinone",
       "target": "GSTP1",
       "type": "DETOXIFIED_BY",
@@ -12638,25 +12598,6 @@
           "evidence": "Expressed human UGT2B7 glucuronidates catechol estrogens, with higher efficiency toward 4-hydroxyestrogenic catechols than UGT1A1 or UGT1A3.",
           "citation": "Cheng Z, Rios GR, King CD, Coffman BL, Green MD, Mojarrabi B, Mackenzie PI, Tephly TR. Glucuronidation of catechol estrogens by expressed human UDP-glucuronosyltransferases (UGTs) 1A1, 1A3, and 2B7. Toxicol Sci. 1998;45(1):52-57.",
           "url": "https://pubmed.ncbi.nlm.nih.gov/9848110/"
-        }
-      ]
-    },
-    {
-      "source": "Benzidine",
-      "target": "CYP1A2",
-      "type": "SUBSTRATE_OF",
-      "carcinogen": "Benzidine",
-      "evidence": "Human CYP1A2 N-hydroxylates benzidine (PMID:37097310).",
-      "origin": "seeded",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "37097310",
-          "pmid": "37097310",
-          "evidence": "Human CYP1A2 N-hydroxylates benzidine (PMID:37097310).",
-          "citation": "Habil et al., Arch Toxicol 2023",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/37097310/"
         }
       ]
     },
