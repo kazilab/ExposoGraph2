@@ -3556,7 +3556,7 @@
       "id": "Busulfan",
       "label": "Busulfan",
       "type": "Carcinogen",
-      "detail": "1,4-Butanediol dimethanesulfonate; bifunctional alkyl sulfonate used in HSCT conditioning. Hydrolyzes non-enzymatically to a reactive methanesulfonate intermediate, forming N7-(2,3,4-trihydroxybutyl)-dG adducts and DNA-DNA interstrand crosslinks. Detoxified by GSTA1/GSTP1 glutathione conjugation (GSH-Bu). References: PMID:6892995; IARC Monograph Vol 100A (2012).",
+      "detail": "1,4-Butanediol dimethanesulfonate; bifunctional alkyl sulfonate used in HSCT conditioning. Hydrolyzes non-enzymatically to a reactive methanesulfonate intermediate, forming N7-(2,3,4-trihydroxybutyl)-dG adducts and DNA-DNA interstrand crosslinks. Glutathione conjugation is catalyzed principally by GSTA1-1, with lower activity from GSTP1-1 (PMID:8886613). References: PMID:6892995; IARC Monograph Vol 100A (2012).",
       "group": "Alkylating Agents",
       "carcinogen_group_id": "group_alkylating_agents",
       "iarc": "Group 1",
@@ -6925,15 +6925,39 @@
     },
     {
       "source": "Busulfan",
+      "target": "GSTA1",
+      "type": "DETOXIFIED_BY",
+      "carcinogen": "Busulfan",
+      "evidence": "Purified human liver GSTA1-1 has the highest busulfan-conjugating activity of the human liver and placenta glutathione transferases tested (Czerwinski et al. 1996, PMID 8886613).",
+      "origin": "seeded",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8886613",
+          "pmid": "8886613",
+          "evidence": "GSTA1-1 is the major human isoform catalyzing glutathione conjugation of busulfan.",
+          "citation": "Czerwinski M, Gibbs JP, Slattery JT. Busulfan conjugation by glutathione S-transferases alpha, mu, and pi. Drug Metab Dispos. 1996;24(9):1015-1019.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8886613/"
+        }
+      ]
+    },
+    {
+      "source": "Busulfan",
       "target": "GSTP1",
       "type": "DETOXIFIED_BY",
       "carcinogen": "Busulfan",
-      "evidence": "GSH-Bu conjugation; GSTA1/P1 polymorphisms alter busulfan clearance in pediatric HSCT (PMID:20672371)",
+      "evidence": "Placental GSTP1-1 conjugates busulfan at 18% of the activity of GSTA1-1 (Czerwinski et al. 1996, PMID 8886613).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "GSH-Bu conjugation; GSTA1/P1 polymorphisms alter busulfan clearance in pediatric HSCT (PMID:20672371)"
+          "source_db": "PubMed",
+          "record_id": "8886613",
+          "pmid": "8886613",
+          "evidence": "GSTP1-1 conjugates busulfan, with lower activity than GSTA1-1.",
+          "citation": "Czerwinski M, Gibbs JP, Slattery JT. Busulfan conjugation by glutathione S-transferases alpha, mu, and pi. Drug Metab Dispos. 1996;24(9):1015-1019.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8886613/"
         }
       ]
     },
