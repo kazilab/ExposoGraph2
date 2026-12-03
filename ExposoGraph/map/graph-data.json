@@ -6981,20 +6981,6 @@
       ]
     },
     {
-      "source": "4_HNE",
-      "target": "GSTP1",
-      "type": "DETOXIFIED_BY",
-      "carcinogen": "4_HNE",
-      "evidence": "GSH conjugation is the dominant detoxification route; GSTA4 is a preferred isoform but GSTP1 provides substantial activity in human tissue (PMID:1937131)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "GSH conjugation is the dominant detoxification route; GSTA4 is a preferred isoform but GSTP1 provides substantial activity in human tissue (PMID:1937131)"
-        }
-      ]
-    },
-    {
       "source": "NAT2",
       "target": "PhIP_OAc",
       "type": "PRODUCES",
