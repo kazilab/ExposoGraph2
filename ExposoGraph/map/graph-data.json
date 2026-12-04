@@ -2787,12 +2787,20 @@
       "id": "MMA_III",
       "label": "MMA(III)",
       "type": "Metabolite",
-      "detail": "Monomethylarsonous acid. GSTO1-1 reduces monomethylarsonic acid to this trivalent species (PMID:34959192).",
+      "detail": "Monomethylarsonous acid. Recombinant human AS3MT converts arsenite to MMA(III); glutathione is not required (PMID:22868225). GSTO1-1 can also reduce monomethylarsonic acid to MMA(III) (PMID:34959192).",
       "reactivity": "Very High",
       "source_db": "PMID:34959192",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "22868225",
+          "pmid": "22868225",
+          "evidence": "Recombinant human AS3MT converts arsenite to methylarsonous acid; glutathione is not required.",
+          "citation": "Ding et al., Toxicol Appl Pharmacol 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
+        },
         {
           "source_db": "PubMed",
           "record_id": "34959192",
@@ -5726,22 +5734,7 @@
         }
       ]
     },
-    {
-      "source": "MethylmercuryCompounds",
-      "target": "LAT1_Hg",
-      "type": "TRANSPORTED_BY",
-      "carcinogen": "MethylmercuryCompounds",
-      "evidence": "Methylmercury-cysteine mimicry",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "TRANSPORTED_BY",
-      "provenance": [
         {
-          "evidence": "Methylmercury-cysteine mimicry"
-        }
-      ]
-    },
-    {
       "source": "MercuryInorganicCompounds",
       "target": "GPx",
       "type": "INHIBITS",
@@ -5772,7 +5765,7 @@
       ]
     },
     {
-      "source": "CobaltMetal",
+      "source": "Co_plus2",
       "target": "EGLN1",
       "type": "INHIBITS",
       "carcinogen": "CobaltMetal",
@@ -5787,7 +5780,7 @@
       ]
     },
     {
-      "source": "CobaltMetal",
+      "source": "Co_plus2",
       "target": "ZIP14_Co",
       "type": "TRANSPORTED_BY",
       "carcinogen": "CobaltMetal",
@@ -7227,13 +7220,13 @@
     {
       "source": "DSB",
       "target": "ATM",
-      "type": "REPAIRED_BY",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "DSB sensing and HR activation",
       "carcinogen": "IonizingRadiation",
       "evidence": "ATM kinase is the primary DSB sensor; phosphorylates H2AX and BRCA1 to initiate homologous recombination repair (IARC Vol. 100D)",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "REPAIRED_BY",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "provenance": [
         {
           "evidence": "ATM kinase is the primary DSB sensor; phosphorylates H2AX and BRCA1 to initiate homologous recombination repair (IARC Vol. 100D)"
@@ -8020,7 +8013,7 @@
       "type": "PRODUCES",
       "carcinogen": "ArsenicInorganic",
       "substrate_node_id": "ArsenicInorganic",
-      "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
+      "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid and methylarsonous acid (PMID:22868225).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
@@ -8028,7 +8021,27 @@
           "source_db": "PubMed",
           "record_id": "22868225",
           "pmid": "22868225",
-          "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
+          "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid and methylarsonous acid (PMID:22868225).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
+        }
+      ]
+    },
+    {
+      "source": "AS3MT",
+      "target": "MMA_III",
+      "type": "PRODUCES",
+      "carcinogen": "ArsenicInorganic",
+      "substrate_node_id": "ArsenicInorganic",
+      "evidence": "Recombinant human AS3MT converts arsenite to methylarsonous acid; glutathione is not required (PMID:22868225).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "22868225",
+          "pmid": "22868225",
+          "evidence": "With TR/Trx/NADPH or TCEP, recombinant human AS3MT converted iAs(III) to MAs(III) and MAs(V); glutathione was not required.",
+          "citation": "Ding et al., Toxicol Appl Pharmacol 2012",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
         }
       ]
@@ -9449,40 +9462,7 @@
       "canonical_namespace": "schema",
       "provenance": []
     },
-    {
-      "source": "UVRadiation",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "label": "DNA adduct pathway",
-      "carcinogen": "UVRadiation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "UVRadiation",
-      "target": "hsa05208",
-      "type": "PATHWAY",
-      "label": "Pathway membership: Chemical carcinogenesis - reactive oxygen species",
-      "source_db": "KEGG",
-      "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "KEGG",
-          "record_id": "hsa05208",
-          "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-          "citation": "KEGG pathway record for Chemical carcinogenesis - reactive oxygen species",
-          "url": "https://www.kegg.jp/entry/hsa05208"
-        }
-      ]
-    },
-    {
+            {
       "source": "CPD",
       "target": "hsa05204",
       "type": "PATHWAY",
@@ -9527,14 +9507,14 @@
     {
       "source": "IonizingRadiation",
       "target": "DSB",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Double-strand break induction",
       "carcinogen": "IonizingRadiation",
       "source_db": "IARC Monographs Vol. 100D",
       "evidence": "Ionizing radiation directly induces DNA double-strand breaks; the hallmark lesion",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -9548,14 +9528,14 @@
     {
       "source": "IonizingRadiation",
       "target": "SSB",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "Single-strand break induction",
       "carcinogen": "IonizingRadiation",
       "source_db": "IARC Monographs Vol. 100D",
       "evidence": "Ionizing radiation induces single-strand breaks; clustered damage can convert to DSBs",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
@@ -9620,82 +9600,7 @@
       "canonical_namespace": "schema",
       "provenance": []
     },
-    {
-      "source": "IonizingRadiation",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "label": "DNA adduct pathway",
-      "carcinogen": "IonizingRadiation",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": []
-    },
-    {
-      "source": "IonizingRadiation",
-      "target": "hsa05208",
-      "type": "PATHWAY",
-      "label": "Pathway membership: Chemical carcinogenesis - reactive oxygen species",
-      "source_db": "KEGG",
-      "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "KEGG",
-          "record_id": "hsa05208",
-          "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-          "citation": "KEGG pathway record for Chemical carcinogenesis - reactive oxygen species",
-          "url": "https://www.kegg.jp/entry/hsa05208"
-        }
-      ]
-    },
-    {
-      "source": "DSB",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "label": "Pathway membership: Chemical carcinogenesis - DNA adducts",
-      "source_db": "KEGG",
-      "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "KEGG",
-          "record_id": "hsa05204",
-          "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-          "citation": "KEGG pathway record for Chemical carcinogenesis - DNA adducts",
-          "url": "https://www.kegg.jp/entry/hsa05204"
-        }
-      ]
-    },
-    {
-      "source": "SSB",
-      "target": "hsa05204",
-      "type": "PATHWAY",
-      "label": "Pathway membership: Chemical carcinogenesis - DNA adducts",
-      "source_db": "KEGG",
-      "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "KEGG",
-          "record_id": "hsa05204",
-          "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-          "citation": "KEGG pathway record for Chemical carcinogenesis - DNA adducts",
-          "url": "https://www.kegg.jp/entry/hsa05204"
-        }
-      ]
-    },
-    {
+                    {
       "source": "Radon",
       "target": "Radon_decay_products",
       "type": "TRANSFORMS_SPONTANEOUSLY",
@@ -9717,28 +9622,28 @@
       ]
     },
     {
-      "source": "Radon",
+      "source": "Radon_decay_products",
       "target": "DSB",
-      "type": "FORMS_ADDUCT",
+      "type": "SCHEMATIC_LINKAGE",
       "label": "High-LET alpha particle DSB induction",
       "carcinogen": "Radon",
       "source_db": "IARC Monographs Vol. 100D",
       "evidence": "High-LET alpha particles from radon decay products produce complex clustered DNA damage including DSBs in bronchial epithelium",
       "origin": "imported",
       "match_status": "canonical",
-      "canonical_predicate": "FORMS_ADDUCT",
+      "canonical_predicate": "SCHEMATIC_LINKAGE",
       "canonical_namespace": "schema",
       "provenance": [
         {
           "source_db": "IARC Monographs Vol. 100D",
-          "record_id": "Radon->DSB",
+          "record_id": "Radon_decay_products->DSB",
           "evidence": "High-LET alpha particles from radon decay products produce complex clustered DNA damage including DSBs",
           "citation": "IARC Monographs Vol. 100D, Radiation (2012)"
         }
       ]
     },
     {
-      "source": "Radon",
+      "source": "Radon_decay_products",
       "target": "8_OHdG",
       "type": "SCHEMATIC_LINKAGE",
       "label": "Oxidative DNA damage via alpha-induced ROS",
@@ -9752,7 +9657,7 @@
       "provenance": [
         {
           "source_db": "IARC Monographs Vol. 100D",
-          "record_id": "Radon->8_OHdG",
+          "record_id": "Radon_decay_products->8_OHdG",
           "evidence": "Alpha particle tracks generate ROS leading to 8-oxo-dG formation",
           "citation": "IARC Monographs Vol. 100D, Radiation (2012)"
         }
@@ -9770,28 +9675,7 @@
       "canonical_namespace": "schema",
       "provenance": []
     },
-    {
-      "source": "Radon",
-      "target": "hsa05208",
-      "type": "PATHWAY",
-      "label": "Pathway membership: Chemical carcinogenesis - reactive oxygen species",
-      "source_db": "KEGG",
-      "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PATHWAY",
-      "canonical_namespace": "schema",
-      "provenance": [
         {
-          "source_db": "KEGG",
-          "record_id": "hsa05208",
-          "evidence": "Curated KEGG reference pathway tracked by ExposoGraph.",
-          "citation": "KEGG pathway record for Chemical carcinogenesis - reactive oxygen species",
-          "url": "https://www.kegg.jp/entry/hsa05208"
-        }
-      ]
-    },
-    {
       "source": "Acetaldehyde",
       "target": "N2_ethylidene_dG",
       "type": "FORMS_ADDUCT",
@@ -10155,7 +10039,7 @@
       ]
     },
     {
-      "source": "CobaltOxide",
+      "source": "Co_plus2",
       "target": "EGLN1",
       "type": "INHIBITS",
       "carcinogen": "CobaltOxide",
@@ -10191,21 +10075,7 @@
         }
       ]
     },
-    {
-      "source": "LeadMetallic",
-      "target": "ALAD",
-      "type": "INHIBITS",
-      "carcinogen": "LeadMetallic",
-      "evidence": "Metallic lead inhibits ALAD; same bone accumulation and ALAD inhibition mechanism as inorganic lead compounds (IARC Vol 23/Suppl.7, 1987)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
         {
-          "evidence": "Metallic lead inhibits ALAD; same bone accumulation and ALAD inhibition mechanism as inorganic lead compounds (IARC Vol 23/Suppl.7, 1987)"
-        }
-      ]
-    },
-    {
       "source": "LeadMetallic",
       "target": "metal_carcinogenesis",
       "type": "PATHWAY",
@@ -10214,21 +10084,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "source": "LeadOrganicCompounds",
-      "target": "ALAD",
-      "type": "INHIBITS",
-      "carcinogen": "LeadOrganicCompounds",
-      "evidence": "Organolead compounds metabolized to ionic lead (Pb2+), which inhibits ALAD; same downstream toxicity as inorganic lead (IARC Vol 87, 2006)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
         {
-          "evidence": "Organolead compounds metabolized to ionic lead (Pb2+), which inhibits ALAD; same downstream toxicity as inorganic lead (IARC Vol 87, 2006)"
-        }
-      ]
-    },
-    {
       "source": "LeadOrganicCompounds",
       "target": "metal_carcinogenesis",
       "type": "PATHWAY",
@@ -10765,7 +10621,7 @@
       "target": "AS3MT",
       "type": "SUBSTRATE_OF",
       "carcinogen": "ArsenicInorganic",
-      "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
+      "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid and methylarsonous acid (PMID:22868225).",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
@@ -10773,7 +10629,7 @@
           "source_db": "PubMed",
           "record_id": "22868225",
           "pmid": "22868225",
-          "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid (PMID:22868225).",
+          "evidence": "Recombinant human AS3MT converts arsenite to methylarsonic acid and methylarsonous acid (PMID:22868225).",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22868225/"
         }
       ]
