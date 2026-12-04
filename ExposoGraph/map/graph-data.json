@@ -7281,20 +7281,6 @@
       ]
     },
     {
-      "source": "Cr_DNA_ternary",
-      "target": "XPC",
-      "type": "REPAIRED_BY",
-      "carcinogen": "CrVI",
-      "evidence": "Metallomics 2023",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Metallomics 2023"
-        }
-      ]
-    },
-    {
       "source": "Ni_DPC",
       "target": "XPC",
       "type": "REPAIRED_BY",
@@ -7385,20 +7371,6 @@
       "provenance": [
         {
           "evidence": "BRCA2 directly loads RAD51 onto resected DNA for HR repair of DSBs from ionizing radiation and radon alpha particles (IARC Vol. 100D)"
-        }
-      ]
-    },
-    {
-      "source": "Cr_DNA_binary",
-      "target": "ERCC2",
-      "type": "REPAIRED_BY",
-      "carcinogen": "CrVI",
-      "evidence": "Metallomics 2023",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Metallomics 2023"
         }
       ]
     },
