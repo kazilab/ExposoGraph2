@@ -1639,48 +1639,7 @@
         }
       ]
     },
-    {
-      "id": "ERCC2",
-      "label": "ERCC2/XPD",
-      "type": "Enzyme",
-      "detail": "NER helicase; unwinds DNA at damage sites for bulky adduct excision",
-      "group": "DNA Repair (NER)",
-      "role": "Repair",
-      "source_db": "NCBI Gene; GTEx via HPA; CTD",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "ubiquitous",
-      "tier": 2,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "ERCC2",
-      "canonical_label": "ERCC2/XPD",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
         {
-          "source_db": "NCBI Gene",
-          "record_id": "2068",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for ERCC2 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/2068"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "ERCC2",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "ubiquitous",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for ERCC2",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "CTD",
-          "record_id": "ERCC2",
-          "evidence": "Toxicogenomic context supporting the DNA Repair (NER) assignment.",
-          "citation": "Comparative Toxicogenomics Database record for ERCC2",
-          "url": "https://ctdbase.org/detail.go?type=gene&acc=ERCC2"
-        }
-      ]
-    },
-    {
       "id": "OGG1",
       "label": "OGG1",
       "type": "Enzyme",
@@ -2762,28 +2721,7 @@
         }
       ]
     },
-    {
-      "id": "SLC11A1",
-      "label": "SLC11A1",
-      "type": "Enzyme",
-      "detail": "Solute carrier family 11A1 (NRAMP1); divalent metal ion transporter; polymorphisms affect cellular uptake of Cd, Ni, and other divalent metals. Bulk transcript abundance peaks in lung.",
-      "phase": "III",
-      "role": "Transport",
-      "source_db": "PMC2898853; PMC4512629",
-      "tissue": "Macrophages, Intestine",
-      "variant": "Multiple SNPs associated with metal accumulation levels in GWAS (PMC2898853)",
-      "activity_score": 1.0,
-      "tier": 3,
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
         {
-          "source_db": "PMC2898853; PMC4512629",
-          "tissue": "Macrophages, Intestine"
-        }
-      ]
-    },
-    {
       "id": "MMA_III",
       "label": "MMA(III)",
       "type": "Metabolite",
@@ -3626,16 +3564,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "id": "Busulfan_methanesulfonate",
-      "label": "Busulfan methanesulfonate intermediate",
-      "type": "Metabolite",
-      "detail": "Methanesulfonate released from busulfan (1,4-butanediol dimethanesulfonate).",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
+        {
       "id": "N7_GA_dG",
       "label": "N7-GA-dG",
       "type": "DNA_Adduct",
@@ -3970,91 +3899,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-    {
-      "id": "MLH1",
-      "label": "MLH1",
-      "type": "Enzyme",
-      "detail": "MutL homolog 1; mismatch repair of replication errors past DNA adducts",
-      "group": "DNA Repair (MMR)",
-      "role": "Repair",
-      "source_db": "NCBI Gene; GTEx via HPA; CTD",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "ubiquitous",
-      "activity_score": 1.0,
-      "tier": 2,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MLH1",
-      "canonical_label": "MLH1",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
-        {
-          "source_db": "NCBI Gene",
-          "record_id": "4292",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for MLH1 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/4292"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "MLH1",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "ubiquitous",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for MLH1",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "CTD",
-          "record_id": "MLH1",
-          "evidence": "Toxicogenomic context supporting the DNA Repair (MMR) assignment.",
-          "citation": "Comparative Toxicogenomics Database record for MLH1",
-          "url": "https://ctdbase.org/detail.go?type=gene&acc=MLH1"
-        }
-      ]
-    },
-    {
-      "id": "MSH2",
-      "label": "MSH2",
-      "type": "Enzyme",
-      "detail": "MutS homolog 2; mismatch recognition during post-replicative repair at adduct sites",
-      "group": "DNA Repair (MMR)",
-      "role": "Repair",
-      "source_db": "NCBI Gene; GTEx via HPA; CTD",
-      "evidence": "Canonical human gene identifier and nomenclature.",
-      "tissue": "ubiquitous",
-      "activity_score": 1.0,
-      "tier": 2,
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MSH2",
-      "canonical_label": "MSH2",
-      "canonical_namespace": "reference_panel",
-      "provenance": [
-        {
-          "source_db": "NCBI Gene",
-          "record_id": "4436",
-          "evidence": "Canonical human gene identifier and nomenclature.",
-          "citation": "NCBI Gene record for MSH2 (Homo sapiens)",
-          "url": "https://www.ncbi.nlm.nih.gov/gene/4436"
-        },
-        {
-          "source_db": "GTEx via HPA",
-          "record_id": "MSH2",
-          "evidence": "Human tissue-expression context from GTEx v8 nTPM values distributed by Human Protein Atlas v25.",
-          "tissue": "ubiquitous",
-          "citation": "GTEx v8 nTPM expression via Human Protein Atlas v25 for MSH2",
-          "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_detail_gtex.tsv.zip"
-        },
-        {
-          "source_db": "CTD",
-          "record_id": "MSH2",
-          "evidence": "Toxicogenomic context supporting the DNA Repair (MMR) assignment.",
-          "citation": "Comparative Toxicogenomics Database record for MSH2",
-          "url": "https://ctdbase.org/detail.go?type=gene&acc=MSH2"
-        }
-      ]
-    },
-    {
+            {
       "id": "LeadInorganicCompounds",
       "label": "Lead compounds, inorganic",
       "type": "Carcinogen",
@@ -4268,26 +4113,7 @@
         }
       ]
     },
-    {
-      "id": "LAT1_Hg",
-      "label": "LAT1 (SLC7A5)",
-      "type": "Enzyme",
-      "detail": "L-type amino acid transporter 1. Methylmercury-cysteine complex mimicry entry.",
-      "group": "Amino_Acid_Transport",
-      "phase": "III",
-      "role": "Transport",
-      "tissue": "brain (BBB), placenta, intestine",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "LAT1_Hg",
-      "canonical_label": "LAT1 (SLC7A5)",
-      "provenance": [
         {
-          "tissue": "brain (BBB), placenta, intestine"
-        }
-      ]
-    },
-    {
       "id": "ZIP14_Co",
       "label": "ZIP14 (SLC39A14)",
       "type": "Enzyme",
@@ -4909,16 +4735,7 @@
         }
       ]
     },
-    {
-      "id": "Naphthoquinone",
-      "label": "1,2-Naphthoquinone",
-      "type": "Metabolite",
-      "detail": "1,2-Naphthoquinone, a quinone metabolite of naphthalene.",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
+        {
       "id": "Naphthalene_dG",
       "label": "Naphthalene-DNA adduct",
       "type": "DNA_Adduct",
