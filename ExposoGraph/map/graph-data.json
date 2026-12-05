@@ -1639,7 +1639,7 @@
         }
       ]
     },
-        {
+    {
       "id": "OGG1",
       "label": "OGG1",
       "type": "Enzyme",
@@ -2721,7 +2721,7 @@
         }
       ]
     },
-        {
+    {
       "id": "MMA_III",
       "label": "MMA(III)",
       "type": "Metabolite",
@@ -3564,7 +3564,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "id": "N7_GA_dG",
       "label": "N7-GA-dG",
       "type": "DNA_Adduct",
@@ -3899,7 +3899,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-            {
+    {
       "id": "LeadInorganicCompounds",
       "label": "Lead compounds, inorganic",
       "type": "Carcinogen",
@@ -4113,7 +4113,7 @@
         }
       ]
     },
-        {
+    {
       "id": "ZIP14_Co",
       "label": "ZIP14 (SLC39A14)",
       "type": "Enzyme",
@@ -4735,7 +4735,7 @@
         }
       ]
     },
-        {
+    {
       "id": "Naphthalene_dG",
       "label": "Naphthalene-DNA adduct",
       "type": "DNA_Adduct",
