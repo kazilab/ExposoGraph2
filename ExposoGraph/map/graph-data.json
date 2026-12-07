@@ -2002,6 +2002,27 @@
       ]
     },
     {
+      "id": "N_acetylbenzidine",
+      "label": "N-Acetylbenzidine",
+      "type": "Metabolite",
+      "detail": "N-acetylation product of benzidine formed by NAT1.",
+      "reactivity": "Intermediate",
+      "source_db": "PubMed",
+      "evidence": "Human NAT1 N-acetylates benzidine to N-acetylbenzidine (PMID:8752161).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8752161",
+          "pmid": "8752161",
+          "evidence": "Human recombinant NAT1 N-acetylates benzidine to N-acetylbenzidine.",
+          "citation": "Zenser et al., Cancer Res 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8752161/"
+        }
+      ]
+    },
+    {
       "id": "Chloroethylene_oxide",
       "label": "Chloroethylene oxide",
       "type": "Metabolite",
@@ -11721,6 +11742,46 @@
           "evidence": "Human NAT1 N-acetylates benzidine (PMID:37097310).",
           "citation": "Habil et al., Arch Toxicol 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37097310/"
+        }
+      ]
+    },
+    {
+      "source": "NAT1",
+      "target": "N_acetylbenzidine",
+      "type": "PRODUCES",
+      "carcinogen": "Benzidine",
+      "substrate_node_id": "Benzidine",
+      "label": "N-acetylbenzidine",
+      "evidence": "Human NAT1 N-acetylates benzidine to N-acetylbenzidine (PMID:8752161).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8752161",
+          "pmid": "8752161",
+          "evidence": "Human recombinant NAT1 N-acetylates benzidine to N-acetylbenzidine.",
+          "citation": "Zenser et al., Cancer Res 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8752161/"
+        }
+      ]
+    },
+    {
+      "source": "N_acetylbenzidine",
+      "target": "CYP1A2",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Benzidine",
+      "evidence": "Rat CYP1A1/1A2 oxidizes N-acetylbenzidine (PMID:9107548).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9107548",
+          "pmid": "9107548",
+          "evidence": "Rat liver CYP1A1/1A2 oxidizes N-acetylbenzidine.",
+          "citation": "Lakshmi et al., Drug Metab Dispos 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9107548/"
         }
       ]
     },
