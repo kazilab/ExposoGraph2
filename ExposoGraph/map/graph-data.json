@@ -3665,45 +3665,6 @@
       "provenance": []
     },
     {
-      "id": "Furfural",
-      "label": "Furfural",
-      "type": "Carcinogen",
-      "detail": "Furan-2-carbaldehyde; a Maillard-reaction aldehyde in roasted coffee, beer, bread, and heated fruit products. IARC Group 3.",
-      "group": "Aldehydes",
-      "carcinogen_group_id": "group_aldehydes",
-      "iarc": "Group 3",
-      "exposure": "roasted coffee, beer, bread, heated fruit/sugar products",
-      "source_db": "IARC Monographs",
-      "evidence": "IARC Group 3; Vol. 63; CAS 98-01-1.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "98-01-1",
-      "canonical_label": "Furfural",
-      "canonical_namespace": "iarc",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs",
-          "record_id": "98-01-1",
-          "evidence": "IARC Group 3; Vol. 63; CAS 98-01-1.",
-          "citation": "IARC Monographs Vol. 63",
-          "url": "https://monographs.iarc.who.int/list-of-classifications"
-        }
-      ]
-    },
-    {
-      "id": "MDA",
-      "label": "Malondialdehyde (MDA)",
-      "type": "Carcinogen",
-      "detail": "Propanedial; ubiquitous lipid-peroxidation end-product and a direct-acting mutagen. Universal biomarker of oxidative stress. Reacts with dG to form pyrimido[1,2-a]purin-10(3H)-one (M1-dG), a miscoding adduct that causes base substitutions and frameshifts. Elevated in chronic inflammation, alcoholic liver disease, and hepatocarcinogenesis. References: Marnett 1999 (PMID:10064852); Niedernhofer et al., J Biol Chem 2003 (PMID:12775726).",
-      "group": "Aldehydes",
-      "carcinogen_group_id": "group_aldehydes",
-      "iarc": "Group 3 (IARC Vol. 71, 1999)",
-      "exposure": "endogenous lipid peroxidation, oxidative stress, chronic inflammation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "4_HNE",
       "label": "4-Hydroxynonenal (4-HNE)",
       "type": "Metabolite",
@@ -3759,16 +3720,6 @@
       "label": "Cr-1,N2-PdG (Cr-dG)",
       "type": "DNA_Adduct",
       "detail": "Cyclic 1,N2-propano-dG adduct from crotonaldehyde Michael addition; miscoding adduct detected in liver, oral mucosa, and lung of smokers (IARC Monograph Vol 63; PMID:2736720).",
-      "reactivity": "High",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "M1_dG",
-      "label": "M1-dG (pyrimido-purinone)",
-      "type": "DNA_Adduct",
-      "detail": "3-(2'-deoxy-beta-D-erythro-pentofuranosyl)pyrimido[1,2-a]purin-10(3H)-one; principal MDA-DNA adduct. Miscoding lesion causing base substitutions and frameshifts; basal levels in healthy tissues provide a baseline for oxidative-stress-driven mutagenesis (PMID:10064852).",
       "reactivity": "High",
       "origin": "imported",
       "match_status": "unmatched",
@@ -3852,26 +3803,6 @@
       "provenance": []
     },
     {
-      "id": "MercuryInorganicCompounds",
-      "label": "Mercury and inorganic mercury compounds",
-      "type": "Carcinogen",
-      "detail": "IARC Group 3 (Vol 58, 1993). Metallic mercury and inorganic mercury compounds (Hg2+, Hg2 2+). High thiol affinity; binds GSH and metallothionein (MT1A). Inhibits GPx. Target: brain, kidney.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 3",
-      "source_db": "IARC Monographs Vol. 58 (1993)",
-      "exposure": "Dental amalgam, chlor-alkali industry, gold mining, thermometers",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MercuryInorganicCompounds",
-      "canonical_label": "Mercury and inorganic mercury compounds",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs Vol. 58 (1993)"
-        }
-      ]
-    },
-    {
       "id": "CobaltMetal",
       "label": "Cobalt metal (without tungsten carbide)",
       "type": "Carcinogen",
@@ -3916,25 +3847,6 @@
       "match_status": "canonical",
       "canonical_id": "EGLN1",
       "canonical_label": "EGLN1 (PHD2)",
-      "provenance": [
-        {
-          "tissue": "ubiquitous"
-        }
-      ]
-    },
-    {
-      "id": "GPx",
-      "label": "Glutathione peroxidase",
-      "type": "Enzyme",
-      "detail": "Selenoprotein; mercury inhibits selenol-dependent activity.",
-      "group": "Antioxidant",
-      "phase": "II",
-      "role": "Detoxification",
-      "tissue": "ubiquitous",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "GPx",
-      "canonical_label": "Glutathione peroxidase",
       "provenance": [
         {
           "tissue": "ubiquitous"
@@ -5491,36 +5403,6 @@
       "provenance": [
         {
           "evidence": "Lead binds GSH"
-        }
-      ]
-    },
-    {
-      "source": "MercuryInorganicCompounds",
-      "target": "GPx",
-      "type": "INHIBITS",
-      "carcinogen": "MercuryInorganicCompounds",
-      "evidence": "Selenol group binding",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "INHIBITS",
-      "provenance": [
-        {
-          "evidence": "Selenol group binding"
-        }
-      ]
-    },
-    {
-      "source": "MercuryInorganicCompounds",
-      "target": "MT1A",
-      "type": "INDUCES",
-      "carcinogen": "MercuryInorganicCompounds",
-      "evidence": "Mercury induces MT expression",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "INDUCES",
-      "provenance": [
-        {
-          "evidence": "Mercury induces MT expression"
         }
       ]
     },
@@ -8769,38 +8651,6 @@
       "provenance": []
     },
     {
-      "source": "Furfural",
-      "target": "aldehyde_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "Furfural",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "MDA",
-      "target": "M1_dG",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "MDA",
-      "evidence": "Direct reaction of MDA with dG yields pyrimido[1,2-a]purin-10(3H)-one (M1-dG); quantitative biomarker of oxidative-stress mutagenesis (PMID:10064852)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Direct reaction of MDA with dG yields pyrimido[1,2-a]purin-10(3H)-one (M1-dG); quantitative biomarker of oxidative-stress mutagenesis (PMID:10064852)"
-        }
-      ]
-    },
-    {
-      "source": "MDA",
-      "target": "aldehyde_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "MDA",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "4_HNE",
       "target": "HNE_dG",
       "type": "FORMS_ADDUCT",
@@ -10971,20 +10821,6 @@
       "evidence": "Carcinogen group membership derived from the member node's group value."
     },
     {
-      "source": "group_aldehydes",
-      "target": "Furfural",
-      "type": "INCLUDES",
-      "label": "Group membership: Aldehydes",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_aldehydes",
-      "target": "MDA",
-      "type": "INCLUDES",
-      "label": "Group membership: Aldehydes",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
       "source": "group_alkylating_agents",
       "target": "Acrylamide",
       "type": "INCLUDES",
@@ -11169,13 +11005,6 @@
     {
       "source": "group_heavy_metals",
       "target": "LeadInorganicCompounds",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
-      "target": "MercuryInorganicCompounds",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
       "evidence": "Carcinogen group membership derived from the member node's group value."
@@ -11837,25 +11666,6 @@
           "evidence": "Human CYP3A4 activates sterigmatocystin (PMID:7554070).",
           "citation": "Yamazaki et al., Carcinogenesis 1995",
           "url": "https://pubmed.ncbi.nlm.nih.gov/7554070/"
-        }
-      ]
-    },
-    {
-      "source": "Furfural",
-      "target": "ALDH1A1",
-      "type": "DETOXIFIED_BY",
-      "carcinogen": "Furfural",
-      "evidence": "Recombinant ALDH1A1 oxidizes furfural (PMID:23285706).",
-      "origin": "seeded",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "23285706",
-          "pmid": "23285706",
-          "evidence": "Recombinant ALDH1A1 oxidizes furfural (PMID:23285706).",
-          "citation": "Sołobodowska et al., Acta Pol Pharm 2012",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/23285706/"
         }
       ]
     },
