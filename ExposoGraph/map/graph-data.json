@@ -2555,7 +2555,7 @@
       "id": "NickelCompounds",
       "label": "Nickel compounds",
       "type": "Carcinogen",
-      "detail": "IARC Group 1 (Vol 100C). Nickel compounds (insoluble sulfides, oxides) are Group 1; metallic nickel is Group 2B (separate node). Epigenetic silencing via histone modification; DNA repair inhibition (NER, BER); ROS generation.",
+      "detail": "IARC Group 1 (Vol 100C). Nickel compounds (insoluble sulfides, oxides) are Group 1. Epigenetic silencing via histone modification; DNA repair inhibition (NER, BER); ROS generation.",
       "group": "Heavy Metals",
       "carcinogen_group_id": "group_heavy_metals",
       "iarc": "Group 1",
@@ -2566,26 +2566,6 @@
       "provenance": [
         {
           "source_db": "IARC Monographs Vol 100C"
-        }
-      ]
-    },
-    {
-      "id": "NickelMetallic",
-      "label": "Nickel, metallic and alloys",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2B (Vol 49, 1990). Metallic nickel and alloys. Separate from nickel compounds (Group 1) due to different bioavailability and mechanism. Primarily lung carcinogen via inhalation.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2B",
-      "source_db": "IARC Monographs Vol. 49 (1990)",
-      "exposure": "Nickel refining, welding, alloy production",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "NickelMetallic",
-      "canonical_label": "Nickel, metallic and alloys",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs Vol. 49 (1990)"
         }
       ]
     },
@@ -3872,21 +3852,6 @@
       "provenance": []
     },
     {
-      "id": "MethylmercuryCompounds",
-      "label": "Methylmercury compounds",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2B (Vol 58, 1993). Methylmercury is the primary toxic species; transported as methylmercury-cysteine complex via LAT1. 70-day half-life. Target: brain, kidney. Inorganic mercury is Group 3 (separate node).",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2B",
-      "exposure": "Contaminated fish/seafood, biomethylation in aquatic systems",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MethylmercuryCompounds",
-      "canonical_label": "Methylmercury compounds",
-      "provenance": []
-    },
-    {
       "id": "MercuryInorganicCompounds",
       "label": "Mercury and inorganic mercury compounds",
       "type": "Carcinogen",
@@ -3910,7 +3875,7 @@
       "id": "CobaltMetal",
       "label": "Cobalt metal (without tungsten carbide)",
       "type": "Carcinogen",
-      "detail": "IARC Group 2A (Vol 131, 2023). Cobalt metal upgraded from Group 2B. Releases Co2+ ions in vivo, mimicking hypoxia via EGLN1 inhibition. Target: lung, thyroid. Soluble cobalt(II) salts also Group 2A; cobalt(II) oxide is Group 2B (separate node).",
+      "detail": "IARC Group 2A (Vol 131, 2023). Cobalt metal upgraded from Group 2B. Releases Co2+ ions in vivo, mimicking hypoxia via EGLN1 inhibition. Target: lung, thyroid. Soluble cobalt(II) salts also Group 2A.",
       "group": "Heavy Metals",
       "carcinogen_group_id": "group_heavy_metals",
       "iarc": "Group 2A",
@@ -3919,41 +3884,6 @@
       "match_status": "canonical",
       "canonical_id": "CobaltMetal",
       "canonical_label": "Cobalt metal (without tungsten carbide)",
-      "provenance": []
-    },
-    {
-      "id": "CobaltOxide",
-      "label": "Cobalt(II) oxide",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2B (Vol 131, 2023). Cobalt(II) oxide. Sufficient evidence in animals. Lower bioavailability than cobalt metal or soluble salts; different mechanism profile.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2B",
-      "source_db": "IARC Monographs Vol. 131 (2023)",
-      "exposure": "Pigment production, ceramic industry, catalyst manufacturing",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "CobaltOxide",
-      "canonical_label": "Cobalt(II) oxide",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs Vol. 131 (2023)"
-        }
-      ]
-    },
-    {
-      "id": "AntimonyTrivalent",
-      "label": "Trivalent antimony compounds",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2A (Vol 131, 2023). Trivalent antimony (SbIII) has sufficient evidence in animals and strong mechanistic evidence. Often co-toxic with arsenic; interacts with GSTO1. Target: lung, heart, liver.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2A",
-      "exposure": "Flame retardants, semiconductors, glass manufacturing",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "AntimonyTrivalent",
-      "canonical_label": "Trivalent antimony compounds",
       "provenance": []
     },
     {
@@ -4059,18 +3989,6 @@
       "match_status": "canonical",
       "canonical_id": "delta_ALA",
       "canonical_label": "Delta-ALA",
-      "provenance": []
-    },
-    {
-      "id": "MeHg_GSH",
-      "label": "Methylmercury-GSH",
-      "type": "Metabolite",
-      "detail": "Methylmercury-glutathione complex. Transported and excreted.",
-      "reactivity": "Intermediate",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MeHg_GSH",
-      "canonical_label": "Methylmercury-GSH",
       "provenance": []
     },
     {
@@ -9708,29 +9626,6 @@
       "provenance": []
     },
     {
-      "source": "MethylmercuryCompounds",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "MethylmercuryCompounds",
-      "evidence": "Methylmercury causes mitochondrial ROS and oxidative DNA damage; 8-OHdG elevated in brain and kidney of MeHg-exposed animals (IARC Vol 58, 1993)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Methylmercury causes mitochondrial ROS and oxidative DNA damage; 8-OHdG elevated in brain and kidney of MeHg-exposed animals (IARC Vol 58, 1993)"
-        }
-      ]
-    },
-    {
-      "source": "MethylmercuryCompounds",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "MethylmercuryCompounds",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "Be",
       "target": "8_OHdG",
       "type": "SCHEMATIC_LINKAGE",
@@ -9743,66 +9638,6 @@
           "evidence": "Beryllium-induced chronic inflammation (berylliosis) generates ROS via activated macrophages; 8-OHdG elevated in beryllium-exposed lung tissue (IARC Vol 100C, 2012)"
         }
       ]
-    },
-    {
-      "source": "Co_plus2",
-      "target": "EGLN1",
-      "type": "INHIBITS",
-      "carcinogen": "CobaltOxide",
-      "evidence": "Co(II) oxide releases Co2+ ions in vivo, inhibiting EGLN1 prolyl hydroxylase; same mechanism as cobalt metal but lower bioavailability (IARC Vol 131, 2023)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Co(II) oxide releases Co2+ ions in vivo, inhibiting EGLN1 prolyl hydroxylase; same mechanism as cobalt metal but lower bioavailability (IARC Vol 131, 2023)"
-        }
-      ]
-    },
-    {
-      "source": "CobaltOxide",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "CobaltOxide",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "CobaltOxide",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "CobaltOxide",
-      "evidence": "Co2+ release from CoO generates ROS via HIF-1α stabilization; oxidative DNA damage in CoO-exposed cells (IARC Vol 131, 2023)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Co2+ release from CoO generates ROS via HIF-1α stabilization; oxidative DNA damage in CoO-exposed cells (IARC Vol 131, 2023)"
-        }
-      ]
-    },
-    {
-      "source": "NickelMetallic",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "NickelMetallic",
-      "evidence": "Metallic nickel induces oxidative DNA damage via chronic inflammation and epigenetic alterations; 8-OHdG elevated in metallic Ni-exposed lung tissue (IARC Vol 49, 1990)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Metallic nickel induces oxidative DNA damage via chronic inflammation and epigenetic alterations; 8-OHdG elevated in metallic Ni-exposed lung tissue (IARC Vol 49, 1990)"
-        }
-      ]
-    },
-    {
-      "source": "NickelMetallic",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "NickelMetallic",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "NOH_MeIQx",
@@ -9829,20 +9664,6 @@
       "provenance": [
         {
           "evidence": "SMF alkylates deoxyadenosine at N6 and deoxyguanosine; detected in liver of SMF-exposed animals (PMID:22563731; PMID:26454887)"
-        }
-      ]
-    },
-    {
-      "source": "AntimonyTrivalent",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "AntimonyTrivalent",
-      "evidence": "Trivalent antimony [Sb(III)] generates ROS via mitochondrial disruption and inhibits DNA repair; 8-OHdG elevated in Sb(III)-exposed cells (IARC Vol 131, 2023, Group 2A)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Trivalent antimony [Sb(III)] generates ROS via mitochondrial disruption and inhibits DNA repair; 8-OHdG elevated in Sb(III)-exposed cells (IARC Vol 131, 2023, Group 2A)"
         }
       ]
     },
@@ -9902,34 +9723,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "MethylmercuryCompounds",
-      "target": "MeHg_GSH",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "MethylmercuryCompounds",
-      "evidence": "Methylmercury conjugates with GSH via thiol group to form MeHg-GSH complex; PMC6635095",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Methylmercury conjugates with GSH via thiol group to form MeHg-GSH complex; PMC6635095"
-        }
-      ]
-    },
-    {
-      "source": "GSH",
-      "target": "MeHg_GSH",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "MethylmercuryCompounds",
-      "evidence": "GSH thiol group conjugates with MeHg forming MeHg-GSH complex; PMC6635095",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "GSH thiol group conjugates with MeHg forming MeHg-GSH complex; PMC6635095"
-        }
-      ]
     },
     {
       "source": "Acetaldehyde_int",
@@ -11231,13 +11024,6 @@
     },
     {
       "source": "group_heavy_metals",
-      "target": "AntimonyTrivalent",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
       "target": "ArsenicInorganic",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
@@ -11266,13 +11052,6 @@
     },
     {
       "source": "group_heavy_metals",
-      "target": "CobaltOxide",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
       "target": "CrVI",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
@@ -11294,21 +11073,7 @@
     },
     {
       "source": "group_heavy_metals",
-      "target": "MethylmercuryCompounds",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
       "target": "NickelCompounds",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
-      "target": "NickelMetallic",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
       "evidence": "Carcinogen group membership derived from the member node's group value."
