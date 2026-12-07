@@ -5399,6 +5399,29 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/16300387/"
         }
       ]
+    },
+    {
+      "id": "Lindane",
+      "label": "Lindane",
+      "type": "Carcinogen",
+      "detail": "gamma-Hexachlorocyclohexane (CAS 58-89-9). IARC Group 1 (Volume 113), based on sufficient evidence for non-Hodgkin lymphoma. Human liver microsomes oxidize it, but no CYP isoform has been assigned to that oxidation. Lindane induces CYP3A4 and CYP2B6 protein in human hepatocytes.",
+      "group": "Organochlorines",
+      "carcinogen_group_id": "group_organochlorines",
+      "iarc": "Group 1",
+      "source_db": "IARC",
+      "evidence": "IARC Volume 113 classified lindane as carcinogenic to humans (Group 1).",
+      "exposure": "Agricultural insecticide and former scabies treatment",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "Volume 113",
+          "evidence": "Lindane was classified as carcinogenic to humans (Group 1), based on sufficient evidence for non-Hodgkin lymphoma.",
+          "citation": "IARC press release on DDT, lindane, and 2,4-D",
+          "url": "https://www.iarc.who.int/wp-content/uploads/2018/07/pr236_E.pdf"
+        }
+      ]
     }
   ],
   "edges": [
@@ -12081,6 +12104,58 @@
     {
       "source": "group_organochlorines",
       "target": "PCP",
+      "type": "INCLUDES",
+      "label": "Group membership: Organochlorines",
+      "evidence": "Carcinogen group membership derived from the member node's group value."
+    },
+    {
+      "source": "Lindane",
+      "target": "CYP3A4",
+      "type": "INDUCES",
+      "carcinogen": "Lindane",
+      "evidence": "In primary human hepatocytes, lindane was among the most potent organochlorine inducers of CYP3A4 protein (PMID:15548381). IARC Volume 113 identifies the concentration as 10 micromolar. This is induction, not evidence that CYP3A4 oxidizes lindane.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "15548381",
+          "pmid": "15548381",
+          "evidence": "Lindane induced CYP3A4 protein in primary human hepatocytes and activated human PXR.",
+          "citation": "Lemaire et al., Biochem Pharmacol 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15548381/"
+        }
+      ]
+    },
+    {
+      "source": "Lindane",
+      "target": "CYP2B6",
+      "type": "INDUCES",
+      "carcinogen": "Lindane",
+      "evidence": "In primary human hepatocytes, lindane increased CYP2B6 protein about 3-fold (PMID:15548381). IARC Volume 113 identifies the concentration as 10 micromolar. This is induction, not catalytic oxidation of lindane.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "Volume 113",
+          "evidence": "gamma-Hexachlorocyclohexane at 10 micromolar induced CYP2B6 protein through PXR.",
+          "citation": "IARC Monographs Volume 113, mechanistic data, citing Lemaire et al. 2004",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK507432/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "15548381",
+          "pmid": "15548381",
+          "evidence": "Lindane increased CYP2B6 protein about 3-fold in primary human hepatocytes, and was among the most potent organochlorine inducers of CYP3A4 protein in the same system.",
+          "citation": "Lemaire et al., Biochem Pharmacol 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15548381/"
+        }
+      ]
+    },
+    {
+      "source": "group_organochlorines",
+      "target": "Lindane",
       "type": "INCLUDES",
       "label": "Group membership: Organochlorines",
       "evidence": "Carcinogen group membership derived from the member node's group value."
