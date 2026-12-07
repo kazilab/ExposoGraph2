@@ -5334,6 +5334,27 @@
           "url": "https://www.iarc.who.int/wp-content/uploads/2018/07/pr236_E.pdf"
         }
       ]
+    },
+    {
+      "id": "NOH_IQ",
+      "label": "N-hydroxy-IQ",
+      "type": "Metabolite",
+      "detail": "2-Hydroxyamino-3-methylimidazo[4,5-f]quinoline formed by CYP1A2 N-hydroxylation of IQ.",
+      "reactivity": "Intermediate",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP1A2 N-hydroxylates IQ (PMID:9111224).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9111224",
+          "pmid": "9111224",
+          "evidence": "Human P450 1A2 expressed in E. coli and in B-lymphoblastoid cells N-hydroxylates IQ. P450 1A1 hydroxylated only PhIP, and P450 3A4 had no activity.",
+          "citation": "Hammons et al., Carcinogenesis 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -11969,6 +11990,27 @@
       "type": "INCLUDES",
       "label": "Group membership: Organochlorines",
       "evidence": "Carcinogen group membership derived from the member node's group value."
+    },
+    {
+      "source": "CYP1A2",
+      "target": "NOH_IQ",
+      "type": "PRODUCES",
+      "label": "N-hydroxylation",
+      "carcinogen": "IQ",
+      "substrate_node_id": "IQ",
+      "evidence": "Recombinant human CYP1A2 N-hydroxylates IQ (PMID:9111224). CYP1A1 and CYP3A4 did not.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9111224",
+          "pmid": "9111224",
+          "evidence": "Human P450 1A2 from both expression systems catalyzed N-hydroxylation of IQ.",
+          "citation": "Hammons et al., Carcinogenesis 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
+        }
+      ]
     }
   ],
   "tissue_vocabulary": {
