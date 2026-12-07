@@ -25,9 +25,6 @@ from ExposoGraph.branding import (
     APP_NAME,
     APP_TAGLINE,
     APP_VERSION,
-    CONTACT_EMAIL,
-    COPYRIGHT_HOLDER,
-    DEVELOPED_BY,
 )
 
 # ── Page config ──────────────────────────────────────────────────────────
@@ -58,7 +55,7 @@ start_engine(engine)
 
 st.markdown(f"## {APP_NAME}")
 st.caption(f"{APP_TAGLINE} · Version {APP_VERSION}")
-st.caption(f"{DEVELOPED_BY} · {CONTACT_EMAIL} · Copyright {COPYRIGHT_HOLDER}")
+# st.caption(f"{DEVELOPED_BY} · {CONTACT_EMAIL} · Copyright {COPYRIGHT_HOLDER}")
 
 tab_map, tab_manual, tab_data = st.tabs(
     [
