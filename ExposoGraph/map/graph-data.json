@@ -2555,7 +2555,7 @@
       "id": "NickelCompounds",
       "label": "Nickel compounds",
       "type": "Carcinogen",
-      "detail": "IARC Group 1 (Vol 100C). Nickel compounds (insoluble sulfides, oxides) are Group 1; metallic nickel is Group 2B (separate node). Epigenetic silencing via histone modification; DNA repair inhibition (NER, BER); ROS generation.",
+      "detail": "IARC Group 1 (Vol 100C). Nickel compounds (insoluble sulfides, oxides) are Group 1. Epigenetic silencing via histone modification; DNA repair inhibition (NER, BER); ROS generation.",
       "group": "Heavy Metals",
       "carcinogen_group_id": "group_heavy_metals",
       "iarc": "Group 1",
@@ -2566,26 +2566,6 @@
       "provenance": [
         {
           "source_db": "IARC Monographs Vol 100C"
-        }
-      ]
-    },
-    {
-      "id": "NickelMetallic",
-      "label": "Nickel, metallic and alloys",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2B (Vol 49, 1990). Metallic nickel and alloys. Separate from nickel compounds (Group 1) due to different bioavailability and mechanism. Primarily lung carcinogen via inhalation.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2B",
-      "source_db": "IARC Monographs Vol. 49 (1990)",
-      "exposure": "Nickel refining, welding, alloy production",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "NickelMetallic",
-      "canonical_label": "Nickel, metallic and alloys",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs Vol. 49 (1990)"
         }
       ]
     },
@@ -3872,21 +3852,6 @@
       "provenance": []
     },
     {
-      "id": "MethylmercuryCompounds",
-      "label": "Methylmercury compounds",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2B (Vol 58, 1993). Methylmercury is the primary toxic species; transported as methylmercury-cysteine complex via LAT1. 70-day half-life. Target: brain, kidney. Inorganic mercury is Group 3 (separate node).",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2B",
-      "exposure": "Contaminated fish/seafood, biomethylation in aquatic systems",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MethylmercuryCompounds",
-      "canonical_label": "Methylmercury compounds",
-      "provenance": []
-    },
-    {
       "id": "MercuryInorganicCompounds",
       "label": "Mercury and inorganic mercury compounds",
       "type": "Carcinogen",
@@ -3910,7 +3875,7 @@
       "id": "CobaltMetal",
       "label": "Cobalt metal (without tungsten carbide)",
       "type": "Carcinogen",
-      "detail": "IARC Group 2A (Vol 131, 2023). Cobalt metal upgraded from Group 2B. Releases Co2+ ions in vivo, mimicking hypoxia via EGLN1 inhibition. Target: lung, thyroid. Soluble cobalt(II) salts also Group 2A; cobalt(II) oxide is Group 2B (separate node).",
+      "detail": "IARC Group 2A (Vol 131, 2023). Cobalt metal upgraded from Group 2B. Releases Co2+ ions in vivo, mimicking hypoxia via EGLN1 inhibition. Target: lung, thyroid. Soluble cobalt(II) salts also Group 2A.",
       "group": "Heavy Metals",
       "carcinogen_group_id": "group_heavy_metals",
       "iarc": "Group 2A",
@@ -3919,41 +3884,6 @@
       "match_status": "canonical",
       "canonical_id": "CobaltMetal",
       "canonical_label": "Cobalt metal (without tungsten carbide)",
-      "provenance": []
-    },
-    {
-      "id": "CobaltOxide",
-      "label": "Cobalt(II) oxide",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2B (Vol 131, 2023). Cobalt(II) oxide. Sufficient evidence in animals. Lower bioavailability than cobalt metal or soluble salts; different mechanism profile.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2B",
-      "source_db": "IARC Monographs Vol. 131 (2023)",
-      "exposure": "Pigment production, ceramic industry, catalyst manufacturing",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "CobaltOxide",
-      "canonical_label": "Cobalt(II) oxide",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs Vol. 131 (2023)"
-        }
-      ]
-    },
-    {
-      "id": "AntimonyTrivalent",
-      "label": "Trivalent antimony compounds",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2A (Vol 131, 2023). Trivalent antimony (SbIII) has sufficient evidence in animals and strong mechanistic evidence. Often co-toxic with arsenic; interacts with GSTO1. Target: lung, heart, liver.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2A",
-      "exposure": "Flame retardants, semiconductors, glass manufacturing",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "AntimonyTrivalent",
-      "canonical_label": "Trivalent antimony compounds",
       "provenance": []
     },
     {
@@ -4059,18 +3989,6 @@
       "match_status": "canonical",
       "canonical_id": "delta_ALA",
       "canonical_label": "Delta-ALA",
-      "provenance": []
-    },
-    {
-      "id": "MeHg_GSH",
-      "label": "Methylmercury-GSH",
-      "type": "Metabolite",
-      "detail": "Methylmercury-glutathione complex. Transported and excreted.",
-      "reactivity": "Intermediate",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "MeHg_GSH",
-      "canonical_label": "Methylmercury-GSH",
       "provenance": []
     },
     {
@@ -5396,7 +5314,116 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
-    }],
+    },
+    {
+      "id": "PCP",
+      "label": "Pentachlorophenol",
+      "type": "Carcinogen",
+      "detail": "Pentachlorophenol (CAS 87-86-5). IARC Group 1 (Volume 117), based on sufficient evidence for non-Hodgkin lymphoma. Yeast expressing human CYP3A4 oxidizes it to tetrachlorohydroquinone in vitro. Exposed people mainly excrete the glucuronide and sulfate.",
+      "group": "Organochlorines",
+      "carcinogen_group_id": "group_organochlorines",
+      "iarc": "Group 1",
+      "source_db": "IARC",
+      "evidence": "IARC Volume 117 classified pentachlorophenol as carcinogenic to humans (Group 1).",
+      "exposure": "Wood preservative and biocide",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "Volume 117",
+          "evidence": "Pentachlorophenol was classified as carcinogenic to humans (Group 1), based on sufficient evidence for non-Hodgkin lymphoma.",
+          "citation": "IARC Monographs Volume 117 news item",
+          "url": "https://www.iarc.who.int/wp-content/uploads/2018/07/Volume-117_news-item.pdf"
+        }
+      ]
+    },
+    {
+      "id": "TCHQ",
+      "label": "Tetrachlorohydroquinone",
+      "type": "Metabolite",
+      "detail": "Oxidative dechlorination product of pentachlorophenol. Autoxidizes to tetrachloro-1,4-benzoquinone.",
+      "reactivity": "High",
+      "source_db": "PubMed",
+      "evidence": "Human CYP3A4 expressed in yeast converts pentachlorophenol to tetrachlorohydroquinone (PMID:8759309).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8759309",
+          "pmid": "8759309",
+          "evidence": "Yeast expressing human CYP3A4 metabolized pentachlorophenol to tetrachlorohydroquinone.",
+          "citation": "Mehmood et al., Chemosphere 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8759309/"
+        }
+      ]
+    },
+    {
+      "id": "TCBQ",
+      "label": "Tetrachloro-1,4-benzoquinone",
+      "type": "Metabolite",
+      "detail": "Quinone formed by autoxidation of tetrachlorohydroquinone. Reacts with deoxyguanosine.",
+      "reactivity": "High",
+      "source_db": "PubMed",
+      "evidence": "Tetrachloro-p-hydroquinone autoxidizes under physiological conditions (PMID:7871550).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "7871550",
+          "pmid": "7871550",
+          "evidence": "Tetrachloro-p-hydroquinone autoxidizes to its semiquinone under physiological conditions.",
+          "citation": "Dahlhaus et al., Toxicol Lett 1994",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7871550/"
+        }
+      ]
+    },
+    {
+      "id": "Cl4BQ_dG",
+      "label": "Dichlorobenzoquinone-1,N2-etheno-dG",
+      "type": "DNA_Adduct",
+      "detail": "Deoxyguanosine adduct in which tetrachloro-1,4-benzoquinone displaces two chlorines at the 1- and N2-positions of dG. Characterized from a chemical reaction, not from an exposed person.",
+      "source_db": "PubMed",
+      "evidence": "Tetrachlorobenzoquinone reacts with deoxyguanosine to form dichlorobenzoquinone-1,N2-etheno-dG (PMID:16300387).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16300387",
+          "pmid": "16300387",
+          "evidence": "The predominant product of deoxyguanosine plus tetrachlorobenzoquinone is a dichlorobenzoquinone nucleoside substituted at the 1- and N2-positions of dG.",
+          "citation": "Nguyen et al., Chem Res Toxicol 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16300387/"
+        }
+      ]
+    },
+    {
+      "id": "Lindane",
+      "label": "Lindane",
+      "type": "Carcinogen",
+      "detail": "gamma-Hexachlorocyclohexane (CAS 58-89-9). IARC Group 1 (Volume 113), based on sufficient evidence for non-Hodgkin lymphoma. Human liver microsomes oxidize it, but no CYP isoform has been assigned to that oxidation. Lindane induces CYP3A4 and CYP2B6 protein in human hepatocytes.",
+      "group": "Organochlorines",
+      "carcinogen_group_id": "group_organochlorines",
+      "iarc": "Group 1",
+      "source_db": "IARC",
+      "evidence": "IARC Volume 113 classified lindane as carcinogenic to humans (Group 1).",
+      "exposure": "Agricultural insecticide and former scabies treatment",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "Volume 113",
+          "evidence": "Lindane was classified as carcinogenic to humans (Group 1), based on sufficient evidence for non-Hodgkin lymphoma.",
+          "citation": "IARC press release on DDT, lindane, and 2,4-D",
+          "url": "https://www.iarc.who.int/wp-content/uploads/2018/07/pr236_E.pdf"
+        }
+      ]
+    }
+  ],
   "edges": [
     {
       "source": "LeadInorganicCompounds",
@@ -9708,29 +9735,6 @@
       "provenance": []
     },
     {
-      "source": "MethylmercuryCompounds",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "MethylmercuryCompounds",
-      "evidence": "Methylmercury causes mitochondrial ROS and oxidative DNA damage; 8-OHdG elevated in brain and kidney of MeHg-exposed animals (IARC Vol 58, 1993)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Methylmercury causes mitochondrial ROS and oxidative DNA damage; 8-OHdG elevated in brain and kidney of MeHg-exposed animals (IARC Vol 58, 1993)"
-        }
-      ]
-    },
-    {
-      "source": "MethylmercuryCompounds",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "MethylmercuryCompounds",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "Be",
       "target": "8_OHdG",
       "type": "SCHEMATIC_LINKAGE",
@@ -9743,66 +9747,6 @@
           "evidence": "Beryllium-induced chronic inflammation (berylliosis) generates ROS via activated macrophages; 8-OHdG elevated in beryllium-exposed lung tissue (IARC Vol 100C, 2012)"
         }
       ]
-    },
-    {
-      "source": "Co_plus2",
-      "target": "EGLN1",
-      "type": "INHIBITS",
-      "carcinogen": "CobaltOxide",
-      "evidence": "Co(II) oxide releases Co2+ ions in vivo, inhibiting EGLN1 prolyl hydroxylase; same mechanism as cobalt metal but lower bioavailability (IARC Vol 131, 2023)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Co(II) oxide releases Co2+ ions in vivo, inhibiting EGLN1 prolyl hydroxylase; same mechanism as cobalt metal but lower bioavailability (IARC Vol 131, 2023)"
-        }
-      ]
-    },
-    {
-      "source": "CobaltOxide",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "CobaltOxide",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "source": "CobaltOxide",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "CobaltOxide",
-      "evidence": "Co2+ release from CoO generates ROS via HIF-1α stabilization; oxidative DNA damage in CoO-exposed cells (IARC Vol 131, 2023)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Co2+ release from CoO generates ROS via HIF-1α stabilization; oxidative DNA damage in CoO-exposed cells (IARC Vol 131, 2023)"
-        }
-      ]
-    },
-    {
-      "source": "NickelMetallic",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "NickelMetallic",
-      "evidence": "Metallic nickel induces oxidative DNA damage via chronic inflammation and epigenetic alterations; 8-OHdG elevated in metallic Ni-exposed lung tissue (IARC Vol 49, 1990)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Metallic nickel induces oxidative DNA damage via chronic inflammation and epigenetic alterations; 8-OHdG elevated in metallic Ni-exposed lung tissue (IARC Vol 49, 1990)"
-        }
-      ]
-    },
-    {
-      "source": "NickelMetallic",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "NickelMetallic",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
     },
     {
       "source": "NOH_MeIQx",
@@ -9829,20 +9773,6 @@
       "provenance": [
         {
           "evidence": "SMF alkylates deoxyadenosine at N6 and deoxyguanosine; detected in liver of SMF-exposed animals (PMID:22563731; PMID:26454887)"
-        }
-      ]
-    },
-    {
-      "source": "AntimonyTrivalent",
-      "target": "8_OHdG",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "AntimonyTrivalent",
-      "evidence": "Trivalent antimony [Sb(III)] generates ROS via mitochondrial disruption and inhibits DNA repair; 8-OHdG elevated in Sb(III)-exposed cells (IARC Vol 131, 2023, Group 2A)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Trivalent antimony [Sb(III)] generates ROS via mitochondrial disruption and inhibits DNA repair; 8-OHdG elevated in Sb(III)-exposed cells (IARC Vol 131, 2023, Group 2A)"
         }
       ]
     },
@@ -9902,34 +9832,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-    {
-      "source": "MethylmercuryCompounds",
-      "target": "MeHg_GSH",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "MethylmercuryCompounds",
-      "evidence": "Methylmercury conjugates with GSH via thiol group to form MeHg-GSH complex; PMC6635095",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "Methylmercury conjugates with GSH via thiol group to form MeHg-GSH complex; PMC6635095"
-        }
-      ]
-    },
-    {
-      "source": "GSH",
-      "target": "MeHg_GSH",
-      "type": "SCHEMATIC_LINKAGE",
-      "carcinogen": "MethylmercuryCompounds",
-      "evidence": "GSH thiol group conjugates with MeHg forming MeHg-GSH complex; PMC6635095",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "GSH thiol group conjugates with MeHg forming MeHg-GSH complex; PMC6635095"
-        }
-      ]
     },
     {
       "source": "Acetaldehyde_int",
@@ -11231,13 +11133,6 @@
     },
     {
       "source": "group_heavy_metals",
-      "target": "AntimonyTrivalent",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
       "target": "ArsenicInorganic",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
@@ -11266,13 +11161,6 @@
     },
     {
       "source": "group_heavy_metals",
-      "target": "CobaltOxide",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
       "target": "CrVI",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
@@ -11294,21 +11182,7 @@
     },
     {
       "source": "group_heavy_metals",
-      "target": "MethylmercuryCompounds",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
       "target": "NickelCompounds",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
-      "target": "NickelMetallic",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
       "evidence": "Carcinogen group membership derived from the member node's group value."
@@ -12123,7 +11997,170 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10837014/"
         }
       ]
-    }],
+    },
+    {
+      "source": "PCP",
+      "target": "CYP3A4",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "PCP",
+      "evidence": "Yeast expressing human CYP3A4 metabolizes pentachlorophenol to tetrachlorohydroquinone (PMID:8759309). Human liver homogenate performs the same conversion without naming the isoform (PMID:4074922). The oxidative step is in vitro.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8759309",
+          "pmid": "8759309",
+          "evidence": "Yeast expressing human CYP3A4 metabolized pentachlorophenol to tetrachlorohydroquinone.",
+          "citation": "Mehmood et al., Chemosphere 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8759309/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "4074922",
+          "pmid": "4074922",
+          "evidence": "Human liver homogenate metabolizes pentachlorophenol to tetrachlorohydroquinone.",
+          "citation": "Juhl et al., Bull Environ Contam Toxicol 1985",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4074922/"
+        }
+      ]
+    },
+    {
+      "source": "CYP3A4",
+      "target": "TCHQ",
+      "type": "PRODUCES",
+      "carcinogen": "PCP",
+      "substrate_node_id": "PCP",
+      "label": "tetrachlorohydroquinone",
+      "evidence": "Yeast expressing human CYP3A4 converts pentachlorophenol to tetrachlorohydroquinone (PMID:8759309). This is an in vitro oxidation. Glucuronide and sulfate conjugates are the metabolites confirmed in exposed people.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8759309",
+          "pmid": "8759309",
+          "evidence": "Pentachlorophenol was further transformed into tetrachlorohydroquinone by yeast expressing human CYP3A4.",
+          "citation": "Mehmood et al., Chemosphere 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8759309/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "Volume 117",
+          "evidence": "The metabolites confirmed in humans in vivo are the glucuronide and sulfate conjugates. Oxidation to tetrachlorohydroquinone is demonstrated in vitro.",
+          "citation": "IARC Monographs Volume 117, mechanistic data",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK543330/"
+        }
+      ]
+    },
+    {
+      "source": "TCHQ",
+      "target": "TCBQ",
+      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "carcinogen": "PCP",
+      "label": "autoxidation",
+      "evidence": "Tetrachloro-p-hydroquinone autoxidizes to its semiquinone under physiological conditions (PMID:7871550).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "7871550",
+          "pmid": "7871550",
+          "evidence": "Tetrachloro-p-hydroquinone autoxidizes to its semiquinone radical under physiological conditions.",
+          "citation": "Dahlhaus et al., Toxicol Lett 1994",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7871550/"
+        }
+      ]
+    },
+    {
+      "source": "TCBQ",
+      "target": "Cl4BQ_dG",
+      "type": "FORMS_ADDUCT",
+      "carcinogen": "PCP",
+      "label": "dichlorobenzoquinone-etheno-dG",
+      "evidence": "Tetrachlorobenzoquinone reacts with deoxyguanosine to form dichlorobenzoquinone-1,N2-etheno-dG (PMID:16300387). This is a chemical reaction, not an adduct measured in an exposed person. A rat liver DNA adduct co-migrates with a tetrachloro-1,4-benzoquinone product (PMID:11872646).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "16300387",
+          "pmid": "16300387",
+          "evidence": "The predominant product of deoxyguanosine plus tetrachlorobenzoquinone is dichlorobenzoquinone-1,N2-etheno-dG.",
+          "citation": "Nguyen et al., Chem Res Toxicol 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16300387/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "11872646",
+          "pmid": "11872646",
+          "evidence": "One hepatic DNA adduct in rats exposed to pentachlorophenol co-migrated with the adduct induced by tetrachloro-1,4-benzoquinone.",
+          "citation": "Lin et al., Carcinogenesis 2002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11872646/"
+        }
+      ]
+    },
+    {
+      "source": "group_organochlorines",
+      "target": "PCP",
+      "type": "INCLUDES",
+      "label": "Group membership: Organochlorines",
+      "evidence": "Carcinogen group membership derived from the member node's group value."
+    },
+    {
+      "source": "Lindane",
+      "target": "CYP3A4",
+      "type": "INDUCES",
+      "carcinogen": "Lindane",
+      "evidence": "In primary human hepatocytes, lindane was among the most potent organochlorine inducers of CYP3A4 protein (PMID:15548381). IARC Volume 113 identifies the concentration as 10 micromolar. This is induction, not evidence that CYP3A4 oxidizes lindane.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "15548381",
+          "pmid": "15548381",
+          "evidence": "Lindane induced CYP3A4 protein in primary human hepatocytes and activated human PXR.",
+          "citation": "Lemaire et al., Biochem Pharmacol 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15548381/"
+        }
+      ]
+    },
+    {
+      "source": "Lindane",
+      "target": "CYP2B6",
+      "type": "INDUCES",
+      "carcinogen": "Lindane",
+      "evidence": "In primary human hepatocytes, lindane increased CYP2B6 protein about 3-fold (PMID:15548381). IARC Volume 113 identifies the concentration as 10 micromolar. This is induction, not catalytic oxidation of lindane.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "Volume 113",
+          "evidence": "gamma-Hexachlorocyclohexane at 10 micromolar induced CYP2B6 protein through PXR.",
+          "citation": "IARC Monographs Volume 113, mechanistic data, citing Lemaire et al. 2004",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK507432/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "15548381",
+          "pmid": "15548381",
+          "evidence": "Lindane increased CYP2B6 protein about 3-fold in primary human hepatocytes, and was among the most potent organochlorine inducers of CYP3A4 protein in the same system.",
+          "citation": "Lemaire et al., Biochem Pharmacol 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15548381/"
+        }
+      ]
+    },
+    {
+      "source": "group_organochlorines",
+      "target": "Lindane",
+      "type": "INCLUDES",
+      "label": "Group membership: Organochlorines",
+      "evidence": "Carcinogen group membership derived from the member node's group value."
+    }
+  ],
   "tissue_vocabulary": {
     "liver": "Liver",
     "lung": "Lung",
