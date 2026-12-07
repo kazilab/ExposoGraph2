@@ -1940,6 +1940,68 @@
       ]
     },
     {
+      "id": "Benzene_oxide",
+      "label": "Benzene oxide",
+      "type": "Metabolite",
+      "detail": "Initial epoxide from CYP2E1 oxidation of benzene; rearranges to phenol.",
+      "reactivity": "High",
+      "source_db": "PubMed",
+      "evidence": "Human liver microsomes form benzene oxide from benzene (PMID:9328163).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9328163",
+          "pmid": "9328163",
+          "evidence": "Human, mouse, and rat liver microsomes form benzene oxide from benzene.",
+          "citation": "Lovern et al., 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9328163/"
+        }
+      ]
+    },
+    {
+      "id": "Phenol",
+      "label": "Phenol",
+      "type": "Metabolite",
+      "detail": "Rearrangement product of benzene oxide; further oxidized to hydroquinone.",
+      "reactivity": "Intermediate",
+      "source_db": "PubMed",
+      "evidence": "Benzene oxide spontaneously rearranges to phenol (PMID:20036650).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "20036650",
+          "pmid": "20036650",
+          "evidence": "Benzene oxide spontaneously rearranges to phenol.",
+          "citation": "Monks et al., Chem Biol Interact 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20036650/"
+        }
+      ]
+    },
+    {
+      "id": "pBQ_dC",
+      "label": "3,N4-benzetheno-dC",
+      "type": "DNA_Adduct",
+      "detail": "Exocyclic deoxycytidine adduct formed by reaction of 1,4-benzoquinone with deoxycytidine.",
+      "source_db": "PubMed",
+      "evidence": "1,4-Benzoquinone reacts with deoxycytidine to form 3,N4-benzetheno-2'-deoxycytidine (PMID:7597048).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "7597048",
+          "pmid": "7597048",
+          "evidence": "p-Benzoquinone reacts with deoxycytidine to form 3-hydroxy-3,N4-benzetheno-2'-deoxycytidine.",
+          "citation": "Chenna et al., Proc Natl Acad Sci USA 1995",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7597048/"
+        }
+      ]
+    },
+    {
       "id": "Chloroethylene_oxide",
       "label": "Chloroethylene oxide",
       "type": "Metabolite",
@@ -10452,6 +10514,157 @@
           "pmid": "1664256",
           "evidence": "Human CYP2E1 oxidizes benzene (PMID:1664256).",
           "url": "https://pubmed.ncbi.nlm.nih.gov/1664256/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2E1",
+      "target": "Benzene_oxide",
+      "type": "PRODUCES",
+      "carcinogen": "Benzene",
+      "substrate_node_id": "Benzene",
+      "label": "benzene oxide",
+      "evidence": "CYP2E1 mediates the first oxidation of benzene to benzene oxide. Human liver microsomes form benzene oxide from benzene (PMID:9328163).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK550158",
+          "evidence": "The first step of benzene metabolism is primarily mediated by CYP2E1 to form benzene oxide.",
+          "citation": "IARC monograph on benzene, mechanistic and other relevant data",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK550158/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "9328163",
+          "pmid": "9328163",
+          "evidence": "Human liver microsomes form benzene oxide from benzene.",
+          "citation": "Lovern et al., 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9328163/"
+        }
+      ]
+    },
+    {
+      "source": "Benzene_oxide",
+      "target": "Phenol",
+      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "carcinogen": "Benzene",
+      "label": "rearrangement",
+      "evidence": "Benzene oxide spontaneously rearranges to phenol (PMID:20036650).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "20036650",
+          "pmid": "20036650",
+          "evidence": "Benzene oxide spontaneously rearranges to phenol.",
+          "citation": "Monks et al., Chem Biol Interact 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20036650/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK550158",
+          "evidence": "Benzene oxide spontaneously rearranges to phenol.",
+          "citation": "IARC monograph on benzene, mechanistic and other relevant data",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK550158/"
+        }
+      ]
+    },
+    {
+      "source": "Phenol",
+      "target": "CYP2E1",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "Benzene",
+      "evidence": "Purified rabbit CYP2E1 hydroxylates phenol to hydroquinone (PMID:2711391).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "2711391",
+          "pmid": "2711391",
+          "evidence": "Purified rabbit CYP2E1 hydroxylates phenol to hydroquinone as the only detected product.",
+          "citation": "Koop et al., 1989",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2711391/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "8211999",
+          "pmid": "8211999",
+          "evidence": "Reconstituted rat CYP2E1 forms hydroquinone as the major product from phenol.",
+          "citation": "Snyder et al., Toxicol Appl Pharmacol 1993",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8211999/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2E1",
+      "target": "HQ",
+      "type": "PRODUCES",
+      "carcinogen": "Benzene",
+      "substrate_node_id": "Phenol",
+      "label": "hydroquinone",
+      "evidence": "Purified rabbit CYP2E1 hydroxylates phenol to hydroquinone (PMID:2711391). Reconstituted rat CYP2E1 forms hydroquinone as the major product from phenol (PMID:8211999).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "2711391",
+          "pmid": "2711391",
+          "evidence": "Purified rabbit CYP2E1 hydroxylates phenol to hydroquinone as the only detected product.",
+          "citation": "Koop et al., 1989",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2711391/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "8211999",
+          "pmid": "8211999",
+          "evidence": "Reconstituted rat CYP2E1 forms hydroquinone as the major product from phenol.",
+          "citation": "Snyder et al., Toxicol Appl Pharmacol 1993",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8211999/"
+        }
+      ]
+    },
+    {
+      "source": "Benzoquinone",
+      "target": "pBQ_dC",
+      "type": "FORMS_ADDUCT",
+      "carcinogen": "Benzene",
+      "label": "benzetheno-dC",
+      "evidence": "1,4-Benzoquinone reacts with deoxycytidine to form 3,N4-benzetheno-2'-deoxycytidine (PMID:7597048).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "7597048",
+          "pmid": "7597048",
+          "evidence": "p-Benzoquinone reacts with deoxycytidine to form 3-hydroxy-3,N4-benzetheno-2'-deoxycytidine.",
+          "citation": "Chenna et al., Proc Natl Acad Sci USA 1995",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7597048/"
+        }
+      ]
+    },
+    {
+      "source": "Benzoquinone",
+      "target": "NQO1",
+      "type": "DETOXIFIED_BY",
+      "carcinogen": "Benzene",
+      "label": "quinone reduction",
+      "evidence": "NQO1 reduces 1,4-benzoquinone formed from hydroquinone (PMID:9118890).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9118890",
+          "pmid": "9118890",
+          "evidence": "NQO1 reduces the quinones formed when peroxidases oxidize hydroquinone to 1,4-benzoquinone.",
+          "citation": "Ross et al., Environ Health Perspect 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9118890/"
         }
       ]
     },
