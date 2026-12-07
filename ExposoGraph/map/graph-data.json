@@ -1790,28 +1790,6 @@
       ]
     },
     {
-      "id": "NOH_Benzidine",
-      "label": "N-hydroxy-benzidine",
-      "type": "Metabolite",
-      "detail": "Benzidine activation intermediate represented for class completeness.",
-      "reactivity": "Intermediate",
-      "source_db": "Curated showcase",
-      "evidence": "Benzidine activation intermediate represented for class completeness.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "NOH_Benzidine",
-      "canonical_label": "N-hydroxy-benzidine",
-      "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "NOH_Benzidine",
-          "evidence": "Benzidine activation intermediate represented for class completeness.",
-          "citation": "Curated metabolite entry for N-hydroxy-benzidine"
-        }
-      ]
-    },
-    {
       "id": "NNK_hydroxyl",
       "label": "NNK alpha-hydroxylated intermediate",
       "type": "Metabolite",
@@ -3024,22 +3002,6 @@
       "provenance": []
     },
     {
-      "id": "PCE",
-      "label": "PCE",
-      "type": "Carcinogen",
-      "detail": "Tetrachloroethylene (perchloroethylene); current dry cleaning solvent. CYP2E1 oxidation to trichloroacetic acid. IARC Group 2A probable carcinogen.",
-      "group": "Chlorinated Solvents",
-      "carcinogen_group_id": "group_chlorinated_solvents",
-      "iarc": "Group 2A",
-      "exposure": "dry cleaning (occupational/residential), contaminated water",
-      "origin": "imported",
-      "match_status": "alias",
-      "canonical_id": "127-18-4",
-      "canonical_label": "Tetrachloroethylene",
-      "canonical_namespace": "iarc",
-      "provenance": []
-    },
-    {
       "id": "ALDH2",
       "label": "ALDH2",
       "type": "Enzyme",
@@ -3055,7 +3017,8 @@
           "tissue": "liver, esophagus, stomach"
         }
       ]
-    },    {
+    },
+    {
       "id": "ALDH1A1",
       "label": "ALDH1A1",
       "type": "Enzyme",
@@ -3099,7 +3062,6 @@
         }
       ]
     },
-
     {
       "id": "ADH1B",
       "label": "ADH1B",
@@ -3730,16 +3692,6 @@
       "provenance": []
     },
     {
-      "id": "Benzidine_dG",
-      "label": "N-(deoxyguanosin-8-yl)-benzidine",
-      "type": "DNA_Adduct",
-      "detail": "Major DNA adduct formed from N-hydroxy-benzidine via nitrenium ion; detected in bladder urothelium of aromatic amine-exposed workers. Miscoding lesion causing G→T transversions. Repaired by NER.",
-      "reactivity": "High",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "Cr_dG",
       "label": "Cr-1,N2-PdG (Cr-dG)",
       "type": "DNA_Adduct",
@@ -3809,32 +3761,6 @@
       "provenance": []
     },
     {
-      "id": "HCB",
-      "label": "Hexachlorobenzene (HCB)",
-      "type": "Carcinogen",
-      "detail": "Persistent organochlorine fungicide and industrial byproduct; weak AhR agonist and CYP1A1/CYP1B1 inducer. Linked to hepatic porphyria, thyroid cancer, and elevated breast-cancer risk (IARC Monograph 79).",
-      "group": "Organochlorines",
-      "carcinogen_group_id": "group_organochlorines",
-      "iarc": "Group 2B",
-      "exposure": "legacy fungicide residues, chlorinated solvent manufacture, dietary fat",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Lindane",
-      "label": "Lindane (γ-HCH)",
-      "type": "Carcinogen",
-      "detail": "Gamma-hexachlorocyclohexane; organochlorine insecticide classified Group 1 by IARC in 2015 (Monograph 113) based on non-Hodgkin lymphoma evidence. Acts via CAR/PXR-mediated CYP2B/CYP3A induction, GABA-A receptor antagonism, and oxidative stress.",
-      "group": "Organochlorines",
-      "carcinogen_group_id": "group_organochlorines",
-      "iarc": "Group 1",
-      "exposure": "legacy agricultural insecticide, head-lice pharmaceutical, persistent in soil and food chain",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "id": "DDT",
       "label": "DDT",
       "type": "Carcinogen",
@@ -3843,58 +3769,6 @@
       "carcinogen_group_id": "group_organochlorines",
       "iarc": "Group 2A",
       "exposure": "legacy agricultural/vector-control insecticide, global body-burden biomarker",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "PCP",
-      "label": "Pentachlorophenol (PCP)",
-      "type": "Carcinogen",
-      "detail": "Chlorinated phenol wood preservative and biocide; classified Group 1 by IARC in 2019 (Monograph 117) based on non-Hodgkin lymphoma and multiple myeloma evidence. AhR agonist with redox-cycling tetrachloro-p-benzoquinone metabolite; often co-contaminated with dioxins/furans.",
-      "group": "Organochlorines",
-      "carcinogen_group_id": "group_organochlorines",
-      "iarc": "Group 1",
-      "exposure": "sawmill/lumber workers, treated wood products, contaminated soil and groundwater",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Chlordane",
-      "label": "Chlordane (technical)",
-      "type": "Carcinogen",
-      "detail": "Technical-grade cyclodiene insecticide mixture; classified Group 2B by IARC in 1991 (Monograph 53). Primarily CAR/PXR activator; liver tumor promoter in rodents; persists in indoor dust from historic termiticide applications.",
-      "group": "Organochlorines",
-      "carcinogen_group_id": "group_organochlorines",
-      "iarc": "Group 2B",
-      "exposure": "legacy subterranean termiticide, indoor dust residues, dietary bioaccumulation",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Heptachlor",
-      "label": "Heptachlor",
-      "type": "Carcinogen",
-      "detail": "Cyclodiene insecticide co-formulated with chlordane; classified Group 2B by IARC in 1991 (Monograph 53). Bioactivated to more toxic heptachlor epoxide by hepatic CYPs; CAR/PXR-mediated tumor promotion.",
-      "group": "Organochlorines",
-      "carcinogen_group_id": "group_organochlorines",
-      "iarc": "Group 2B",
-      "exposure": "legacy termiticide, soil/sediment residues, dietary exposure via meat and dairy",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
-      "id": "Toxaphene",
-      "label": "Toxaphene",
-      "type": "Carcinogen",
-      "detail": "Complex chlorinated camphene mixture (~670 congeners); classified Group 2B by IARC in 2001 (Monograph 79). Mixed CAR/PXR and weak AhR agonism; GABA-A antagonism; long-range atmospheric transport to Arctic food webs.",
-      "group": "Organochlorines",
-      "carcinogen_group_id": "group_organochlorines",
-      "iarc": "Group 2B",
-      "exposure": "post-DDT-ban cotton insecticide, persistent in fish/marine mammals, Arctic bioaccumulation",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
@@ -3913,46 +3787,6 @@
       "canonical_id": "LeadInorganicCompounds",
       "canonical_label": "Lead compounds, inorganic",
       "provenance": []
-    },
-    {
-      "id": "LeadMetallic",
-      "label": "Lead, metallic",
-      "type": "Carcinogen",
-      "detail": "IARC Group 2B (Vol 23, Suppl. 7, 1987). Metallic lead evaluated separately from inorganic lead compounds. Same bone accumulation and ALAD inhibition mechanism, but weaker carcinogenicity evidence.",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 2B",
-      "source_db": "IARC Monographs Vol. 23 / Suppl. 7 (1987)",
-      "exposure": "Lead smelting, sheet lead, radiation shielding",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "LeadMetallic",
-      "canonical_label": "Lead, metallic",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs Vol. 23 / Suppl. 7 (1987)"
-        }
-      ]
-    },
-    {
-      "id": "LeadOrganicCompounds",
-      "label": "Lead compounds, organic",
-      "type": "Carcinogen",
-      "detail": "IARC Group 3 (Vol 87, 2006). Organolead compounds (tetraethyl lead, tetramethyl lead). Not classifiable. Note: organic lead is metabolized to ionic lead, which exerts same toxicity as inorganic lead (IARC Vol 87).",
-      "group": "Heavy Metals",
-      "carcinogen_group_id": "group_heavy_metals",
-      "iarc": "Group 3",
-      "source_db": "IARC Monographs Vol. 87 (2006)",
-      "exposure": "Leaded gasoline (historical), PVC stabilizers",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "LeadOrganicCompounds",
-      "canonical_label": "Lead compounds, organic",
-      "provenance": [
-        {
-          "source_db": "IARC Monographs Vol. 87 (2006)"
-        }
-      ]
     },
     {
       "id": "MethylmercuryCompounds",
@@ -5479,8 +5313,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10626225/"
         }
       ]
-    }
-  ],
+    }],
   "edges": [
     {
       "source": "LeadInorganicCompounds",
@@ -5551,7 +5384,7 @@
         }
       ]
     },
-        {
+    {
       "source": "MercuryInorganicCompounds",
       "target": "GPx",
       "type": "INHIBITS",
@@ -6307,7 +6140,7 @@
         }
       ]
     },
-        {
+    {
       "source": "AFB1_epoxide",
       "target": "GSTM1",
       "type": "DETOXIFIED_BY",
@@ -6527,7 +6360,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-            {
+    {
       "source": "GSTM1",
       "target": "hsa00980",
       "type": "PATHWAY",
@@ -6548,7 +6381,7 @@
         }
       ]
     },
-            {
+    {
       "source": "Chloroethylene_oxide",
       "target": "Chloroacetaldehyde",
       "type": "TRANSFORMS_SPONTANEOUSLY",
@@ -6617,7 +6450,7 @@
         }
       ]
     },
-        {
+    {
       "source": "Phosphoramide_mustard",
       "target": "GSTA1",
       "type": "DETOXIFIED_BY",
@@ -7002,7 +6835,7 @@
         }
       ]
     },
-        {
+    {
       "source": "CPD",
       "target": "XPA",
       "type": "REPAIRED_BY",
@@ -7082,7 +6915,7 @@
         }
       ]
     },
-        {
+    {
       "source": "8_OHdG",
       "target": "OGG1",
       "type": "REPAIRED_BY",
@@ -7962,7 +7795,7 @@
         }
       ]
     },
-            {
+    {
       "source": "MMA_III",
       "target": "ROS_metal",
       "type": "SCHEMATIC_LINKAGE",
@@ -8129,15 +7962,6 @@
       "provenance": []
     },
     {
-      "source": "PCE",
-      "target": "chlorinated_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "PCE",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-    {
       "source": "Acetaldehyde_int",
       "target": "ALDH2",
       "type": "DETOXIFIED_BY",
@@ -8154,7 +7978,8 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/19164089/"
         }
       ]
-    },    {
+    },
+    {
       "source": "Acetaldehyde_int",
       "target": "ALDH1A1",
       "type": "DETOXIFIED_BY",
@@ -8208,7 +8033,6 @@
         }
       ]
     },
-
     {
       "source": "Formaldehyde",
       "target": "ALDH2",
@@ -8649,7 +8473,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
+    {
       "source": "Busulfan",
       "target": "alkylating_pathway",
       "type": "PATHWAY",
@@ -8737,7 +8561,7 @@
         }
       ]
     },
-        {
+    {
       "source": "Acrolein",
       "target": "Acr_dG",
       "type": "FORMS_ADDUCT",
@@ -8950,25 +8774,7 @@
       "match_status": "unmatched",
       "provenance": []
     },
-        {
-      "source": "HCB",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "HCB",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-        {
-      "source": "PCP",
-      "target": "dioxin_pathway",
-      "type": "PATHWAY",
-      "carcinogen": "PCP",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-            {
+    {
       "source": "CYP1A1",
       "target": "AL_nitrenium",
       "type": "PRODUCES",
@@ -9043,7 +8849,7 @@
       "canonical_namespace": "schema",
       "provenance": []
     },
-        {
+    {
       "source": "AristolochicAcid",
       "target": "aristolochic_pathway",
       "type": "PATHWAY",
@@ -9279,7 +9085,7 @@
       "canonical_namespace": "schema",
       "provenance": []
     },
-            {
+    {
       "source": "CPD",
       "target": "hsa05204",
       "type": "PATHWAY",
@@ -9417,7 +9223,7 @@
       "canonical_namespace": "schema",
       "provenance": []
     },
-                    {
+    {
       "source": "Radon",
       "target": "Radon_decay_products",
       "type": "TRANSFORMS_SPONTANEOUSLY",
@@ -9492,7 +9298,7 @@
       "canonical_namespace": "schema",
       "provenance": []
     },
-        {
+    {
       "source": "Acetaldehyde",
       "target": "N2_ethylidene_dG",
       "type": "FORMS_ADDUCT",
@@ -9575,7 +9381,7 @@
         }
       ]
     },
-        {
+    {
       "source": "DDT",
       "target": "ESR1",
       "type": "AGONIZES",
@@ -9596,7 +9402,7 @@
         }
       ]
     },
-                        {
+    {
       "source": "DHT",
       "target": "AR",
       "type": "AGONIZES",
@@ -9795,7 +9601,7 @@
         }
       ]
     },
-        {
+    {
       "source": "CobaltMetal",
       "target": "8_OHdG",
       "type": "SCHEMATIC_LINKAGE",
@@ -9892,24 +9698,6 @@
         }
       ]
     },
-        {
-      "source": "LeadMetallic",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "LeadMetallic",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
-        {
-      "source": "LeadOrganicCompounds",
-      "target": "metal_carcinogenesis",
-      "type": "PATHWAY",
-      "carcinogen": "LeadOrganicCompounds",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": []
-    },
     {
       "source": "NickelMetallic",
       "target": "8_OHdG",
@@ -9932,20 +9720,6 @@
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": []
-    },
-        {
-      "source": "NOH_Benzidine",
-      "target": "Benzidine_dG",
-      "type": "FORMS_ADDUCT",
-      "carcinogen": "Benzidine",
-      "evidence": "N-hydroxy-benzidine esterified by NAT/OAT to reactive nitrenium ion; forms N-(deoxyguanosin-8-yl)-benzidine in bladder urothelium (IARC Vol 99, 2010)",
-      "origin": "imported",
-      "match_status": "unmatched",
-      "provenance": [
-        {
-          "evidence": "N-hydroxy-benzidine esterified by NAT/OAT to reactive nitrenium ion; forms N-(deoxyguanosin-8-yl)-benzidine in bladder urothelium (IARC Vol 99, 2010)"
-        }
-      ]
     },
     {
       "source": "NOH_MeIQx",
@@ -9989,7 +9763,7 @@
         }
       ]
     },
-        {
+    {
       "source": "Dibenz_ah_anthracene",
       "target": "hsa05204",
       "type": "PATHWAY",
@@ -10024,7 +9798,7 @@
         }
       ]
     },
-            {
+    {
       "source": "Naphthalene_1_2_oxide",
       "target": "Naphthalene_dG",
       "type": "FORMS_ADDUCT",
@@ -10870,7 +10644,7 @@
         }
       ]
     },
-        {
+    {
       "source": "CAR",
       "target": "CYP2B6",
       "type": "INDUCES",
@@ -11153,13 +10927,6 @@
     },
     {
       "source": "group_chlorinated_solvents",
-      "target": "PCE",
-      "type": "INCLUDES",
-      "label": "Group membership: Chlorinated Solvents",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_chlorinated_solvents",
       "target": "TCE",
       "type": "INCLUDES",
       "label": "Group membership: Chlorinated Solvents",
@@ -11286,20 +11053,6 @@
     },
     {
       "source": "group_heavy_metals",
-      "target": "LeadMetallic",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
-      "target": "LeadOrganicCompounds",
-      "type": "INCLUDES",
-      "label": "Group membership: Heavy Metals",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_heavy_metals",
       "target": "MercuryInorganicCompounds",
       "type": "INCLUDES",
       "label": "Group membership: Heavy Metals",
@@ -11377,49 +11130,7 @@
     },
     {
       "source": "group_organochlorines",
-      "target": "Chlordane",
-      "type": "INCLUDES",
-      "label": "Group membership: Organochlorines",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_organochlorines",
       "target": "DDT",
-      "type": "INCLUDES",
-      "label": "Group membership: Organochlorines",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_organochlorines",
-      "target": "HCB",
-      "type": "INCLUDES",
-      "label": "Group membership: Organochlorines",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_organochlorines",
-      "target": "Heptachlor",
-      "type": "INCLUDES",
-      "label": "Group membership: Organochlorines",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_organochlorines",
-      "target": "Lindane",
-      "type": "INCLUDES",
-      "label": "Group membership: Organochlorines",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_organochlorines",
-      "target": "PCP",
-      "type": "INCLUDES",
-      "label": "Group membership: Organochlorines",
-      "evidence": "Carcinogen group membership derived from the member node's group value."
-    },
-    {
-      "source": "group_organochlorines",
-      "target": "Toxaphene",
       "type": "INCLUDES",
       "label": "Group membership: Organochlorines",
       "evidence": "Carcinogen group membership derived from the member node's group value."
@@ -12138,8 +11849,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/10837014/"
         }
       ]
-    }
-  ],
+    }],
   "tissue_vocabulary": {
     "liver": "Liver",
     "lung": "Lung",
