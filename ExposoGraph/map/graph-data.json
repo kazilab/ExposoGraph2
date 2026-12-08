@@ -124,7 +124,7 @@
       "id": "NNK",
       "label": "NNK",
       "type": "Carcinogen",
-      "detail": "Tobacco-specific nitrosamine represented as a pyridyloxobutylating carcinogen context.",
+      "detail": "Tobacco-specific nitrosamine. Alpha-methylene hydroxylation methylates DNA; N-methyl hydroxylation pyridyloxobutylates DNA.",
       "group": "Nitrosamines",
       "carcinogen_group_id": "group_nitrosamines",
       "iarc": "Group 1",
@@ -1790,28 +1790,6 @@
       ]
     },
     {
-      "id": "NNK_hydroxyl",
-      "label": "NNK alpha-hydroxylated intermediate",
-      "type": "Metabolite",
-      "detail": "Primary NNK activation intermediate for the nitrosamine branch.",
-      "reactivity": "Intermediate",
-      "source_db": "Curated showcase",
-      "evidence": "Primary NNK activation intermediate for the nitrosamine branch.",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_id": "NNK_hydroxyl",
-      "canonical_label": "NNK alpha-hydroxylated intermediate",
-      "canonical_namespace": "curated_showcase",
-      "provenance": [
-        {
-          "source_db": "Curated showcase",
-          "record_id": "NNK_hydroxyl",
-          "evidence": "Primary NNK activation intermediate for the nitrosamine branch.",
-          "citation": "Curated metabolite entry for NNK alpha-hydroxylated intermediate"
-        }
-      ]
-    },
-    {
       "id": "AFQ1",
       "label": "Aflatoxin Q1",
       "type": "Metabolite",
@@ -2324,9 +2302,9 @@
       "id": "O6_methyl_dG",
       "label": "O6-methyl-dG",
       "type": "DNA_Adduct",
-      "detail": "Representative NDMA-derived methyl DNA adduct.",
+      "detail": "O6-methylguanine formed by the methyldiazonium ion. Reached from NDMA, NNK, and MNU.",
       "source_db": "Curated showcase",
-      "evidence": "Representative NDMA-derived methyl DNA adduct.",
+      "evidence": "O6-methylguanine formed by the methyldiazonium ion. Reached from NDMA, NNK, and MNU.",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_id": "O6_methyl_dG",
@@ -3036,7 +3014,7 @@
       "id": "NDEA",
       "label": "NDEA",
       "type": "Carcinogen",
-      "detail": "N-Nitrosodiethylamine; structurally related to NDMA. Found in cured meats, tobacco, and cosmetics. Activated by CYP2E1 alpha-hydroxylation analogous to NDMA pathway.",
+      "detail": "N-Nitrosodiethylamine. Activated by CYP2E1 and CYP2A6 alpha-hydroxylation to an ethyldiazonium ion, which forms O6-ethylguanine.",
       "group": "Nitrosamines",
       "carcinogen_group_id": "group_nitrosamines",
       "iarc": "Group 2A",
@@ -3052,7 +3030,7 @@
       "id": "TCE",
       "label": "TCE",
       "type": "Carcinogen",
-      "detail": "Trichloroethylene, IARC Group 1 for kidney cancer (IARC Monographs Volume 106). Human liver CYP2E1 oxidizes it to chloral hydrate (PMID:9070354).",
+      "detail": "Trichloroethylene, IARC Group 1 for kidney cancer (IARC Monographs Volume 106). CYP2E1 oxidizes it to chloral hydrate. GSTT1 conjugation forms DCVG, which is processed to DCVC and cleaved by cysteine-conjugate beta-lyase.",
       "group": "Chlorinated Solvents",
       "carcinogen_group_id": "group_chlorinated_solvents",
       "iarc": "Group 1",
@@ -3317,10 +3295,10 @@
       "id": "Methyldiazonium",
       "label": "Methyldiazonium ion",
       "type": "Metabolite",
-      "detail": "Reactive methylating species used to represent NDMA alkylation.",
+      "detail": "Reactive methylating ion formed by decomposition of alpha-hydroxylated NDMA, by NNK methylene hydroxylation, and by spontaneous decomposition of MNU.",
       "reactivity": "High",
       "source_db": "Curated showcase",
-      "evidence": "Reactive methylating species used to represent NDMA alkylation.",
+      "evidence": "Reactive methylating ion formed by decomposition of alpha-hydroxylated NDMA, by NNK methylene hydroxylation, and by spontaneous decomposition of MNU.",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_id": "Methyldiazonium",
@@ -5355,6 +5333,248 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
         }
       ]
+    },
+    {
+      "id": "NDEA_hydroxyl",
+      "label": "NDEA alpha-hydroxylated intermediate",
+      "type": "Metabolite",
+      "detail": "Unstable alpha-hydroxy metabolite of NDEA. Decomposes through an ethyl diazohydroxide to the ethyldiazonium ion.",
+      "reactivity": "High",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC9105260",
+          "evidence": "P450 alpha-hydroxylation of NDEA forms an unstable intermediate that decomposes to the ethyldiazonium ion.",
+          "citation": "Li Y, Hecht SS. Metabolic Activation and DNA Interactions of Carcinogenic N-Nitrosamines to Which Humans Are Commonly Exposed. Int J Mol Sci. 2022;23(9):4559.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
+        }
+      ]
+    },
+    {
+      "id": "Ethyldiazonium",
+      "label": "Ethyldiazonium ion",
+      "type": "Metabolite",
+      "detail": "Reactive ethylating species formed by decomposition of alpha-hydroxylated NDEA. Ethylates DNA, including O6-guanine.",
+      "reactivity": "High",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC9105260",
+          "evidence": "Alpha-hydroxylation of NDEA forms the electrophilic ethyldiazonium ion after decomposition of the unstable ethyl diazohydroxide. That intermediate produces O6-ethylguanine.",
+          "citation": "Li Y, Hecht SS. Int J Mol Sci. 2022;23(9):4559.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
+        }
+      ]
+    },
+    {
+      "id": "NNK_4_hydroxy",
+      "label": "4-hydroxy-NNK",
+      "type": "Metabolite",
+      "detail": "Product of NNK alpha-methylene hydroxylation (4-hydroxylation). Decomposes to the methyldiazonium ion.",
+      "reactivity": "High",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12975327",
+          "evidence": "Recombinant human CYP2A13 catalyzes NNK 4-hydroxylation. Methylene hydroxylation yields the methylating agent.",
+          "citation": "Jalas JR, Ding X, Murphy SE. Chem Res Toxicol. 2003;16(6):782-791.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/",
+          "pmid": "12975327"
+        }
+      ]
+    },
+    {
+      "id": "NNK_methyl_hydroxy",
+      "label": "alpha-methyl-hydroxy-NNK",
+      "type": "Metabolite",
+      "detail": "Product of NNK N-methyl hydroxylation. Decomposes to the pyridyloxobutylating diazohydroxide.",
+      "reactivity": "High",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12975327",
+          "evidence": "Recombinant human CYP2A13 catalyzes N-methyl hydroxylation of NNK, the path that yields pyridyloxobutylating species.",
+          "citation": "Jalas JR, Ding X, Murphy SE. Chem Res Toxicol. 2003;16(6):782-791.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/",
+          "pmid": "12975327"
+        }
+      ]
+    },
+    {
+      "id": "POB_diazohydroxide",
+      "label": "Pyridyloxobutyl diazohydroxide",
+      "type": "Metabolite",
+      "detail": "4-oxo-4-(3-pyridyl)-1-butanediazohydroxide, the pyridyloxobutylating agent formed from NNK methyl hydroxylation.",
+      "reactivity": "High",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC10003415",
+          "evidence": "NNK metabolism produces pyridyloxobutylating agents. O6-[4-oxo-4-(3-pyridyl)butyl]guanine is one of the resulting adducts.",
+          "citation": "Fahrer J, Christmann M. DNA Alkylation Damage by Nitrosamines and Relevant DNA Repair Pathways. Int J Mol Sci. 2023;24(5):4684.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003415/"
+        }
+      ]
+    },
+    {
+      "id": "O6_pob_dG",
+      "label": "O6-POB-dG",
+      "type": "DNA_Adduct",
+      "detail": "O6-[4-oxo-4-(3-pyridyl)butyl]guanine, a pyridyloxobutyl adduct of NNK. An O6-alkylguanine repaired by MGMT.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC10003415",
+          "evidence": "NNK forms pyridyloxobutyl adducts, including O6-[4-oxo-4-(3-pyridyl)butyl]guanine. MGMT removes alkyl adducts from the O6 position of guanine.",
+          "citation": "Fahrer J, Christmann M. Int J Mol Sci. 2023;24(5):4684.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003415/"
+        }
+      ]
+    },
+    {
+      "id": "DCVG",
+      "label": "DCVG",
+      "type": "Metabolite",
+      "detail": "S-(1,2-dichlorovinyl)glutathione, the glutathione conjugate of trichloroethylene.",
+      "reactivity": "Low",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Trichloroethylene undergoes glutathione conjugation to S-(1,2-dichlorovinyl)glutathione (DCVG).",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "id": "DCVCG",
+      "label": "DCV-cysteinylglycine",
+      "type": "Metabolite",
+      "detail": "S-(1,2-dichlorovinyl)-L-cysteinylglycine, the gamma-glutamyltransferase product of DCVG.",
+      "reactivity": "Low",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "DCVG is processed by gamma-glutamyltransferase and then cysteinylglycine dipeptidase to DCVC.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "id": "DCVC",
+      "label": "DCVC",
+      "type": "Metabolite",
+      "detail": "S-(1,2-dichlorovinyl)-L-cysteine, the cysteine conjugate processed from DCVG in the kidney.",
+      "reactivity": "Moderate",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Gamma-glutamyltransferase and cysteinylglycine dipeptidase convert DCVG to S-(1,2-dichlorovinyl)-L-cysteine (DCVC).",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "id": "DCVT",
+      "label": "Dichlorovinylthiol",
+      "type": "Metabolite",
+      "detail": "S-(1,2-dichlorovinyl)thiol, the reactive thiol released from DCVC by cysteine-conjugate beta-lyase. It rearranges to thioacylating species.",
+      "reactivity": "High",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Cysteine-conjugate beta-lyase cleaves DCVC to the reactive thiolate S-(1,2-dichlorovinyl)thiol, which rearranges to thioacylating species.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "id": "GGT",
+      "label": "GGT",
+      "type": "Enzyme",
+      "detail": "Gamma-glutamyltransferase on the renal proximal-tubule brush border. Removes glutamate from DCVG.",
+      "role": "Activation",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "DCVG is processed in the kidney by gamma-glutamyltransferase (GGT) and cysteinylglycine dipeptidase to DCVC.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "id": "CG_dipeptidase",
+      "label": "Cysteinylglycine dipeptidase",
+      "type": "Enzyme",
+      "detail": "Brush-border dipeptidase that converts the cysteinylglycine conjugate of trichloroethylene to DCVC.",
+      "role": "Activation",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Cysteinylglycine dipeptidase follows gamma-glutamyltransferase in the renal processing of DCVG to DCVC.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "id": "CCBL1",
+      "label": "CCBL1",
+      "type": "Enzyme",
+      "detail": "Cysteine-conjugate beta-lyase (official symbol KYAT1). Cleaves DCVC to dichlorovinylthiol. Other enzymes also catalyze this cleavage.",
+      "role": "Activation",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "NCBI Gene",
+          "record_id": "883",
+          "evidence": "CCBL1 is an alias of KYAT1, kynurenine aminotransferase 1.",
+          "citation": "NCBI Gene record for KYAT1 (Homo sapiens), alias CCBL1",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/883"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Cysteine-conjugate beta-lyase cleaves DCVC to S-(1,2-dichlorovinyl)thiol. The activity is shared by several enzymes.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -5941,30 +6161,6 @@
       "provenance": [
         {
           "evidence": "Secondary activation at higher NDMA concentrations (ATSDR TP-141)"
-        }
-      ]
-    },
-    {
-      "source": "CYP2A13",
-      "target": "NNK_hydroxyl",
-      "type": "PRODUCES",
-      "label": "Pulmonary alpha-hydroxylation",
-      "carcinogen": "NNK",
-      "substrate_node_id": "NNK",
-      "source_db": "PubMed",
-      "evidence": "Recombinant human CYP2A13 catalyzes NNK 4-hydroxylation, Km 3.6 uM and Vmax 13.8 pmol/min/pmol P450 (PMID:12975327).",
-      "origin": "imported",
-      "match_status": "canonical",
-      "canonical_predicate": "PRODUCES",
-      "canonical_namespace": "schema",
-      "provenance": [
-        {
-          "source_db": "PubMed",
-          "record_id": "12975327",
-          "pmid": "12975327",
-          "evidence": "Recombinant human CYP2A13 catalyzes NNK 4-hydroxylation, Km 3.6 uM and Vmax 13.8 pmol/min/pmol P450 (PMID:12975327).",
-          "citation": "Jalas et al., Chem Res Toxicol 2003",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/"
         }
       ]
     },
@@ -12009,6 +12205,443 @@
           "evidence": "Human P450 1A2 from both expression systems catalyzed N-hydroxylation of IQ.",
           "citation": "Hammons et al., Carcinogenesis 1997",
           "url": "https://pubmed.ncbi.nlm.nih.gov/9111224/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2E1",
+      "target": "NDMA_hydroxyl",
+      "type": "PRODUCES",
+      "carcinogen": "NDMA",
+      "substrate_node_id": "NDMA",
+      "label": "NDMA alpha-hydroxylation",
+      "evidence": "Human CYP2E1 alpha-hydroxylates NDMA to hydroxymethylnitrosamine, which decomposes to methyldiazonium and formaldehyde.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "ATSDR",
+          "record_id": "NBK601157",
+          "evidence": "NDMA is metabolized by CYP2E1 to hydroxymethylnitrosamine, which is nonenzymatically converted to formaldehyde and the reactive methyldiazonium ion.",
+          "citation": "ATSDR Toxicological Profile for N-Nitrosodimethylamine",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK601157/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "1423839",
+          "evidence": "Purified human CYP2E1 had the highest activity for NDMA activation to genotoxic products.",
+          "citation": "Yamazaki et al., Carcinogenesis, 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423839/",
+          "pmid": "1423839"
+        }
+      ]
+    },
+    {
+      "source": "CYP2E1",
+      "target": "NDEA_hydroxyl",
+      "type": "PRODUCES",
+      "carcinogen": "NDEA",
+      "substrate_node_id": "NDEA",
+      "label": "NDEA alpha-hydroxylation",
+      "evidence": "Human CYP2E1 activates NDEA. NDEA carcinogenicity is catalyzed by CYP2E1 and CYP2A6 alpha-hydroxylation.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC9105260",
+          "evidence": "NDEA metabolic activation is principally catalyzed by CYP2E1 and CYP2A6. Alpha-hydroxylation forms the ethyldiazonium ion after decomposition of the unstable intermediate.",
+          "citation": "Li Y, Hecht SS. Int J Mol Sci. 2022;23(9):4559.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10837014",
+          "evidence": "Human CYP2E1 activates NDEA. NDEA carcinogenicity is catalyzed by CYP2E1 and CYP2A6 alpha-hydroxylation.",
+          "citation": "Kushida et al., Carcinogenesis, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10837014/",
+          "pmid": "10837014"
+        }
+      ]
+    },
+    {
+      "source": "CYP2A6",
+      "target": "NDEA_hydroxyl",
+      "type": "PRODUCES",
+      "carcinogen": "NDEA",
+      "substrate_node_id": "NDEA",
+      "label": "NDEA alpha-hydroxylation",
+      "evidence": "Human CYP2A6 oxidizes NDEA to an alkyl diazohydroxide. CYP2A6 and CYP2E1 are the principal catalysts of NDEA alpha-hydroxylation.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC9105260",
+          "evidence": "NDEA metabolic activation is principally catalyzed by CYP2E1 and CYP2A6 alpha-hydroxylation.",
+          "citation": "Li Y, Hecht SS. Int J Mol Sci. 2022;23(9):4559.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "20061389",
+          "pmid": "20061389",
+          "evidence": "Human CYP2A6 oxidizes NDEA to an alkyl diazohydroxide and acetaldehyde.",
+          "citation": "Chowdhury G, Calcutt MW, Guengerich FP. J Biol Chem. 2010;285(11):8031-8044.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20061389/"
+        }
+      ]
+    },
+    {
+      "source": "NDEA_hydroxyl",
+      "target": "Ethyldiazonium",
+      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "carcinogen": "NDEA",
+      "evidence": "The unstable alpha-hydroxy NDEA intermediate decomposes to the ethyldiazonium ion.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC9105260",
+          "evidence": "The ethyldiazonium ion is formed after decomposition of the unstable intermediate from NDEA alpha-hydroxylation.",
+          "citation": "Li Y, Hecht SS. Int J Mol Sci. 2022;23(9):4559.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
+        }
+      ]
+    },
+    {
+      "source": "Ethyldiazonium",
+      "target": "O6_ethyl_dG",
+      "type": "FORMS_ADDUCT",
+      "carcinogen": "NDEA",
+      "label": "O6-ethylguanine",
+      "evidence": "Ethyldiazonium from NDEA alpha-hydroxylation ethylates guanine at O6.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC9105260",
+          "evidence": "The NDEA alpha-hydroxylation intermediate produces ethyl DNA adducts including O6-ethylguanine.",
+          "citation": "Li Y, Hecht SS. Int J Mol Sci. 2022;23(9):4559.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105260/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2A13",
+      "target": "NNK_4_hydroxy",
+      "type": "PRODUCES",
+      "carcinogen": "NNK",
+      "substrate_node_id": "NNK",
+      "label": "NNK 4-hydroxylation",
+      "evidence": "Recombinant human CYP2A13 catalyzes this NNK alpha-hydroxylation.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12975327",
+          "pmid": "12975327",
+          "evidence": "Recombinant human CYP2A13 catalyzes both NNK 4-hydroxylation and N-methyl hydroxylation.",
+          "citation": "Jalas JR, Ding X, Murphy SE. Chem Res Toxicol. 2003;16(6):782-791.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2A13",
+      "target": "NNK_methyl_hydroxy",
+      "type": "PRODUCES",
+      "carcinogen": "NNK",
+      "substrate_node_id": "NNK",
+      "label": "NNK N-methyl hydroxylation",
+      "evidence": "Recombinant human CYP2A13 catalyzes this NNK alpha-hydroxylation.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "12975327",
+          "pmid": "12975327",
+          "evidence": "Recombinant human CYP2A13 catalyzes both NNK 4-hydroxylation and N-methyl hydroxylation.",
+          "citation": "Jalas JR, Ding X, Murphy SE. Chem Res Toxicol. 2003;16(6):782-791.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12975327/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2A6",
+      "target": "NNK_4_hydroxy",
+      "type": "PRODUCES",
+      "carcinogen": "NNK",
+      "substrate_node_id": "NNK",
+      "label": "NNK 4-hydroxylation",
+      "evidence": "CYP2A6 activates NNK in human liver microsomes. Methylene hydroxylation yields 4-hydroxy-NNK, which decomposes to the methyldiazonium ion.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "1423839",
+          "pmid": "1423839",
+          "evidence": "Antibodies against CYP2A6 inhibited NNK activation in human liver microsomes by about 50 percent.",
+          "citation": "Yamazaki et al., Carcinogenesis, 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423839/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2A6",
+      "target": "NNK_methyl_hydroxy",
+      "type": "PRODUCES",
+      "carcinogen": "NNK",
+      "substrate_node_id": "NNK",
+      "label": "NNK N-methyl hydroxylation",
+      "evidence": "CYP2A6 activates NNK in human liver microsomes. N-methyl hydroxylation yields the intermediate that decomposes to the pyridyloxobutylating agent.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "1423839",
+          "pmid": "1423839",
+          "evidence": "Antibodies against CYP2A6 inhibited NNK activation in human liver microsomes by about 50 percent.",
+          "citation": "Yamazaki et al., Carcinogenesis, 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1423839/"
+        }
+      ]
+    },
+    {
+      "source": "NNK_4_hydroxy",
+      "target": "Methyldiazonium",
+      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "carcinogen": "NNK",
+      "evidence": "NNK methylene hydroxylation decomposes to the methyldiazonium ion, the same methylating species formed from NDMA.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC10003415",
+          "evidence": "NNK methylene hydroxylation produces the methyldiazonium ion and methyl DNA adducts, including O6-methylguanine.",
+          "citation": "Fahrer J, Christmann M. Int J Mol Sci. 2023;24(5):4684.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003415/"
+        }
+      ]
+    },
+    {
+      "source": "NNK_methyl_hydroxy",
+      "target": "POB_diazohydroxide",
+      "type": "TRANSFORMS_SPONTANEOUSLY",
+      "carcinogen": "NNK",
+      "evidence": "NNK methyl hydroxylation decomposes to the pyridyloxobutylating diazohydroxide.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC10003415",
+          "evidence": "Methyl hydroxylation of NNK produces pyridyloxobutylating agents.",
+          "citation": "Fahrer J, Christmann M. Int J Mol Sci. 2023;24(5):4684.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003415/"
+        }
+      ]
+    },
+    {
+      "source": "POB_diazohydroxide",
+      "target": "O6_pob_dG",
+      "type": "FORMS_ADDUCT",
+      "carcinogen": "NNK",
+      "label": "O6-pyridyloxobutylguanine",
+      "evidence": "The pyridyloxobutylating agent forms O6-[4-oxo-4-(3-pyridyl)butyl]guanine.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC10003415",
+          "evidence": "NNK pyridyloxobutylation forms O6-[4-oxo-4-(3-pyridyl)butyl]guanine.",
+          "citation": "Fahrer J, Christmann M. Int J Mol Sci. 2023;24(5):4684.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003415/"
+        }
+      ]
+    },
+    {
+      "source": "O6_pob_dG",
+      "target": "MGMT",
+      "type": "REPAIRED_BY",
+      "carcinogen": "NNK",
+      "evidence": "O6-POB-dG is an O6-alkylguanine. MGMT transfers O6-alkyl groups from guanine to an active-site cysteine.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PMC",
+          "record_id": "PMC10003415",
+          "evidence": "MGMT removes alkyl adducts from the O6 position of guanine, including the O6-pyridyloxobutyl adduct formed by NNK.",
+          "citation": "Fahrer J, Christmann M. Int J Mol Sci. 2023;24(5):4684.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003415/"
+        }
+      ]
+    },
+    {
+      "source": "TCE",
+      "target": "GSTT1",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "TCE",
+      "evidence": "GSTT1 conjugates trichloroethylene with glutathione. Kidney-cancer risk is higher in people with an active GSTT1 genotype.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "NTP",
+          "record_id": "NBK590886",
+          "evidence": "Kidney-cancer risk was increased among trichloroethylene-exposed people with a functioning GSTT1 gene, and not among people who cannot produce GSTT1.",
+          "citation": "National Toxicology Program, 15th Report on Carcinogens, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK590886/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Glutathione conjugation of trichloroethylene forms DCVG. GSTT1 conjugates small halogenated compounds such as trichloroethylene.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "GSTT1",
+      "target": "DCVG",
+      "type": "PRODUCES",
+      "carcinogen": "TCE",
+      "substrate_node_id": "TCE",
+      "label": "DCVG",
+      "evidence": "GST conjugation of trichloroethylene forms S-(1,2-dichlorovinyl)glutathione.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Trichloroethylene conjugation with glutathione releases S-(1,2-dichlorovinyl)glutathione (DCVG).",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "DCVG",
+      "target": "GGT",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "TCE",
+      "evidence": "Renal gamma-glutamyltransferase processes DCVG.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "DCVG is processed by gamma-glutamyltransferase on the proximal tubular brush border.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "GGT",
+      "target": "DCVCG",
+      "type": "PRODUCES",
+      "carcinogen": "TCE",
+      "substrate_node_id": "DCVG",
+      "label": "cysteinylglycine conjugate",
+      "evidence": "Gamma-glutamyltransferase removes glutamate from DCVG.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Gamma-glutamyltransferase is the first of the two brush-border hydrolases that process DCVG to DCVC.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "DCVCG",
+      "target": "CG_dipeptidase",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "TCE",
+      "evidence": "Cysteinylglycine dipeptidase hydrolyzes the cysteinylglycine conjugate.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Cysteinylglycine dipeptidase follows gamma-glutamyltransferase in the processing of DCVG to DCVC.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "CG_dipeptidase",
+      "target": "DCVC",
+      "type": "PRODUCES",
+      "carcinogen": "TCE",
+      "substrate_node_id": "DCVCG",
+      "label": "DCVC",
+      "evidence": "Cysteinylglycine dipeptidase yields S-(1,2-dichlorovinyl)-L-cysteine.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "The two brush-border hydrolases convert DCVG to S-(1,2-dichlorovinyl)-L-cysteine (DCVC).",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "DCVC",
+      "target": "CCBL1",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "TCE",
+      "evidence": "DCVC is a substrate of cysteine-conjugate beta-lyase.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "DCVC is cleaved by cysteine-conjugate beta-lyase to the reactive thiolate.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "CCBL1",
+      "target": "DCVT",
+      "type": "PRODUCES",
+      "carcinogen": "TCE",
+      "substrate_node_id": "DCVC",
+      "label": "dichlorovinylthiol",
+      "evidence": "Cysteine-conjugate beta-lyase cleaves DCVC to S-(1,2-dichlorovinyl)thiol.",
+      "origin": "user",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "IARC",
+          "record_id": "NBK294285",
+          "evidence": "Beta-lyase cleavage of DCVC generates S-(1,2-dichlorovinyl)thiol, which rearranges to thioacylating species.",
+          "citation": "IARC Monographs Volume 106, Trichloroethylene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
         }
       ]
     }
