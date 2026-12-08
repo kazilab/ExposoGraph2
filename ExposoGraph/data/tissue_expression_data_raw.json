@@ -917,6 +917,78 @@
       "esophagus": 0.3,
       "skin_not_sun_exposed": 0.1,
       "skin_sun_exposed": 0.1
+    },
+    "ALDH1A1": {
+      "liver": 453.0,
+      "lung": 103.9,
+      "prostate": 53.2,
+      "bladder": 32.5,
+      "colon": 170.2,
+      "breast": 60.7,
+      "kidney": 121.6,
+      "esophagus": 31.2,
+      "skin_not_sun_exposed": 12.6,
+      "skin_sun_exposed": 16.4
+    },
+    "GSTA1": {
+      "liver": 620.1,
+      "lung": 8.3,
+      "prostate": 7.8,
+      "bladder": 0.7,
+      "colon": 2.25,
+      "breast": 2.7,
+      "kidney": 234.5,
+      "esophagus": 3.5,
+      "skin_not_sun_exposed": 0.3,
+      "skin_sun_exposed": 0.8
+    },
+    "MPG": {
+      "liver": 72.9,
+      "lung": 49.4,
+      "prostate": 54.9,
+      "bladder": 46.1,
+      "colon": 44.0,
+      "breast": 50.0,
+      "kidney": 36.4,
+      "esophagus": 44.2,
+      "skin_not_sun_exposed": 39.9,
+      "skin_sun_exposed": 41.6
+    },
+    "POLH": {
+      "liver": 3.7,
+      "lung": 3.7,
+      "prostate": 3.4,
+      "bladder": 3.7,
+      "colon": 3.2,
+      "breast": 3.1,
+      "kidney": 2.8,
+      "esophagus": 4.9,
+      "skin_not_sun_exposed": 5.3,
+      "skin_sun_exposed": 5.9
+    },
+    "SULT1E1": {
+      "liver": 28.6,
+      "lung": 2.2,
+      "prostate": 0.8,
+      "bladder": 0.7,
+      "colon": 0.1,
+      "breast": 0.0,
+      "kidney": 0.3,
+      "esophagus": 0.7,
+      "skin_not_sun_exposed": 14.6,
+      "skin_sun_exposed": 18.4
+    },
+    "TDG": {
+      "liver": 12.1,
+      "lung": 8.8,
+      "prostate": 8.8,
+      "bladder": 7.9,
+      "colon": 9.25,
+      "breast": 8.3,
+      "kidney": 7.2,
+      "esophagus": 17.8,
+      "skin_not_sun_exposed": 12.6,
+      "skin_sun_exposed": 11.0
     }
   }
 }
