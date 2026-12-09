@@ -17,19 +17,14 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from ExposoGraph import (
     ui_data,
-    ui_flux,
     ui_manual,
     ui_map_viewer,
-    ui_sidebar,
 )
-from ExposoGraph._app_shared import get_engine, get_repository, start_engine
+from ExposoGraph._app_shared import get_engine, start_engine
 from ExposoGraph.branding import (
     APP_NAME,
     APP_TAGLINE,
     APP_VERSION,
-    CONTACT_EMAIL,
-    COPYRIGHT_HOLDER,
-    DEVELOPED_BY,
 )
 
 # ── Page config ──────────────────────────────────────────────────────────
@@ -54,39 +49,25 @@ st.markdown(
 # ── Session state bootstrap ──────────────────────────────────────────────
 
 engine = get_engine()
-repository = get_repository()
-
-if "extract_text" not in st.session_state:
-    st.session_state.extract_text = ""
-if "project_name" not in st.session_state:
-    st.session_state.project_name = "knowledge_graph"
-if "revision_note" not in st.session_state:
-    st.session_state.revision_note = ""
-
-# ── Sidebar ──────────────────────────────────────────────────────────────
-
-ui_sidebar.render(engine, repository)
+start_engine(engine)
 
 # ── Main area tabs ───────────────────────────────────────────────────────
 
 st.markdown(f"## {APP_NAME}")
 st.caption(f"{APP_TAGLINE} · Version {APP_VERSION}")
-st.caption(f"{DEVELOPED_BY} · {CONTACT_EMAIL} · Copyright {COPYRIGHT_HOLDER}")
+# st.caption(f"{DEVELOPED_BY} · {CONTACT_EMAIL} · Copyright {COPYRIGHT_HOLDER}")
 
-tab_map, tab_flux, tab_manual, tab_data = st.tabs(
+tab_map, tab_manual, tab_data = st.tabs(
     [
         "Reference Map",
-        "Flux Engine",
         "Manual Entry",
         "Raw Data",
     ]
 )
 
 with tab_map:
-    ui_map_viewer.render()
+    ui_map_viewer.render(engine)
 
-with tab_flux:
-    ui_flux.render()
 
 with tab_manual:
     ui_manual.render(engine)

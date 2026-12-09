@@ -105,7 +105,8 @@ def export_biomarker_mapping(data: dict[str, Any], out: Path) -> list[Path]:
             "partition_coefficient",
             "target_tissue",
             "target_enzyme",
-            "carcinogen_class",
+            "carcinogen_id",
+            "carcinogen_group_id",
             "Km_uM",
             "S_over_Km_central",
             "S_over_Km_range",
@@ -227,21 +228,6 @@ def export_interaction_parameters(data: dict[str, Any], out: Path) -> list[Path]
     write_csv(path, consumer_rows, ["consumer_id", "substrate_class", "enzyme", "gsh_per_umol_substrate"])
     written.append(path)
 
-    genotype_rows = []
-    for gene, variants in data.get("genotype_modifiers", {}).items():
-        if not isinstance(variants, dict):
-            continue
-        for variant_id, variant in variants.items():
-            row = {"gene": gene, "variant_id": variant_id}
-            if isinstance(variant, dict):
-                row.update(flatten_record(variant))
-            else:
-                row["value"] = variant
-            genotype_rows.append(row)
-    path = out / "interaction_parameters__genotype_modifiers.csv"
-    write_csv(path, genotype_rows, ["gene", "variant_id", "activity_multiplier", "frequency", "alleles"])
-    written.append(path)
-
     rule_rows = []
     for rule_type, rules in data.get("interaction_rules", {}).items():
         if isinstance(rules, list):
@@ -310,15 +296,6 @@ def export_kinetic_parameters(data: dict[str, Any], out: Path) -> list[Path]:
     write_csv(path, validation_rows, ["carcinogen_class", "validation_id", "value", "source"])
     written.append(path)
 
-    special_rows = []
-    for modifier_id, modifier in data.get("genotype_modifiers", {}).get("special_cases", {}).items():
-        row = {"modifier_id": modifier_id}
-        row.update(flatten_record(modifier))
-        special_rows.append(row)
-    path = out / "kinetic_parameters__genotype_special_cases.csv"
-    write_csv(path, special_rows, ["modifier_id", "phenotype", "activity_fraction", "mechanism", "source"])
-    written.append(path)
-
     weight_rows = []
     for gene, weights in data.get("tissue_expression_weights", {}).items():
         if gene == "description":
@@ -380,13 +357,15 @@ def export_proxy_flux(data: dict[str, Any], out: Path, stem: str) -> list[Path]:
                 {
                     k: v
                     for k, v in class_record.items()
-                    if k not in {"activation_terms", "detox_terms", "repair_terms"}
+                    if k not in {"pathways", "activation_terms", "detox_terms", "repair_terms"}
                 }
             )
         )
         summary_rows.append(summary)
-        for term_type in ("activation_terms", "detox_terms", "repair_terms"):
-            terms = class_record.get(term_type, {})
+        pathways = class_record.get("pathways", {})
+        if not isinstance(pathways, dict):
+            pathways = {}
+        for term_type, terms in pathways.items():
             if not isinstance(terms, dict):
                 continue
             for term_id, term_record in terms.items():
@@ -402,7 +381,7 @@ def export_proxy_flux(data: dict[str, Any], out: Path, stem: str) -> list[Path]:
     written.append(path)
 
     path = out / f"{stem}__terms.csv"
-    write_csv(path, term_rows, ["class", "term_type", "term_id", "gene", "equation", "km", "vmax", "confidence", "provenance_ref", "parameter_basis", "sources"])
+    write_csv(path, term_rows, ["class", "term_type", "term_id", "gene", "rate_law", "km", "vmax", "confidence", "provenance_ref", "parameter_basis", "sources"])
     written.append(path)
     return written
 

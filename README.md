@@ -2,7 +2,6 @@
 <!-- PyPI version badge -->
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ExposoGraph2.streamlit.app)
 [![PyPI version](https://img.shields.io/pypi/v/ExposoGraph.svg)](https://pypi.org/project/ExposoGraph/)
-[![Documentation Status](https://readthedocs.org/projects/ExposoGraph/badge/?version=latest)](https://ExposoGraph.readthedocs.io/en/latest/?badge=latest)
 <!-- [![ResearchSquare](https://img.shields.io/badge/ResearchSquare-rs--9202489%2Fv1-00A0E0.svg)](https://www.researchsquare.com/article/rs-9202489/v1) -->
 <!-- [![bioRxiv](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.03.22.713456-b31b1b.svg)](https://doi.org/10.64898/2026.03.22.713456) -->
 <!-- PyPI version badge -->
@@ -520,7 +519,6 @@ ExposoGraph/
 ├── exporter.py              # JSON, D3.js, HTML, GEXF export
 ├── graph_filters.py         # Validated/exploratory graph filtering helpers
 ├── graph_analysis.py        # Shortest path, centrality, metabolism chains
-├── grounding.py             # Canonical grounding and strict-mode preparation
 ├── llm_backend.py           # Pluggable LLM backends (OpenAI, Ollama)
 ├── llm_extractor.py         # LLM prompt + extraction pipeline
 ├── models.py                # Pydantic data models (Node, Edge, KnowledgeGraph)
@@ -540,7 +538,6 @@ ExposoGraph/
 ├── cross_species.py         # Allometric scaling and species comparisons
 ├── expanded_metals.py       # Expanded heavy-metal catalogue (Wave 2)
 ├── wave2_classes.py         # Wave 2 carcinogen class profiles
-├── unified_api.py           # PatientRiskProfile / patient_risk_query
 ├── population_simulation/   # Synthetic cohort generator + validation
 ├── data/                    # Bundled JSON parameter files
 │   ├── kinetic_parameters.json

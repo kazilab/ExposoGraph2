@@ -31,17 +31,9 @@
           "mppgl_mg_per_g": 40.0,
           "organ_weight_g": 1500.0
         },
-        "lung": {
-          "mppgl_mg_per_g": 20.0,
-          "organ_weight_g": 1000.0
-        },
         "kidney": {
           "mppgl_mg_per_g": 12.0,
           "organ_weight_g": 300.0
-        },
-        "intestine": {
-          "mppgl_mg_per_g": 35.0,
-          "organ_weight_g": 900.0
         }
       }
     },
@@ -112,13 +104,32 @@
     }
   },
   "carcinogen_classes": {
-    "PAH": {
+    "group_pahs": {
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_pahs",
+      "member_carcinogen_ids": ["BaP", "Benz_a_anthracene", "Dibenz_ah_anthracene", "Naphthalene"],
+      "graph_group": "PAHs",
       "index_carcinogen": "Benzo[a]pyrene",
       "description": "Polycyclic aromatic hydrocarbons — require metabolic activation to reactive diol-epoxide intermediates",
       "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "BaP",
+        "vmax_field": {"activation": "Vmax_pmol_min_pmolP450", "detoxification": "kcat_s"},
+        "km_field": "Km_uM",
+        "unit_note": "Activation in pmol/min/pmolP450; detox scaled via CLint normalization",
+        "activation_efficiency_term": {
+          "term": "EPHX1",
+          "reference_CLint": 40.0,
+          "output_field": "ephx1_efficiency"
+        },
+        "detox_total_scale": 764.0
+      },
       "pathways": {
         "activation": {
           "CYP1A1": {
+            "source_node_id": "BaP",
+            "target_node_id": "CYP1A1",
+            "rate_law": "michaelis_menten",
             "reaction": "BaP → BaP-7,8-oxide",
             "Km_uM": 0.054,
             "Vmax_pmol_min_pmolP450": 59.4,
@@ -129,6 +140,9 @@
             "tissue_expression": ["lung", "liver", "lymphocyte", "placenta"]
           },
           "CYP1B1": {
+            "source_node_id": "BaP",
+            "target_node_id": "CYP1B1",
+            "rate_law": "michaelis_menten",
             "reaction": "BaP → BaP-7,8-oxide",
             "Km_uM": 0.35,
             "Vmax_pmol_min_pmolP450": 5.0,
@@ -137,20 +151,13 @@
             "notes": "Vmax approximate (~5.0); lower efficiency than CYP1A1 in this scaling table. Numeric constants are CYP1B1 scaling proxies anchored to recombinant human CYP1B1 BaP metabolism literature.",
             "sources": ["PMID:9806168; DOI:10.1093/CARCIN/19.10.1847", "Chaudhary & Willett 2006 CYP1 probe kinetics"],
             "tissue_expression": ["lung", "prostate", "breast", "colon"]
-          },
-          "EPHX1": {
-            "reaction": "BaP-7,8-oxide → BaP-7,8-diol",
-            "Km_uM": 5.0,
-            "Vmax_nmol_min_mg": 200.0,
-            "CLint": 40.0,
-            "confidence": "low",
-            "notes": "Required intermediate step toward ultimate carcinogen BPDE; Vmax in nmol/min/mg microsomal protein. Current values are literature-derived estimates pending direct pair-specific source validation.",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["liver", "lung", "intestine"]
           }
         },
         "detoxification": {
           "GSTM1": {
+            "source_node_id": "BPDE",
+            "target_node_id": "GSTM1",
+            "rate_law": "clint_normalized",
             "reaction": "BPDE → BPDE-GSH conjugate",
             "Km_uM": 50.0,
             "kcat_s": 1.2,
@@ -162,6 +169,9 @@
             "tissue_expression": ["liver", "lung", "colon", "kidney"]
           },
           "GSTP1": {
+            "source_node_id": "BPDE",
+            "target_node_id": "GSTP1",
+            "rate_law": "clint_normalized",
             "reaction": "BPDE → BPDE-GSH conjugate",
             "Km_uM": 25.0,
             "kcat_s": 1.2,
@@ -178,14 +188,30 @@
         "CYP1A1_high_GSTM1_null_lung_cancer_OR": {"value": "4.67", "source": "Combined genotype studies"}
       }
     },
-    "Aflatoxin": {
+    "group_mycotoxins": {
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_mycotoxins",
+      "member_carcinogen_ids": ["AFB1"],
+      "graph_group": "Mycotoxins",
       "index_carcinogen": "Aflatoxin B1 (AFB1)",
       "description": "Mycotoxin requiring CYP-mediated epoxidation to the reactive AFB1-8,9-epoxide (AFBO); AFQ1 is a detoxification product",
       "kinetics_model": "mixed",
+      "aggregation": {
+        "exposure_default_field": "AFB1",
+        "vmax_field": {"activation": "Vmax_pmol_min_pmolP450", "detoxification": "Vmax_pmol_min_pmolP450"},
+        "km_field": "Km_uM",
+        "unit_note": "All fluxes in pmol/min/pmolP450; GSTA1 Vmax is estimated",
+        "status": "dedicated_function",
+        "notes": "Dedicated function: term-factor sharing (CYP3A4_AFQ1 reuses CYP3A4 gm/tw) is model-specific. Term kinetics, estimates, and fraction contributions live on the terms; entry/total rounding and the unit note are read from this block."
+      },
       "pathways": {
         "activation": {
           "CYP3A4": {
+            "source_node_id": "AFB1",
+            "target_node_id": "CYP3A4",
+            "rate_law": "hill",
             "reaction": "AFB1 → AFB1-8,9-epoxide (AFBO)",
+            "fraction_contribution": 0.45,
             "Km_uM": 49.6,
             "Vmax_pmol_min_pmolP450": 43.6,
             "CLint": 0.879,
@@ -197,7 +223,11 @@
             "tissue_expression": ["liver", "intestine", "lung"]
           },
           "CYP1A2": {
+            "source_node_id": "AFB1",
+            "target_node_id": "CYP1A2",
+            "rate_law": "michaelis_menten",
             "reaction": "AFB1 → AFB1-8,9-epoxide (AFBO)",
+            "fraction_contribution": 0.49,
             "Km_uM": 58.2,
             "Vmax_pmol_min_pmolP450": 283.0,
             "CLint": 4.86,
@@ -210,6 +240,10 @@
         },
         "detoxification": {
           "CYP3A4_AFQ1": {
+            "source_node_id": "AFB1",
+            "target_node_id": "CYP3A4",
+            "rate_law": "hill",
+            "hill_n": 2.0,
             "reaction": "AFB1 → AFQ1 (hydroxylation, non-reactive detox product)",
             "Km_uM": 160.0,
             "Vmax_pmol_min_pmolP450": 67.0,
@@ -220,8 +254,12 @@
             "tissue_expression": ["liver"]
           },
           "GSTA1": {
+            "source_node_id": "AFB1_epoxide",
+            "target_node_id": "GSTA1",
+            "rate_law": "michaelis_menten",
             "reaction": "AFBO → AFBO-GSH conjugate",
             "Km_uM": 10.0,
+            "Vmax_pmol_min_pmolP450_estimated": 0.05,
             "CLint_relative": 1.0,
             "confidence": "low",
             "notes": "GSTA1 is the main AFB1-epoxide conjugating enzyme in human liver; exact human Km is not well-established — estimate from rat/human comparison",
@@ -236,53 +274,93 @@
         "other": 0.06
       }
     },
-    "Aldehyde": {
-      "index_carcinogen": "Acetaldehyde (from ethanol metabolism)",
-      "description": "Ethanol oxidized sequentially: ethanol → acetaldehyde (ADH) → acetate (ALDH2/ALDH1A1). Acetaldehyde is the proximate carcinogen.",
+    "group_alcohols": {
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_alcohols",
+      "member_carcinogen_ids": ["Ethanol"],
+      "graph_group": "Alcohols",
+      "index_carcinogen": "Ethanol",
+      "description": "ADH1B oxidizes ethanol to acetaldehyde.",
       "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "ethanol",
+        "vmax_field": {"ethanol_oxidation": "Vmax_U_per_mg"},
+        "km_field": "Km_uM",
+        "unit_note": "Flux in U/mg"
+      },
       "pathways": {
         "ethanol_oxidation": {
           "ADH1B_star1": {
+            "source_node_id": "Ethanol",
+            "target_node_id": "ADH1B",
+            "rate_law": "michaelis_menten",
             "diplotype": "*1/*1",
             "reaction": "Ethanol → Acetaldehyde",
             "Km_uM": 16.0,
             "Vmax_U_per_mg": 0.18,
-            "CLint": 11.25,
+            "CLint": 0.01125,
             "genotype_label": "slow metabolizer (β1β1)",
             "confidence": "high",
             "sources": ["PMC3525274"],
             "tissue_expression": ["liver", "stomach", "intestine"]
           },
           "ADH1B_star2": {
+            "source_node_id": "Ethanol",
+            "target_node_id": "ADH1B",
+            "rate_law": "michaelis_menten",
             "diplotype": "*2/*2",
             "reaction": "Ethanol → Acetaldehyde",
             "Km_uM": 1900.0,
             "Vmax_U_per_mg": 4.8,
-            "CLint": 2.53,
+            "CLint": 0.00253,
             "genotype_label": "fast metabolizer (β2β2); high Vmax but very high Km — generates more AcH at drinking concentrations",
             "confidence": "high",
             "sources": ["PMC3525274"],
             "tissue_expression": ["liver", "stomach", "intestine"]
           }
-        },
+        }
+      }
+    },
+    "group_aldehydes": {
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_aldehydes",
+      "member_carcinogen_ids": ["Acetaldehyde", "Acrolein", "Crotonaldehyde", "Formaldehyde", "Furfural", "MDA"],
+      "graph_group": "Aldehydes",
+      "index_carcinogen": "Acetaldehyde (from ethanol metabolism)",
+      "description": "Acetaldehyde is oxidized to acetate by ALDH2 and ALDH1A1. Formaldehyde is oxidized to formate by ADH5.",
+      "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "acetaldehyde",
+        "vmax_field": {"detoxification": "Vmax_U_per_mg"},
+        "km_field": "Km_uM",
+        "unit_note": "Flux in U/mg",
+        "status": "dedicated_function"
+      },
+      "pathways": {
         "acetaldehyde_clearance": {
           "ALDH2_star1": {
+            "source_node_id": "Acetaldehyde_int",
+            "target_node_id": "ALDH2",
+            "rate_law": "michaelis_menten",
             "diplotype": "*1/*1",
             "reaction": "Acetaldehyde → Acetate",
             "Km_uM": 0.20,
             "Vmax_U_per_mg": 0.60,
-            "CLint": 3000.0,
+            "CLint": 3.0,
             "genotype_label": "wildtype — extremely high affinity and activity",
             "confidence": "high",
             "sources": ["PMC3525274"],
             "tissue_expression": ["liver", "heart", "muscle"]
           },
           "ALDH2_star2_homozygous": {
+            "source_node_id": "Acetaldehyde_int",
+            "target_node_id": "ALDH2",
+            "rate_law": "michaelis_menten",
             "diplotype": "*2/*2",
             "reaction": "Acetaldehyde → Acetate",
             "Km_uM": 4.6,
             "Vmax_U_per_mg": 0.017,
-            "CLint": 3.70,
+            "CLint": 0.00370,
             "genotype_label": "variant homozygous — ~800-fold reduction in CLint vs wildtype",
             "activity_fraction": 0.001,
             "confidence": "high",
@@ -290,6 +368,8 @@
             "tissue_expression": ["liver", "heart", "muscle"]
           },
           "ALDH2_star1_star2": {
+            "source_node_id": "Acetaldehyde_int",
+            "target_node_id": "ALDH2",
             "diplotype": "*1/*2",
             "reaction": "Acetaldehyde → Acetate",
             "activity_fraction": 0.25,
@@ -300,18 +380,81 @@
             "tissue_expression": ["liver", "heart", "muscle"]
           },
           "ALDH1A1": {
+            "source_node_id": "Acetaldehyde_int",
+            "target_node_id": "ALDH1A1",
+            "rate_law": "michaelis_menten",
             "reaction": "Acetaldehyde → Acetate (backup pathway)",
             "Km_uM": 33.0,
             "Vmax_U_per_mg": 0.63,
-            "CLint": 19.09,
+            "CLint": 0.01909,
             "genotype_label": "backup enzyme — lower affinity than ALDH2*1 but expressed ubiquitously",
             "confidence": "high",
+            "sources": ["PMC3525274"],
+            "tissue_expression": ["liver", "lung", "stomach", "kidney"]
+          },
+          "ALDH2_star1_Acetaldehyde": {
+            "source_node_id": "Acetaldehyde",
+            "target_node_id": "ALDH2",
+            "rate_law": "michaelis_menten",
+            "diplotype": "*1/*1",
+            "reaction": "Acetaldehyde → Acetate",
+            "Km_uM": 0.20,
+            "Vmax_U_per_mg": 0.60,
+            "CLint": 3.0,
+            "genotype_label": "wildtype — extremely high affinity and activity",
+            "confidence": "high",
+            "notes": "Same enzyme-substrate parameters as ALDH2_star1 on Acetaldehyde_int. Not an independent measurement.",
+            "sources": ["PMC3525274"],
+            "tissue_expression": ["liver", "heart", "muscle"]
+          },
+          "ALDH2_star2_homozygous_Acetaldehyde": {
+            "source_node_id": "Acetaldehyde",
+            "target_node_id": "ALDH2",
+            "rate_law": "michaelis_menten",
+            "diplotype": "*2/*2",
+            "reaction": "Acetaldehyde → Acetate",
+            "Km_uM": 4.6,
+            "Vmax_U_per_mg": 0.017,
+            "CLint": 0.00370,
+            "genotype_label": "variant homozygous — ~800-fold reduction in CLint vs wildtype",
+            "activity_fraction": 0.001,
+            "confidence": "high",
+            "notes": "Same enzyme-substrate parameters as ALDH2_star2_homozygous on Acetaldehyde_int. Not an independent measurement.",
+            "sources": ["PMC3525274"],
+            "tissue_expression": ["liver", "heart", "muscle"]
+          },
+          "ALDH2_star1_star2_Acetaldehyde": {
+            "source_node_id": "Acetaldehyde",
+            "target_node_id": "ALDH2",
+            "diplotype": "*1/*2",
+            "reaction": "Acetaldehyde → Acetate",
+            "activity_fraction": 0.25,
+            "genotype_label": "heterozygote — partial dominance model; retains ~25% of homozygous wildtype activity",
+            "confidence": "moderate",
+            "notes": "Same partial-dominance note as ALDH2_star1_star2 on Acetaldehyde_int. No Km or Vmax on the source row, so none is invented here.",
+            "sources": ["PMC3525274 — partial dominance model"],
+            "tissue_expression": ["liver", "heart", "muscle"]
+          },
+          "ALDH1A1_Acetaldehyde": {
+            "source_node_id": "Acetaldehyde",
+            "target_node_id": "ALDH1A1",
+            "rate_law": "michaelis_menten",
+            "reaction": "Acetaldehyde → Acetate (backup pathway)",
+            "Km_uM": 33.0,
+            "Vmax_U_per_mg": 0.63,
+            "CLint": 0.01909,
+            "genotype_label": "backup enzyme — lower affinity than ALDH2*1 but expressed ubiquitously",
+            "confidence": "high",
+            "notes": "Same enzyme-substrate parameters as ALDH1A1 on Acetaldehyde_int. Not an independent measurement.",
             "sources": ["PMC3525274"],
             "tissue_expression": ["liver", "lung", "stomach", "kidney"]
           }
         },
         "formaldehyde_oxidation": {
           "ADH5": {
+            "source_node_id": "Formaldehyde",
+            "target_node_id": "ADH5",
+            "rate_law": "michaelis_menten",
             "reaction": "Formaldehyde → Formate",
             "Km_uM": 300.0,
             "Vmax_relative": "moderate",
@@ -328,13 +471,34 @@
         "note": "800-fold CLint reduction in *2/*2; heterozygote ~25% wildtype — consistent with dose-response OR pattern"
       }
     },
-    "Nitrosamine": {
+    "group_nitrosamines": {
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_nitrosamines",
+      "member_carcinogen_ids": ["NDEA", "NDMA", "NNK"],
+      "graph_group": "Nitrosamines",
       "index_carcinogen": "NNK (4-(methylnitrosamino)-1-(3-pyridyl)-1-butanone)",
       "description": "Tobacco-specific nitrosamine. α-hydroxylation by CYP2A13 generates reactive methylating and pyridyloxobutylating species.",
       "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "NNK",
+        "vmax_field": {"activation": "Vmax_pmol_min_pmolP450"},
+        "km_field": "Km_uM",
+        "unit_note": "Flux in pmol/min/pmolP450",
+        "derived_terms": {
+          "CYP2A6": {
+            "base_term": "CYP2A13",
+            "fraction": 0.005,
+            "form": "relative_to_base",
+            "confidence": "moderate"
+          }
+        }
+      },
       "pathways": {
         "activation": {
           "CYP2A13": {
+            "source_node_id": "NNK",
+            "target_node_id": "CYP2A13",
+            "rate_law": "michaelis_menten",
             "reaction": "NNK → 4-hydroxy-NNK (α-hydroxylation, major activation)",
             "Km_uM": 3.6,
             "Vmax_pmol_min_pmolP450": 13.8,
@@ -344,6 +508,10 @@
             "tissue_expression": ["lung", "nasal mucosa"]
           },
           "CYP2A13_methyl": {
+            "source_node_id": "NNK",
+            "target_node_id": "CYP2A13",
+            "rate_law": "michaelis_menten",
+            "dormant": true,
             "reaction": "NNK → methyl-hydroxy-NNK",
             "Km_uM": null,
             "Vmax_pmol_min_pmolP450": 4.6,
@@ -354,6 +522,8 @@
             "tissue_expression": ["lung", "nasal mucosa"]
           },
           "CYP2A6": {
+            "source_node_id": "NNK",
+            "target_node_id": "CYP2A6",
             "reaction": "NNK → α-hydroxy-NNK (much lower efficiency than CYP2A13)",
             "Km_uM": null,
             "Vmax_pmol_min_pmolP450": null,
@@ -364,26 +534,42 @@
             "tissue_expression": ["liver", "lung"]
           }
         },
-        "detoxification": {
-          "carbonyl_reduction": {
-            "reaction": "NNK → NNAL (reduction, detoxification product)",
+        "carbonyl_reduction": {
+          "AKR1C2": {
+            "source_node_id": "NNK",
+            "target_node_id": "AKR1C2",
+            "dormant": true,
+            "reaction": "NNK → NNAL",
             "Km_uM": null,
-            "CLint_relative": "moderate",
             "confidence": "low",
-            "notes": "Carbonyl reduction to NNAL (4-(methylnitrosamino)-1-(3-pyridyl)-1-butanol) — major competing pathway; exact kinetics not provided",
-            "sources": ["Hecht SS nitrosamine review"],
+            "notes": "AKR1C2 reduces the NNK carbonyl to NNAL (PMID:24976539; PMID:29788210). NNAL alkylates DNA to a similar extent as NNK (PMID:3409470).",
+            "sources": ["PMID:24976539", "PMID:29788210", "PMID:3409470"],
             "tissue_expression": ["liver", "lung", "blood"]
           }
         }
       }
     },
     "NDMA": {
+      "class_kind": "single_carcinogen",
+      "carcinogen_id": "NDMA",
+      "carcinogen_group_id": "group_nitrosamines",
+      "member_carcinogen_ids": ["NDMA"],
+      "graph_group": "Nitrosamines",
       "index_carcinogen": "N-Nitrosodimethylamine (NDMA)",
       "description": "Volatile nitrosamine formed endogenously and from diet/water. CYP2E1-mediated α-hydroxylation generates formaldehyde and methyldiazonium ion.",
       "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "NDMA",
+        "vmax_field": {"activation": "Vmax_pmol_min_mg"},
+        "km_field": "Km_uM",
+        "unit_note": "Flux in pmol/min/mg microsomal protein"
+      },
       "pathways": {
         "activation": {
           "CYP2E1": {
+            "source_node_id": "NDMA",
+            "target_node_id": "CYP2E1",
+            "rate_law": "michaelis_menten",
             "reaction": "NDMA → hydroxymethylnitrosamine (α-demethylation)",
             "Km_uM_range": [7.5, 22.0],
             "Km_uM": 14.75,
@@ -395,6 +581,10 @@
             "tissue_expression": ["liver", "lung", "esophagus", "kidney"]
           },
           "CYP2E1_with_b5": {
+            "source_node_id": "NDMA",
+            "target_node_id": "CYP2E1",
+            "rate_law": "michaelis_menten",
+            "dormant": true,
             "reaction": "NDMA → hydroxymethylnitrosamine (with cytochrome b5)",
             "Km_uM": 22.0,
             "Vmax_pmol_min_mg": 173.0,
@@ -402,26 +592,31 @@
             "sources": ["PMID:1444447"],
             "tissue_expression": ["liver"]
           }
-        },
-        "detoxification": {
-          "note": "No major enzymatic detoxification pathway identified for NDMA; clearance is primarily through activation and conjugation of formaldehyde downstream",
-          "ADH5_formaldehyde": {
-            "reaction": "Formaldehyde (downstream) → Formate",
-            "CLint_relative": "low",
-            "confidence": "low",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["liver", "ubiquitous"]
-          }
         }
       }
     },
-    "HCA": {
+    "group_hcas": {
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_hcas",
+      "member_carcinogen_ids": ["MeIQx", "PhIP"],
+      "graph_group": "HCAs",
       "index_carcinogen": "PhIP (2-amino-1-methyl-6-phenylimidazo[4,5-b]pyridine)",
       "description": "Heterocyclic amine formed in cooked meat. N-hydroxylation by CYP1A2/CYP1A1/CYP1B1 generates reactive N-OH-PhIP.",
       "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "PhIP",
+        "vmax_field": {"activation": "Vmax_nmol_min_nmolP450"},
+        "km_field": "Km_uM",
+        "unit_note": "Flux in nmol/min/nmolP450",
+        "detox_fraction_of_activation": 0.2,
+        "detox_entry": {"name": "estimated_detox_fraction", "confidence": "estimated"}
+      },
       "pathways": {
         "activation": {
           "CYP1A2": {
+            "source_node_id": "PhIP",
+            "target_node_id": "CYP1A2",
+            "rate_law": "michaelis_menten",
             "reaction": "PhIP → N-OH-PhIP (N-hydroxylation)",
             "Km_uM": 79.0,
             "Vmax_nmol_min_nmolP450": 90.0,
@@ -432,6 +627,9 @@
             "tissue_expression": ["liver"]
           },
           "CYP1A1": {
+            "source_node_id": "PhIP",
+            "target_node_id": "CYP1A1",
+            "rate_law": "michaelis_menten",
             "reaction": "PhIP → N-OH-PhIP (N-hydroxylation)",
             "Km_uM": 5.1,
             "Vmax_nmol_min_nmolP450": 16.0,
@@ -442,6 +640,9 @@
             "tissue_expression": ["lung", "lymphocyte", "colon", "mammary"]
           },
           "CYP1B1": {
+            "source_node_id": "PhIP",
+            "target_node_id": "CYP1B1",
+            "rate_law": "michaelis_menten",
             "reaction": "PhIP → N-OH-PhIP + 4-OH-PhIP",
             "Km_uM": 4.5,
             "Vmax_nmol_min_nmolP450": 0.2,
@@ -450,35 +651,64 @@
             "confidence": "high",
             "sources": ["PMC1829392"],
             "tissue_expression": ["prostate", "breast", "colon", "lung"]
-          }
-        },
-        "detoxification": {
-          "SULT1A1": {
-            "reaction": "N-OH-PhIP → N-sulfonyloxy-PhIP (further activation) OR competing detox sulfation",
-            "CLint_relative": "moderate",
-            "confidence": "low",
-            "notes": "Sulfotransferases can both activate (N-O-sulfonylation) and detoxify N-OH-PhIP depending on tissue context; numerical kinetics not well established for human enzymes",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["liver", "colon", "prostate"]
           },
           "NAT2": {
-            "reaction": "PhIP → PhIP-N-acetate (competing N-acetylation pathway)",
+            "source_node_id": "NOH_PhIP",
+            "target_node_id": "NAT2",
+            "dormant": true,
+            "reaction": "N-OH-PhIP → N-acetoxy-PhIP (N,O-acetylation; further activation)",
             "CLint_relative": "moderate",
             "confidence": "low",
-            "notes": "NAT2 genotype modulates PhIP carcinogenicity — slow acetylators may have altered risk",
-            "sources": ["HCA literature"],
+            "notes": "NAT2 O-acetylates N-hydroxy-PhIP to the DNA-reactive N-acetoxy ester (Hein et al. 2006, Int J Cancer, PMID:16570281); NAT2 genotype modulates PhIP-DNA adduct formation in vivo (Fretland et al. 2001, Toxicol Sci 59(2):226-230)",
+            "sources": ["Hein DW, Fretland AJ, Doll MA. Int J Cancer. 2006;119(5):1208-1211 (PMID:16570281)", "Fretland AJ, Devanaboyina US, Feng Y, Leff MA, Xiao GH, Webb SJ, Hein DW. Toxicol Sci. 2001;59(2):226-230"],
             "tissue_expression": ["liver", "colon"]
+          },
+          "SULT1A1": {
+            "source_node_id": "NOH_PhIP",
+            "target_node_id": "SULT1A1",
+            "dormant": true,
+            "reaction": "N-OH-PhIP → N-sulfonyloxy-PhIP",
+            "CLint_relative": "moderate",
+            "confidence": "low",
+            "notes": "Human and rat arylsulfotransferases activate N-hydroxy-PhIP to DNA-bound products (PMID:7852185).",
+            "sources": ["PMID:7852185"],
+            "tissue_expression": ["liver", "colon", "prostate"]
           }
         }
       }
     },
     "Benzene": {
+      "class_kind": "single_carcinogen",
+      "carcinogen_id": "Benzene",
+      "carcinogen_group_id": "group_benzene",
+      "member_carcinogen_ids": ["Benzene"],
+      "graph_group": "Benzene",
       "index_carcinogen": "Benzene",
       "description": "Industrial/environmental chemical. CYP2E1-mediated oxidation to phenol, then further to catechol and benzoquinone — reactive hematotoxic/leukemogenic metabolites.",
       "kinetics_model": "michaelis_menten",
+      "aggregation": {
+        "exposure_default_field": "benzene",
+        "vmax_field": {"activation": "Vmax_pmol_min_mg_estimated"},
+        "km_field": "Km_uM",
+        "unit_note": "Flux in pmol/min/mg (estimated Vmax)",
+        "entry_names": {"CYP2E1_liver": "CYP2E1"},
+        "derived_terms": {
+          "NQO1": {
+            "base_term": "CYP2E1_liver",
+            "fraction": 0.4,
+            "form": "fraction_of_base",
+            "confidence": "low"
+          }
+        }
+      },
       "pathways": {
         "activation": {
           "CYP2E1_liver": {
+            "source_node_id": "Benzene",
+            "target_node_id": "CYP2E1",
+            "Vmax_pmol_min_mg_estimated": 100.0,
+            "confidence": "moderate",
+            "rate_law": "michaelis_menten",
             "reaction": "Benzene → Benzene oxide → Phenol (hepatic)",
             "Km_uM": 75.0,
             "Km_uM_range": [50, 100],
@@ -489,42 +719,46 @@
             "tissue_expression": ["liver"]
           },
           "CYP2F2_lung": {
+            "source_node_id": "Benzene",
+            "target_node_id": "CYP2F1",
+            "dormant": true,
             "reaction": "Benzene → Phenol (pulmonary, lung-specific)",
             "Km_uM": null,
             "CLint_relative": "significant",
             "confidence": "low",
-            "notes": "CYP2F2 is significant in pulmonary microsomes; human-specific lung metabolism. Quantitative Km not extracted.",
+            "notes": "CYP2F2 is significant in pulmonary microsomes; human-specific lung metabolism. Quantitative Km not extracted. Term bound to human ortholog enzyme node CYP2F1.",
             "sources": ["PMID:11701230"],
             "tissue_expression": ["lung"]
           }
         },
         "detoxification": {
           "NQO1": {
+            "source_node_id": "Benzoquinone",
+            "target_node_id": "NQO1",
             "reaction": "Benzoquinone → Hydroquinone (reduction, protective)",
             "CLint_relative": "moderate",
             "confidence": "low",
             "notes": "NQO1 (NAD(P)H quinone oxidoreductase) reduces benzoquinone to less reactive hydroquinone. NQO1*2 null variant associated with increased benzene toxicity. Quantitative kinetics not in provided data.",
             "sources": ["Literature estimates"],
             "tissue_expression": ["liver", "bone_marrow", "lung"]
-          },
-          "GSTT1": {
-            "reaction": "Benzene oxide → Benzene-GSH (detoxification)",
-            "CLint_relative": "low_to_moderate",
-            "confidence": "low",
-            "notes": "GSTT1-null associated with benzene hematotoxicity. Quantitative kinetics not provided.",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["liver", "erythrocyte"]
           }
         }
       }
     },
-    "HeavyMetal": {
+    "group_heavy_metals": {
+      "dispatch": "shadowed",
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_heavy_metals",
+      "member_carcinogen_ids": ["AntimonyTrivalent", "ArsenicInorganic", "Be", "Cd", "CobaltMetal", "CobaltOxide", "CrVI", "LeadInorganicCompounds", "LeadMetallic", "LeadOrganicCompounds", "MercuryInorganicCompounds", "MethylmercuryCompounds", "NickelCompounds", "NickelMetallic"],
+      "graph_group": "Heavy Metals",
       "index_carcinogen": "Arsenic (inorganic)",
       "description": "Heavy metals including arsenic, cadmium, chromium. Mechanism involves indirect genotoxicity — oxidative stress, DNA repair inhibition, epigenetic dysregulation rather than direct enzyme-mediated metabolism. Limited Michaelis-Menten parameters available.",
       "kinetics_model": "semi_quantitative",
       "pathways": {
         "biotransformation": {
           "AS3MT": {
+            "source_node_id": "ArsenicInorganic",
+            "target_node_id": "AS3MT",
             "reaction": "Inorganic arsenic → methylarsonate (MMA) → dimethylarsinate (DMA) — methylation series",
             "Km_uM": 50.0,
             "CLint_relative": "moderate",
@@ -558,7 +792,12 @@
       "confidence_overall": "low",
       "notes": "Heavy metal carcinogenicity modeling is semi-quantitative. Enzyme kinetics not applicable to primary mechanism. Use oxidative stress / DNA repair inhibition scores as proxies."
     },
-    "Dioxin": {
+    "group_dioxins": {
+      "dispatch": "shadowed",
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_dioxins",
+      "member_carcinogen_ids": ["PeCDF_23478", "TCDD"],
+      "graph_group": "Dioxins",
       "index_carcinogen": "TCDD (2,3,7,8-tetrachlorodibenzo-p-dioxin)",
       "description": "Persistent organic pollutant acting through AhR signaling rather than direct metabolic activation. Induces CYP1A1/CYP1B1 expression, amplifying downstream PAH activation.",
       "kinetics_model": "receptor_mediated",
@@ -580,13 +819,20 @@
       "confidence_overall": "low",
       "notes": "Quantitative enzyme kinetics not applicable. Model via AhR-mediated induction amplifying PAH pathway fluxes. TEF approach recommended for dioxin-like compounds."
     },
-    "ChlorinatedSolvent": {
+    "group_chlorinated_solvents": {
+      "dispatch": "shadowed",
+      "class_kind": "carcinogen_group",
+      "carcinogen_group_id": "group_chlorinated_solvents",
+      "member_carcinogen_ids": ["PCE", "TCE"],
+      "graph_group": "Chlorinated Solvents",
       "index_carcinogen": "Trichloroethylene (TCE)",
-      "description": "TCE oxidized by CYP2E1/CYP1A2 to trichloroethylene oxide → trichloroacetaldehyde → trichloroacetic acid and other metabolites. Also conjugated to GSH via GSTT1.",
+      "description": "Human liver CYP2E1 oxidizes trichloroethylene to chloral hydrate (PMID:9070354).",
       "kinetics_model": "michaelis_menten",
       "pathways": {
         "oxidation": {
           "CYP2E1_TCE": {
+            "source_node_id": "TCE",
+            "target_node_id": "CYP2E1",
             "reaction": "TCE → trichloroethylene oxide",
             "Km_uM": 85.0,
             "CLint_relative": "moderate",
@@ -595,167 +841,9 @@
             "sources": ["Literature estimates; TCE toxicokinetics reviews"],
             "tissue_expression": ["liver", "kidney"]
           }
-        },
-        "GSH_conjugation": {
-          "GSTT1_TCE": {
-            "reaction": "TCE → TCE-GSH (GSTT1-mediated) → reactive kidney metabolites",
-            "CLint_relative": "low_to_moderate",
-            "confidence": "low",
-            "notes": "GSTT1-mediated pathway generates nephrotoxic/genotoxic metabolites (S-dichlorovinyl-L-cysteine). GSTT1-null may be paradoxically protective.",
-            "sources": ["Literature estimates"],
-            "tissue_expression": ["kidney", "liver"]
-          }
-        }
-      },
+        }      },
       "confidence_overall": "low",
       "notes": "TCE kinetics are reasonably understood in animal models; human-specific quantitative parameters are limited. Confidence low for quantitative flux."
-    }
-  },
-  "genotype_modifiers": {
-    "description": "Scaling factors applied to Vmax for each metabolizer phenotype class. Special cases override the standard scale.",
-    "standard_scale": {
-      "PM": 0.0,
-      "IM": 0.5,
-      "NM": 1.0,
-      "RM": 1.5,
-      "UM": 2.0,
-      "null": 0.0
-    },
-    "special_cases": {
-      "ALDH2_star1_star2": {
-        "phenotype": "heterozygote",
-        "activity_fraction": 0.25,
-        "mechanism": "dominant_negative",
-        "note": "ALDH2*2 is dominant-negative; heterozygote retains only ~25% of *1/*1 activity",
-        "source": "PMC3525274"
-      },
-      "GSTM1_null": {
-        "phenotype": "null/null",
-        "activity_fraction": 0.0,
-        "mechanism": "gene_deletion",
-        "note": "GSTM1-null is a complete gene deletion polymorphism (~50% population frequency)",
-        "source": "GSTM1 null polymorphism literature"
-      },
-      "GSTT1_null": {
-        "phenotype": "null/null",
-        "activity_fraction": 0.0,
-        "mechanism": "gene_deletion",
-        "note": "GSTT1-null is a complete gene deletion polymorphism (~20% population frequency)",
-        "source": "GSTT1 null polymorphism literature"
-      }
-    }
-  },
-  "tissue_expression_weights": {
-    "description": "Relative enzyme expression levels by tissue (1.0 = high/reference expression, scaled 0-1). Based on GTEx and microsomal protein data.",
-    "CYP1A1": {
-      "liver": 0.3,
-      "lung": 1.0,
-      "lymphocyte": 0.5,
-      "prostate": 0.3,
-      "colon": 0.4,
-      "breast": 0.2,
-      "kidney": 0.3,
-      "bladder": 0.2
-    },
-    "CYP1B1": {
-      "liver": 0.2,
-      "lung": 0.6,
-      "prostate": 1.0,
-      "breast": 0.8,
-      "colon": 0.7,
-      "lymphocyte": 0.4,
-      "kidney": 0.4,
-      "bladder": 0.3
-    },
-    "CYP1A2": {
-      "liver": 1.0,
-      "lung": 0.05,
-      "prostate": 0.05,
-      "colon": 0.1,
-      "breast": 0.05,
-      "kidney": 0.1,
-      "bladder": 0.05
-    },
-    "CYP3A4": {
-      "liver": 1.0,
-      "intestine": 0.8,
-      "lung": 0.1,
-      "prostate": 0.2,
-      "colon": 0.3,
-      "kidney": 0.2,
-      "bladder": 0.1
-    },
-    "CYP2A13": {
-      "lung": 1.0,
-      "nasal_mucosa": 0.9,
-      "liver": 0.05,
-      "prostate": 0.1,
-      "colon": 0.1
-    },
-    "CYP2A6": {
-      "liver": 1.0,
-      "lung": 0.1,
-      "nasal_mucosa": 0.2,
-      "prostate": 0.05
-    },
-    "CYP2E1": {
-      "liver": 1.0,
-      "lung": 0.3,
-      "esophagus": 0.4,
-      "kidney": 0.3,
-      "brain": 0.2,
-      "prostate": 0.1,
-      "bladder": 0.1
-    },
-    "EPHX1": {
-      "liver": 1.0,
-      "lung": 0.7,
-      "intestine": 0.6,
-      "prostate": 0.3,
-      "kidney": 0.5
-    },
-    "GSTM1": {
-      "liver": 1.0,
-      "lung": 0.5,
-      "colon": 0.6,
-      "kidney": 0.7,
-      "prostate": 0.3,
-      "lymphocyte": 0.4,
-      "bladder": 0.3
-    },
-    "GSTP1": {
-      "lung": 1.0,
-      "lymphocyte": 0.8,
-      "placenta": 1.0,
-      "liver": 0.4,
-      "prostate": 0.7,
-      "colon": 0.5,
-      "kidney": 0.5,
-      "breast": 0.6,
-      "bladder": 0.5
-    },
-    "ADH1B": {
-      "liver": 1.0,
-      "stomach": 0.6,
-      "intestine": 0.5,
-      "lung": 0.1,
-      "prostate": 0.1
-    },
-    "ALDH2": {
-      "liver": 1.0,
-      "heart": 0.8,
-      "muscle": 0.7,
-      "lung": 0.3,
-      "kidney": 0.4,
-      "prostate": 0.2
-    },
-    "ALDH1A1": {
-      "liver": 1.0,
-      "lung": 0.7,
-      "stomach": 0.6,
-      "kidney": 0.5,
-      "prostate": 0.4,
-      "bladder": 0.3
     }
   }
 }
