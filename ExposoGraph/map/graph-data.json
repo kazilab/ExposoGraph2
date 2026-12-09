@@ -4473,7 +4473,7 @@
       "id": "1_nitropyrene",
       "label": "1-Nitropyrene",
       "type": "Carcinogen",
-      "detail": "Nitro-substituted polycyclic aromatic hydrocarbon found in diesel exhaust and combustion particulate matter. IARC Group 2A.",
+      "detail": "Nitro-substituted polycyclic aromatic hydrocarbon found in diesel exhaust and combustion particulate matter. IARC Group 2A. Human AKR1C1, AKR1C2, and AKR1C3 reduce it to 1-aminopyrene.",
       "group": "PAHs",
       "carcinogen_group_id": "group_pahs",
       "iarc": "Group 2A",
@@ -5698,6 +5698,66 @@
           "evidence": "Recombinant human CYP1A2 and CYP2B6 form the trans-3,4-dihydrodiol from dibenz[a,h]anthracene. CYP2C9 was more efficient in the same panel. The dihydrodiol is the precursor of the 3,4-diol-1,2-epoxides.",
           "citation": "Shou et al., Arch Biochem Biophys 1996",
           "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
+        }
+      ]
+    },
+    {
+      "id": "AKR1C1",
+      "label": "AKR1C1",
+      "type": "Enzyme",
+      "detail": "Aldo-keto reductase family 1 member C1, also dihydrodiol dehydrogenase 1. Reduces 1-nitropyrene to 1-aminopyrene.",
+      "phase": "I",
+      "role": "Mixed",
+      "source_db": "NCBI Gene",
+      "evidence": "Canonical human gene identifier for aldo-keto reductase family 1 member C1. NCBI Gene 1645.",
+      "origin": "imported",
+      "match_status": "canonical",
+      "canonical_id": "AKR1C1",
+      "canonical_label": "AKR1C1",
+      "canonical_namespace": "ncbi_gene",
+      "provenance": [
+        {
+          "source_db": "NCBI Gene",
+          "record_id": "1645",
+          "evidence": "Canonical human gene identifier and nomenclature for AKR1C1.",
+          "citation": "NCBI Gene record for AKR1C1 (Homo sapiens)",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/1645"
+        },
+        {
+          "source_db": "HGNC",
+          "record_id": "HGNC:384",
+          "evidence": "Approved symbol AKR1C1, NCBI Gene 1645, also named dihydrodiol dehydrogenase 1.",
+          "citation": "HGNC gene record for AKR1C1",
+          "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:384"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "Recombinant human AKR1C1 reduces 1-nitropyrene to 1-aminopyrene and has the highest catalytic efficiency of AKR1C1, AKR1C2, and AKR1C3 for that amine.",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
+    },
+    {
+      "id": "1_aminopyrene",
+      "label": "1-Aminopyrene",
+      "type": "Metabolite",
+      "detail": "Six-electron nitroreduction product of 1-nitropyrene. Human AKR1C1, AKR1C2, and AKR1C3 form it.",
+      "reactivity": "Low",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human AKR1C1, AKR1C2, and AKR1C3 form 1-aminopyrene from 1-nitropyrene (PMID:36399404).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "AKR1C1, AKR1C2, and AKR1C3 catalyze formation of 1-aminopyrene from 1-nitropyrene. AKR1C1 has the highest catalytic efficiency for that product.",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
         }
       ]
     }
@@ -11983,6 +12043,88 @@
           "record_id": "36399404",
           "pmid": "36399404",
           "evidence": "Human AKR1C3 reduces 1-nitropyrene to 1-aminopyrene (PMID:36399404).",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
+    },
+    {
+      "source": "1_nitropyrene",
+      "target": "AKR1C1",
+      "type": "SUBSTRATE_OF",
+      "carcinogen": "1_nitropyrene",
+      "evidence": "Human AKR1C1 reduces 1-nitropyrene to 1-aminopyrene and has the highest catalytic efficiency of AKR1C1-1C3 for that amine (PMID:36399404).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "Recombinant human AKR1C1 forms 1-aminopyrene from 1-nitropyrene with the highest catalytic efficiency of AKR1C1, AKR1C2, and AKR1C3.",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
+    },
+    {
+      "source": "AKR1C1",
+      "target": "1_aminopyrene",
+      "type": "PRODUCES",
+      "label": "Nitroreduction to 1-aminopyrene",
+      "carcinogen": "1_nitropyrene",
+      "substrate_node_id": "1_nitropyrene",
+      "evidence": "Recombinant human AKR1C1 forms 1-aminopyrene from 1-nitropyrene (PMID:36399404).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "AKR1C1 catalyzes six-electron reduction of 1-nitropyrene to 1-aminopyrene.",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
+    },
+    {
+      "source": "AKR1C2",
+      "target": "1_aminopyrene",
+      "type": "PRODUCES",
+      "label": "Nitroreduction to 1-aminopyrene",
+      "carcinogen": "1_nitropyrene",
+      "substrate_node_id": "1_nitropyrene",
+      "evidence": "Recombinant human AKR1C2 forms 1-aminopyrene from 1-nitropyrene (PMID:36399404).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "AKR1C2 catalyzes six-electron reduction of 1-nitropyrene to 1-aminopyrene.",
+          "citation": "Su et al., Chem Res Toxicol 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
+        }
+      ]
+    },
+    {
+      "source": "AKR1C3",
+      "target": "1_aminopyrene",
+      "type": "PRODUCES",
+      "label": "Nitroreduction to 1-aminopyrene",
+      "carcinogen": "1_nitropyrene",
+      "substrate_node_id": "1_nitropyrene",
+      "evidence": "Recombinant human AKR1C3 forms 1-aminopyrene from 1-nitropyrene (PMID:36399404).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "36399404",
+          "pmid": "36399404",
+          "evidence": "AKR1C3 catalyzes six-electron reduction of 1-nitropyrene to 1-aminopyrene.",
           "citation": "Su et al., Chem Res Toxicol 2022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36399404/"
         }
