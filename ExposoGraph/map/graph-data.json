@@ -5575,6 +5575,110 @@
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
         }
       ]
+    },
+    {
+      "id": "BaP_7_8_oxide",
+      "label": "BaP-7,8-oxide",
+      "type": "Metabolite",
+      "detail": "Arene oxide from CYP1A1 or CYP1B1 oxidation of benzo[a]pyrene at the 7,8-position. Substrate of microsomal epoxide hydrolase.",
+      "reactivity": "High",
+      "source_db": "PubMed",
+      "evidence": "Human CYP1A1 and CYP1B1 form the trans-7,8-dihydrodiol from benzo[a]pyrene only when epoxide hydrolase is present (PMID:9806168, PMID:10409402). That dihydrodiol is the hydration product of BaP-7,8-oxide.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9806168",
+          "pmid": "9806168",
+          "evidence": "Human CYP1A1 forms the 7,8-dihydrodiol from benzo[a]pyrene when epoxide hydrolase is added; human CYP1A2 does not.",
+          "citation": "Kim et al., Carcinogenesis 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9806168/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "Recombinant human CYP1B1 forms the trans-7,8-dihydrodiol from benzo[a]pyrene only when epoxide hydrolase is present.",
+          "citation": "Shimada et al., Chem Res Toxicol 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "id": "BaP_7_8_dihydrodiol",
+      "label": "BaP-7,8-dihydrodiol",
+      "type": "Metabolite",
+      "detail": "trans-7,8-Dihydroxy-7,8-dihydrobenzo[a]pyrene, the epoxide-hydrolase product of BaP-7,8-oxide and the substrate of the second oxidation to BPDE.",
+      "reactivity": "Intermediate",
+      "source_db": "PubMed",
+      "evidence": "A reconstituted system with human liver epoxide hydrolase and CYP1B1 converts benzo[a]pyrene to the trans-7,8-dihydrodiol (PMID:10409402). Human liver microsomes hydrate both BaP-7,8-oxide enantiomers to the trans-7,8-dihydrodiols (PMID:7410412).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "Human liver epoxide hydrolase is required for formation of trans-7,8-dihydroxy-7,8-dihydrobenzo[a]pyrene from benzo[a]pyrene.",
+          "citation": "Shimada et al., Chem Res Toxicol 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "7410412",
+          "pmid": "7410412",
+          "evidence": "Human liver microsomes hydrate both enantiomers of benzo[a]pyrene 7,8-oxide to the trans-7,8-dihydrodiols.",
+          "citation": "Levin et al., PMID:7410412",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7410412/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "id": "EPHX1",
+      "label": "EPHX1",
+      "type": "Enzyme",
+      "detail": "Microsomal epoxide hydrolase. On the benzo[a]pyrene chain it hydrates BaP-7,8-oxide to the trans-7,8-dihydrodiol. The same enzyme also hydrates other arene oxides.",
+      "phase": "I",
+      "role": "Activation",
+      "source_db": "NCBI Gene",
+      "evidence": "Canonical human gene identifier for microsomal epoxide hydrolase.",
+      "origin": "imported",
+      "match_status": "canonical",
+      "canonical_id": "EPHX1",
+      "canonical_label": "EPHX1",
+      "canonical_namespace": "ncbi_gene",
+      "provenance": [
+        {
+          "source_db": "NCBI Gene",
+          "record_id": "2052",
+          "evidence": "Canonical human gene identifier and nomenclature.",
+          "citation": "NCBI Gene record for EPHX1 (Homo sapiens)",
+          "url": "https://www.ncbi.nlm.nih.gov/gene/2052"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "Purified human liver epoxide hydrolase converts benzo[a]pyrene to the trans-7,8-dihydrodiol when CYP1B1 is present.",
+          "citation": "Shimada et al., Chem Res Toxicol 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        }
+      ]
     }
   ],
   "edges": [
@@ -12642,6 +12746,259 @@
           "evidence": "Beta-lyase cleavage of DCVC generates S-(1,2-dichlorovinyl)thiol, which rearranges to thioacylating species.",
           "citation": "IARC Monographs Volume 106, Trichloroethylene",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK294285/"
+        }
+      ]
+    },
+    {
+      "source": "CYP1A1",
+      "target": "BaP_7_8_oxide",
+      "type": "PRODUCES",
+      "label": "7,8-oxidation",
+      "carcinogen": "BaP",
+      "substrate_node_id": "BaP",
+      "evidence": "Human CYP1A1 and CYP1B1 form the trans-7,8-dihydrodiol from benzo[a]pyrene only when epoxide hydrolase is present (PMID:9806168, PMID:10409402). That dihydrodiol is the hydration product of BaP-7,8-oxide.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9806168",
+          "pmid": "9806168",
+          "evidence": "With epoxide hydrolase, human CYP1A1 forms the 7,8-dihydrodiol from benzo[a]pyrene; human CYP1A2 does not.",
+          "citation": "Kim et al., Carcinogenesis 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9806168/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "CYP1B1 forms the trans-7,8-dihydrodiol from benzo[a]pyrene only when epoxide hydrolase is present. CYP1A2, CYP2E1, and CYP3A4 do not.",
+          "citation": "Shimada et al., Chem Res Toxicol 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "source": "CYP1B1",
+      "target": "BaP_7_8_oxide",
+      "type": "PRODUCES",
+      "label": "7,8-oxidation",
+      "carcinogen": "BaP",
+      "substrate_node_id": "BaP",
+      "evidence": "Human CYP1A1 and CYP1B1 form the trans-7,8-dihydrodiol from benzo[a]pyrene only when epoxide hydrolase is present (PMID:9806168, PMID:10409402). That dihydrodiol is the hydration product of BaP-7,8-oxide.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9806168",
+          "pmid": "9806168",
+          "evidence": "With epoxide hydrolase, human CYP1A1 forms the 7,8-dihydrodiol from benzo[a]pyrene; human CYP1A2 does not.",
+          "citation": "Kim et al., Carcinogenesis 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9806168/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "CYP1B1 forms the trans-7,8-dihydrodiol from benzo[a]pyrene only when epoxide hydrolase is present. CYP1A2, CYP2E1, and CYP3A4 do not.",
+          "citation": "Shimada et al., Chem Res Toxicol 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "source": "BaP_7_8_oxide",
+      "target": "EPHX1",
+      "type": "SUBSTRATE_OF",
+      "label": "epoxide hydration",
+      "carcinogen": "BaP",
+      "evidence": "A reconstituted system with human liver epoxide hydrolase and CYP1B1 converts benzo[a]pyrene to the trans-7,8-dihydrodiol (PMID:10409402). Human liver microsomes hydrate both BaP-7,8-oxide enantiomers to the trans-7,8-dihydrodiols (PMID:7410412).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "Human liver epoxide hydrolase, reconstituted with CYP1B1, forms the trans-7,8-dihydrodiol from benzo[a]pyrene.",
+          "citation": "Shimada et al., Chem Res Toxicol 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "7410412",
+          "pmid": "7410412",
+          "evidence": "Human liver microsomes hydrate both BaP-7,8-oxide enantiomers to the trans-7,8-dihydrodiols.",
+          "citation": "Levin et al., PMID:7410412",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7410412/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "source": "EPHX1",
+      "target": "BaP_7_8_dihydrodiol",
+      "type": "PRODUCES",
+      "label": "trans-7,8-dihydrodiol",
+      "carcinogen": "BaP",
+      "substrate_node_id": "BaP_7_8_oxide",
+      "evidence": "A reconstituted system with human liver epoxide hydrolase and CYP1B1 converts benzo[a]pyrene to the trans-7,8-dihydrodiol (PMID:10409402). Human liver microsomes hydrate both BaP-7,8-oxide enantiomers to the trans-7,8-dihydrodiols (PMID:7410412).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10409402",
+          "pmid": "10409402",
+          "evidence": "Human liver epoxide hydrolase, reconstituted with CYP1B1, forms the trans-7,8-dihydrodiol from benzo[a]pyrene.",
+          "citation": "Shimada et al., Chem Res Toxicol 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "7410412",
+          "pmid": "7410412",
+          "evidence": "Human liver microsomes hydrate both BaP-7,8-oxide enantiomers to the trans-7,8-dihydrodiols.",
+          "citation": "Levin et al., PMID:7410412",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7410412/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "source": "BaP_7_8_dihydrodiol",
+      "target": "CYP1A1",
+      "type": "SUBSTRATE_OF",
+      "label": "diol epoxidation",
+      "carcinogen": "BaP",
+      "evidence": "Each human CYP1A1 variant produced diol-epoxides from benzo[a]pyrene-7,8-dihydrodiol (PMID:11238186).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11238186",
+          "pmid": "11238186",
+          "evidence": "Each human CYP1A1 variant produced diol-epoxides from benzo[a]pyrene-7,8-dihydrodiol.",
+          "citation": "Schwarz et al., Carcinogenesis 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11238186/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "source": "CYP1A1",
+      "target": "BPDE",
+      "type": "PRODUCES",
+      "label": "7,8-diol-9,10-epoxide",
+      "carcinogen": "BaP",
+      "substrate_node_id": "BaP_7_8_dihydrodiol",
+      "evidence": "Each human CYP1A1 variant produced diol-epoxides from benzo[a]pyrene-7,8-dihydrodiol (PMID:11238186).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "11238186",
+          "pmid": "11238186",
+          "evidence": "Each human CYP1A1 variant produced diol-epoxides from benzo[a]pyrene-7,8-dihydrodiol.",
+          "citation": "Schwarz et al., Carcinogenesis 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11238186/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "source": "BaP_7_8_dihydrodiol",
+      "target": "CYP1B1",
+      "type": "SUBSTRATE_OF",
+      "label": "diol epoxidation",
+      "carcinogen": "BaP",
+      "evidence": "Human CYP1B1 metabolizes benzo[a]pyrene-7,8-dihydrodiol, and tetrol formation from that diol indicates diol-epoxide production (PMID:9806168).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9806168",
+          "pmid": "9806168",
+          "evidence": "Human CYP1B1 metabolizes benzo[a]pyrene-7,8-dihydrodiol; tetrols report diol-epoxide formation.",
+          "citation": "Kim et al., Carcinogenesis 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9806168/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
+        }
+      ]
+    },
+    {
+      "source": "CYP1B1",
+      "target": "BPDE",
+      "type": "PRODUCES",
+      "label": "7,8-diol-9,10-epoxide",
+      "carcinogen": "BaP",
+      "substrate_node_id": "BaP_7_8_dihydrodiol",
+      "evidence": "Human CYP1B1 metabolizes benzo[a]pyrene-7,8-dihydrodiol, and tetrol formation from that diol indicates diol-epoxide production (PMID:9806168).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "9806168",
+          "pmid": "9806168",
+          "evidence": "Human CYP1B1 metabolizes benzo[a]pyrene-7,8-dihydrodiol; tetrols report diol-epoxide formation.",
+          "citation": "Kim et al., Carcinogenesis 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9806168/"
+        },
+        {
+          "source_db": "IARC",
+          "record_id": "NBK304415",
+          "evidence": "The diol-epoxide sequence is benzo[a]pyrene to the 7,8-oxide by CYP1A1 and CYP1B1, then the 7,8-diol by epoxide hydrolase, then the 7,8-diol-9,10-epoxides by CYP1A1 and CYP1B1.",
+          "citation": "IARC Monographs Volume 100F, Benzo[a]pyrene",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK304415/"
         }
       ]
     }
