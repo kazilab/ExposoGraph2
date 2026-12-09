@@ -19,10 +19,14 @@ import json
 import re
 from pathlib import Path
 
-GRAPH_DATA_PATH = Path(__file__).resolve().parent.parent / "ExposoGraph" / "map" / "graph-data.json"
+GRAPH_DATA_PATH = (
+    Path(__file__).resolve().parent.parent / "ExposoGraph" / "map" / "graph-data.json"
+)
 
 # Evidence-text keywords that plainly describe detoxification/clearance.
-_DETOX_KEYWORDS = re.compile(r"\b(detoxif\w*|clearance|cleared|excretion|excreted)\b", re.IGNORECASE)
+_DETOX_KEYWORDS = re.compile(
+    r"\b(detoxif\w*|clearance|cleared|excretion|excreted)\b", re.IGNORECASE
+)
 # Evidence-text keywords that plainly describe bioactivation/reactive-metabolite
 # formation. Presence of these overrides a detox-keyword match, since several
 # real phase II bioactivation edges (e.g. GSTT1->DCVG) legitimately describe
@@ -54,7 +58,9 @@ def check_activates_edges_for_detox_language(edges: list[dict]) -> None:
         if edge.get("type") != "ACTIVATES":
             continue
         evidence = edge.get("evidence", "") or ""
-        if _DETOX_KEYWORDS.search(evidence) and not _BIOACTIVATION_KEYWORDS.search(evidence):
+        if _DETOX_KEYWORDS.search(evidence) and not _BIOACTIVATION_KEYWORDS.search(
+            evidence
+        ):
             flagged.append((edge, evidence))
 
     if not flagged:
@@ -137,7 +143,8 @@ def check_same_enzyme_carcinogen_type_conflicts(edges: list[dict]) -> None:
         "Same enzyme+carcinogen ACTIVATES/DETOXIFIES co-occurrence",
         "WARN",
         f"{len(flagged)} enzyme+carcinogen pair(s) carry both edge types -- verify each pair represents "
-        f"distinct sequential pathway steps rather than a mislabeled duplicate: " + "; ".join(detail_lines),
+        f"distinct sequential pathway steps rather than a mislabeled duplicate: "
+        + "; ".join(detail_lines),
     )
 
 
@@ -147,7 +154,11 @@ def main() -> int:
     if not isinstance(edges, list) or not edges:
         record_check("Graph data load", "FAIL", f"No edges found in {GRAPH_DATA_PATH}")
     else:
-        record_check("Graph data load", "PASS", f"Loaded {len(edges)} edges from {GRAPH_DATA_PATH.name}")
+        record_check(
+            "Graph data load",
+            "PASS",
+            f"Loaded {len(edges)} edges from {GRAPH_DATA_PATH.name}",
+        )
         check_activates_edges_for_detox_language(edges)
         check_detoxifies_edges_for_bioactivation_language(edges)
         check_same_enzyme_carcinogen_type_conflicts(edges)
@@ -161,11 +172,15 @@ def main() -> int:
     failed = [item for item in CHECKS if item["status"] == "FAIL"]
     warned = [item for item in CHECKS if item["status"] == "WARN"]
     print("-" * 55)
-    print(f"Summary: {len(CHECKS) - len(failed) - len(warned)} PASS, {len(warned)} WARN, {len(failed)} FAIL")
+    print(
+        f"Summary: {len(CHECKS) - len(failed) - len(warned)} PASS, {len(warned)} WARN, {len(failed)} FAIL"
+    )
     if failed:
         print("Reaction-role consistency check: FAIL")
         return 1
-    print("Reaction-role consistency check: PASS (WARN items are curation candidates, not hard failures)")
+    print(
+        "Reaction-role consistency check: PASS (WARN items are curation candidates, not hard failures)"
+    )
     return 0
 
 
