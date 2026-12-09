@@ -4374,7 +4374,7 @@
       "id": "Dibenz_ah_anthracene",
       "label": "Dibenz[a,h]anthracene",
       "type": "Carcinogen",
-      "detail": "Polycyclic aromatic hydrocarbon; IARC Group 2A. Environmental PAH found in tobacco smoke, vehicle exhaust, and grilled foods. Metabolically activated via CYP1A1/CYP1B1 to diol-epoxide intermediates forming DNA adducts.",
+      "detail": "Polycyclic aromatic hydrocarbon; IARC Group 2A. Environmental PAH found in tobacco smoke, vehicle exhaust, and grilled foods. Human CYP1A2 and CYP2B6 oxidize it to the trans-3,4-dihydrodiol.",
       "group": "PAHs",
       "carcinogen_group_id": "group_pahs",
       "iarc": "Group 2A",
@@ -4398,7 +4398,7 @@
       "id": "Benz_a_anthracene",
       "label": "Benz[a]anthracene",
       "type": "Carcinogen",
-      "detail": "Polycyclic aromatic hydrocarbon; IARC Group 2B. Environmental PAH found in tobacco smoke, vehicle exhaust, and grilled foods. Metabolically activated via CYP1A1/CYP1B1 to diol-epoxide intermediates.",
+      "detail": "Polycyclic aromatic hydrocarbon; IARC Group 2B. Environmental PAH found in tobacco smoke, vehicle exhaust, and grilled foods. Human CYP1A1 and CYP1B1 activate it to genotoxic products.",
       "group": "PAHs",
       "carcinogen_group_id": "group_pahs",
       "iarc": "Group 2B",
@@ -5677,6 +5677,27 @@
           "evidence": "Purified human liver epoxide hydrolase converts benzo[a]pyrene to the trans-7,8-dihydrodiol when CYP1B1 is present.",
           "citation": "Shimada et al., Chem Res Toxicol 1999",
           "url": "https://pubmed.ncbi.nlm.nih.gov/10409402/"
+        }
+      ]
+    },
+    {
+      "id": "DBA_3_4_dihydrodiol",
+      "label": "DBA-trans-3,4-dihydrodiol",
+      "type": "Metabolite",
+      "detail": "trans-3,4-Dihydroxy-3,4-dihydrodibenz[a,h]anthracene, formed by human CYP1A2 and CYP2B6. This dihydrodiol is the precursor of the 3,4-diol-1,2-epoxides.",
+      "reactivity": "Intermediate",
+      "source_db": "PubMed",
+      "evidence": "Recombinant human CYP1A2 and CYP2B6 form the trans-3,4-dihydrodiol from dibenz[a,h]anthracene (PMID:8638931).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8638931",
+          "pmid": "8638931",
+          "evidence": "Recombinant human CYP1A2 and CYP2B6 form the trans-3,4-dihydrodiol from dibenz[a,h]anthracene. CYP2C9 was more efficient in the same panel. The dihydrodiol is the precursor of the 3,4-diol-1,2-epoxides.",
+          "citation": "Shou et al., Arch Biochem Biophys 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
         }
       ]
     }
@@ -11844,6 +11865,48 @@
           "record_id": "8638931",
           "pmid": "8638931",
           "evidence": "Recombinant human CYP2B6 oxidizes dibenz[a,h]anthracene and forms the trans-3,4-dihydrodiol (PMID:8638931).",
+          "citation": "Shou et al., Arch Biochem Biophys 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
+        }
+      ]
+    },
+    {
+      "source": "CYP1A2",
+      "target": "DBA_3_4_dihydrodiol",
+      "type": "PRODUCES",
+      "label": "trans-3,4-dihydrodiol formation",
+      "carcinogen": "Dibenz_ah_anthracene",
+      "substrate_node_id": "Dibenz_ah_anthracene",
+      "evidence": "Recombinant human CYP1A2 forms the trans-3,4-dihydrodiol from dibenz[a,h]anthracene (PMID:8638931).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8638931",
+          "pmid": "8638931",
+          "evidence": "CYP1A2 formed the trans-3,4-dihydrodiol, after CYP2C9 and ahead of CYP2B6, in a panel of recombinant human P450s.",
+          "citation": "Shou et al., Arch Biochem Biophys 1996",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
+        }
+      ]
+    },
+    {
+      "source": "CYP2B6",
+      "target": "DBA_3_4_dihydrodiol",
+      "type": "PRODUCES",
+      "label": "trans-3,4-dihydrodiol formation",
+      "carcinogen": "Dibenz_ah_anthracene",
+      "substrate_node_id": "Dibenz_ah_anthracene",
+      "evidence": "Recombinant human CYP2B6 forms the trans-3,4-dihydrodiol from dibenz[a,h]anthracene (PMID:8638931).",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "8638931",
+          "pmid": "8638931",
+          "evidence": "CYP2B6 formed the trans-3,4-dihydrodiol from dibenz[a,h]anthracene, with lower catalytic efficiency than CYP2C9 and CYP1A2.",
           "citation": "Shou et al., Arch Biochem Biophys 1996",
           "url": "https://pubmed.ncbi.nlm.nih.gov/8638931/"
         }
