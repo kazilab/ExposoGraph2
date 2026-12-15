@@ -8264,12 +8264,12 @@
       "target": "N2_HOMedG",
       "type": "FORMS_ADDUCT",
       "carcinogen": "Formaldehyde",
-      "evidence": "~20-fold N2-HOMedG increase in ALDH2/ADH5 double-KO mice (PMID:21222454)",
+      "evidence": "~20-fold N2-HOMedG increase in ALDH2/ADH5 double-KO mice (PMID:33147438)",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "~20-fold N2-HOMedG increase in ALDH2/ADH5 double-KO mice (PMID:21222454)"
+          "evidence": "~20-fold N2-HOMedG increase in ALDH2/ADH5 double-KO mice (PMID:33147438)"
         }
       ]
     },
