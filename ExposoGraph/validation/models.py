@@ -269,7 +269,7 @@ class Edge(BaseModel):
     label: Optional[str] = None
     carcinogen: Optional[str] = None
     substrate_node_id: Optional[str] = None
-    agonist_node_id: Optional[str] = None
+    agonist_node_id: list[str] = Field(default_factory=list)
     source_db: Optional[str] = None
     evidence: Optional[str] = None
     pmid: Optional[str] = None
@@ -328,9 +328,12 @@ class KnowledgeGraph(BaseModel):
                 bad.append(
                     f"Edge references missing substrate node: {edge.substrate_node_id!r}"
                 )
-            if edge.agonist_node_id and edge.agonist_node_id not in node_ids:
+            missing_agonists = [
+                agonist for agonist in edge.agonist_node_id if agonist not in node_ids
+            ]
+            if missing_agonists:
                 bad.append(
-                    f"Edge references missing agonist node: {edge.agonist_node_id!r}"
+                    f"Edge references missing agonist node: {missing_agonists!r}"
                 )
         if bad:
             raise ValueError(
