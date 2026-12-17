@@ -8606,7 +8606,7 @@
       "target": "AHRR",
       "type": "INDUCES",
       "carcinogen": "TCDD",
-      "agonist_node_id": "TCDD",
+      "agonist_node_id": ["TCDD"],
       "evidence": "TCDD-activated AHR induces AHRR, which then feeds back on AHR (PMID:19439405).",
       "origin": "imported",
       "match_status": "unmatched",
@@ -8624,14 +8624,31 @@
       "source": "AHR",
       "target": "CYP1A1",
       "type": "INDUCES",
-      "carcinogen": "TCDD",
-      "agonist_node_id": "TCDD",
-      "evidence": "XRE binding induces CYP1A1; CpG demethylation persists 40+ days (PMID:27713569; DOI:10.1038/srep34989)",
+      "agonist_node_id": ["TCDD", "PCB_dioxin_like", "PeCDF_23478"],
+      "evidence": "AHR induces CYP1A1 for TCDD, dioxin-like PCBs (PCB 126), and 2,3,4,7,8-PeCDF. Induction is not TCDD-equivalent potency.",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "XRE binding induces CYP1A1; CpG demethylation persists 40+ days (PMID:27713569; DOI:10.1038/srep34989)"
+          "source_db": "PubMed",
+          "record_id": "27713569",
+          "evidence": "TCDD-activated AHR induces CYP1A1 by XRE binding; CpG demethylation persists 40+ days.",
+          "pmid": "27713569",
+          "url": "https://doi.org/10.1038/srep34989"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "24355420",
+          "evidence": "PCB 126 induces CYP1A1 through AHR in human HepG2 and HaCaT cells; an AHR antagonist blocks it. PCB 153 does not.",
+          "pmid": "24355420",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24355420/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "20705892",
+          "evidence": "2,3,4,7,8-PeCDF induces CYP1A1 mRNA and activity in primary human and rat hepatocytes via AHR. Human hepatocytes are less sensitive than rat hepatocytes.",
+          "pmid": "20705892",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20705892/"
         }
       ]
     },
@@ -8639,14 +8656,27 @@
       "source": "AHR",
       "target": "CYP1B1",
       "type": "INDUCES",
-      "carcinogen": "TCDD",
-      "agonist_node_id": "TCDD",
-      "evidence": "Amplifies estrogen/PAH bioactivation via CYP1B1 induction (PMC3748760)",
+      "agonist_node_id": ["TCDD", "PCB_dioxin_like", "PeCDF_23478"],
+      "evidence": "AHR induces CYP1B1 for TCDD, dioxin-like PCBs (PCB 126), and 2,3,4,7,8-PeCDF. PCB 126 and PeCDF induce it more weakly than TCDD.",
       "origin": "imported",
       "match_status": "unmatched",
       "provenance": [
         {
-          "evidence": "Amplifies estrogen/PAH bioactivation via CYP1B1 induction (PMC3748760)"
+          "evidence": "TCDD-activated AHR amplifies estrogen/PAH bioactivation via CYP1B1 induction (PMC3748760)."
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "17511620",
+          "evidence": "PCB 126 induces CYP1B1 mRNA in human T-47D cells; the non-coplanar PCB 104 does not. The fold change is much smaller than for CYP1A1.",
+          "pmid": "17511620",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17511620/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "15598615",
+          "evidence": "13-week 2,3,4,7,8-PeCDF exposure increased hepatic CYP1B1 mRNA about 60-fold in female rats, less than the TCDD response.",
+          "pmid": "15598615",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15598615/"
         }
       ]
     },
@@ -11039,7 +11069,7 @@
       "target": "CYP2B6",
       "type": "INDUCES",
       "carcinogen": "PCB_non_dioxin",
-      "agonist_node_id": "PCB_non_dioxin",
+      "agonist_node_id": ["PCB_non_dioxin"],
       "evidence": "Non-dioxin-like PCBs activate CAR/NR1I3, inducing CYP2B (IARC Monograph 107)",
       "origin": "imported",
       "match_status": "unmatched",
@@ -11054,7 +11084,7 @@
       "target": "CYP3A4",
       "type": "INDUCES",
       "carcinogen": "PCB_non_dioxin",
-      "agonist_node_id": "PCB_non_dioxin",
+      "agonist_node_id": ["PCB_non_dioxin"],
       "evidence": "Non-dioxin-like PCBs activate CAR/NR1I3, inducing CYP3A (IARC Monograph 107)",
       "origin": "imported",
       "match_status": "unmatched",
@@ -11069,7 +11099,7 @@
       "target": "CYP3A4",
       "type": "INDUCES",
       "carcinogen": "PCB_non_dioxin",
-      "agonist_node_id": "PCB_non_dioxin",
+      "agonist_node_id": ["PCB_non_dioxin"],
       "evidence": "Non-dioxin-like PCBs activate PXR/NR1I2, inducing CYP3A4 (IARC Monograph 107)",
       "origin": "imported",
       "match_status": "unmatched",
@@ -11084,7 +11114,7 @@
       "target": "ABCB1",
       "type": "INDUCES",
       "carcinogen": "PCB_non_dioxin",
-      "agonist_node_id": "PCB_non_dioxin",
+      "agonist_node_id": ["PCB_non_dioxin"],
       "evidence": "Non-dioxin-like PCBs activate PXR/NR1I2, inducing ABC transporters including ABCB1/P-glycoprotein (IARC Monograph 107)",
       "origin": "imported",
       "match_status": "unmatched",
@@ -11099,7 +11129,7 @@
       "target": "ABCC2",
       "type": "INDUCES",
       "carcinogen": "PCB_non_dioxin",
-      "agonist_node_id": "PCB_non_dioxin",
+      "agonist_node_id": ["PCB_non_dioxin"],
       "evidence": "Non-dioxin-like PCBs activate PXR/NR1I2, inducing ABC transporters including ABCC2/MRP2 (IARC Monograph 107)",
       "origin": "imported",
       "match_status": "unmatched",

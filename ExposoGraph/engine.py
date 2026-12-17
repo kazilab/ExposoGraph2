@@ -910,8 +910,9 @@ class GraphEngine:
 
         An enzyme ``PRODUCES`` edge is taken only when its ``substrate_node_id``
         is the node we entered from. A receptor ``INDUCES`` or ``INHIBITS``
-        edge is taken only when its ``agonist_node_id`` is that same node.
-        Reverse walks apply the same pairing from the downstream side.
+        edge is taken only when the arrival node is in its ``agonist_node_id``
+        list. An empty list authorizes nobody. Reverse walks apply the same
+        pairing from the downstream side.
         """
         ntype = self.G.nodes[node].get("type") if node in self.G else None
         step = self.G.in_edges if reverse else self.G.out_edges
@@ -930,7 +931,7 @@ class GraphEngine:
                 if (
                     et in ("INDUCES", "INHIBITS")
                     and ntype == "Receptor"
-                    and d.get("agonist_node_id") != arrival
+                    and arrival not in (d.get("agonist_node_id") or [])
                 ):
                     continue
             elif ntype == "Enzyme" and et == "SUBSTRATE_OF":
@@ -945,7 +946,7 @@ class GraphEngine:
                 if not any(
                     p.get("type") in ("INDUCES", "INHIBITS")
                     and p.get("target") == arrival
-                    and p.get("agonist_node_id") == other
+                    and other in (p.get("agonist_node_id") or [])
                     for _, _, p in self.G.out_edges(node, data=True)
                 ):
                     continue
