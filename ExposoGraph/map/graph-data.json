@@ -4290,9 +4290,9 @@
       "id": "ESR1",
       "label": "Estrogen receptor alpha",
       "type": "Receptor",
-      "detail": "Nuclear hormone receptor mediating estrogen signaling. Ligand-dependent transcription factor. DDT and DDE act as xenoestrogen agonists, promoting hormonal carcinogenesis in estrogen-responsive tissues.",
+      "detail": "Nuclear hormone receptor mediating estrogen signaling. Ligand-dependent transcription factor. Estradiol-bound ERα induces CYP1B1 transcription through a promoter estrogen response element and represses COMT transcription, and DDT and DDE act as xenoestrogen agonists, promoting hormonal carcinogenesis in estrogen-responsive tissues.",
       "source_db": "Curated showcase",
-      "evidence": "Nuclear hormone receptor mediating estrogen signaling. DDT/DDE act as xenoestrogen agonists.",
+      "evidence": "Nuclear hormone receptor mediating estrogen signaling. Estradiol-bound ERα induces CYP1B1 and represses COMT; DDT/DDE act as xenoestrogen agonists.",
       "origin": "imported",
       "match_status": "canonical",
       "canonical_id": "2099",
@@ -4304,6 +4304,20 @@
           "record_id": "ESR1",
           "evidence": "Estrogen receptor alpha; NCBI Gene 2099. Mediates hormonal carcinogenesis via xenoestrogen agonism.",
           "citation": "Curated receptor entry for ESR1"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "15126349",
+          "evidence": "ERα binds an estrogen response element in the CYP1B1 promoter and mediates estradiol-induced CYP1B1 expression in ER-positive cells.",
+          "pmid": "15126349",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15126349/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "10385681",
+          "evidence": "Estradiol down-regulates COMT transcription through an estrogen receptor-dependent mechanism in MCF-7 cells.",
+          "pmid": "10385681",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10385681/"
         }
       ]
     },
