@@ -9981,6 +9981,39 @@
       ]
     },
     {
+      "source": "ESR1",
+      "target": "COMT",
+      "type": "INHIBITS",
+      "agonist_node_id": ["E2", "EstrogenProgestogenTherapy"],
+      "source_db": "PubMed",
+      "evidence": "Estradiol-bound ERα represses COMT transcription, reducing the O-methylation clearance of catechol estrogens in ER-positive breast cells.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "10385681",
+          "evidence": "Physiological 17β-estradiol (10^-9 to 10^-7 M) decreased 1.3-kb COMT mRNA in MCF-7 cells in a time- and dose-dependent manner through an estrogen receptor-dependent mechanism; ER cotransfection conferred estradiol-dependent down-regulation on COMT promoter reporter constructs.",
+          "pmid": "10385681",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10385681/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "14573393",
+          "evidence": "E2 reduced COMT protein and activity in MCF-7 cells (activity by 53% at 10^-7 M and 28% at 10^-9 M), blocked by the ER antagonist ICI 182,780; ER binding to the proximal and distal COMT promoter regions was demonstrated by EMSA.",
+          "pmid": "14573393",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14573393/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "30684530",
+          "evidence": "E2 induced CpG site-specific methylation of the MB-COMT distal promoter with increased DNMT3B, MBD2, and HDAC1 binding, decreasing COMT transcripts in MCF-7 cells.",
+          "pmid": "30684530",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30684530/"
+        }
+      ]
+    },
+    {
       "source": "AndrogenicAnabolicSteroids",
       "target": "AR",
       "type": "AGONIZES",
