@@ -9955,6 +9955,32 @@
       ]
     },
     {
+      "source": "ESR1",
+      "target": "CYP1B1",
+      "type": "INDUCES",
+      "agonist_node_id": ["E2", "EstrogenProgestogenTherapy"],
+      "source_db": "PubMed",
+      "evidence": "Estradiol-bound ERα induces CYP1B1 transcription through an estrogen response element in the CYP1B1 promoter.",
+      "origin": "imported",
+      "match_status": "unmatched",
+      "provenance": [
+        {
+          "source_db": "PubMed",
+          "record_id": "15126349",
+          "evidence": "10 nM 17β-estradiol induced CYP1B1 mRNA about three-fold in ER-positive MCF-7 cells but not in ER-negative MDA-MB-435 cells. ERα binds an estrogen response element at -63/-49 of the CYP1B1 promoter (ChIP and gel shift), and mutating the ERE abolishes transactivation.",
+          "pmid": "15126349",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15126349/"
+        },
+        {
+          "source_db": "PubMed",
+          "record_id": "25448748",
+          "evidence": "Review: in ER-positive breast cancers, CYP1B1 is increased by estradiol and the increase is reversed by the ER antagonists ICI 182,780 and 4-hydroxytamoxifen.",
+          "pmid": "25448748",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25448748/"
+        }
+      ]
+    },
+    {
       "source": "AndrogenicAnabolicSteroids",
       "target": "AR",
       "type": "AGONIZES",
